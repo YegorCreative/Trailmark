@@ -567,7 +567,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'Congress designated Grand Canyon National Park on February 26, 1919, and the Colorado River still runs about 278 miles through it. The National Park Service records the park at 1,218,375 acres.',
       body: [
         'The South Rim sits near 7,000 feet and the North Rim near 8,000. Between them the canyon averages about a mile deep and, rim to rim, about 10 miles across, widening to 18 miles at its broadest.',
-        'Eleven federally recognized tribes hold relationships with this canyon that long predate the park. The essay here is a field introduction, not a substitute for those nations own histories or for current NPS conditions.',
+        'Eleven federally recognized tribes hold relationships with this canyon that long predate the park. This chapter is a field introduction, not a substitute for those nations’ own histories or for current NPS conditions.',
       ],
       facts: [
         { label: 'Region', value: 'Southwest' },
@@ -706,7 +706,7 @@ const PARK_PAGE_CONTENT = {
     },
     palette: { hero: ['#F2C9A0', '#E7A06A', '#6E8EA0', '#3E6A62', '#24342C'] },
     extraIllustration: {
-      alt: 'Acadia extra illustration of the carriage-road landscape.',
+      alt: 'A stone carriage-road bridge over a stream in Acadia’s wooded hills.',
       caption: 'Carriage road country',
     },
     seo: {
@@ -1216,7 +1216,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'A horn such as a Matterhorn-style peak here is what is left when cirques eat a mountain from several sides.',
         'Rock flour in the lakes is that carving, suspended. The turquoise is erosion you can see.',
-        'Do not cite a fixed number of remaining glaciers in a permanent essay. The count changes, and NPS is the place to read the current one.',
+        'The number of remaining glaciers keeps changing, and NPS is the place to read the current count.',
       ],
     },
     seasons: {
@@ -2216,7 +2216,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'Joshua Tree sunsets are famous enough to become the same photograph. The specific tree and the specific joint in the rock are the way out.',
       tips: [
         { label: 'One subject', body: 'A single yucca against one boulder reads as this park. A grove plus a sunset plus a pile of rocks reads as a poster.' },
-        { label: 'Both deserts', body: 'If you can, make one frame on the Mojave side and one among ocotillo. The pair is the essay.' },
+        { label: 'Both deserts', body: 'If you can, make one frame on the Mojave side and one among ocotillo. Together, the pair tells the story of both deserts.' },
         { label: 'Night', body: 'The park is a dark-sky place in practice when you get away from the highway. Follow the rules for where you may be after dark, and do not light the desert for a brighter foreground.' },
       ],
     },
@@ -2298,7 +2298,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The cactus is the foreground, not the whole park',
       body: [
         'A saguaro reads instantly. The park asks for a second look: the same plant standing under the Rincons, where the slope continues into oak woodland and pine, and again in the Tucson Mountains, where the desert does not climb that high.',
-        'TrailMark keeps the cactus in the hero and the elevation in the essay. Without the rise, this would be a single postcard.',
+        'The cactus is the first thing you see, but the elevation is the real story. Without the rise, this would be a single postcard.',
       ],
     },
     landscapeHighlights: {
@@ -2324,7 +2324,7 @@ const PARK_PAGE_CONTENT = {
       title: 'What lives here depends on which district you are in',
       lead: 'The higher Rincons hold black bear, Mexican spotted owl, Arizona mountain kingsnake, and white-tailed deer. The Tucson Mountain District is the place NPS names coyote, Gambel\'s quail, and desert tortoise.',
       notes: [
-        'The extra drawing shows a woodpecker at a hole in a saguaro. That is the illustration. The species list belongs to the park, not to the drawing.',
+        'A woodpecker works at a hole in a saguaro, one small moment in a desert the park’s own species list describes far more fully.',
         'Desert tortoises in the west district should be left on the ground. A lifted tortoise is a harmed tortoise.',
         'The park has a traditional use area for collecting saguaro fruit. That is a cultural practice on the land, not a visitor souvenir.',
       ],
@@ -2464,7 +2464,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'The largest animals NPS names are pronghorn, elk, mule deer, coyotes, bobcats, and golden eagles. Pronghorn are not antelope. The park notes their closest living relative is a giraffe.',
       notes: [
         'Many species are nocturnal, and the park is closed at night, so a midday drive undercounts the place.',
-        'The extra drawing is a pronghorn. That animal is on the park\'s own list. The grass in the drawing is the point: this is prairie with stone trees in it.',
+        'A pronghorn stands in the grass, an animal on the park’s own list. The grass matters here: this is prairie with stone trees in it.',
         'Flowers are not souvenirs. NPS states that picking them is against the law because they seed the next year and feed animals.',
       ],
     },
@@ -2494,7 +2494,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'Rainbow Forest was built where the wood is thick. The photograph still needs the badland, or it becomes a tabletop.',
       tips: [
         { label: 'Do not collect the sample', body: 'Every piece in a roadside shop came from outside the boundary. Inside the park, wood, pottery, and even Route 66 debris stay put.' },
-        { label: 'North and south', body: 'The north end reads red. The south end reads gray, maroon, and purple. One frame of each is the essay.' },
+        { label: 'North and south', body: 'The north end reads red. The south end reads gray, maroon, and purple. One frame of each shows how different the two ends are.' },
         { label: 'Scale', body: 'Include grass or a person-free trail edge so the log is obviously a trunk, not a pebble.' },
       ],
     },
@@ -2592,9 +2592,9 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Hidden Discoveries',
       title: 'Insects found nowhere else, a wilderness line, and sand that refuses a date',
       items: [
-        { title: 'Six endemic insects', body: 'Six insect species live at Great Sand Dunes and nowhere else, including the Great Sand Dunes tiger beetle. The extra drawing is a leaping rodent. That animal is the illustration. The insects are the fact NPS is willing to count.' },
+        { title: 'Six endemic insects', body: 'Six insect species live at Great Sand Dunes and nowhere else, including the Great Sand Dunes tiger beetle. A small rodent leaps across the sand, while the insects remain the species found nowhere else.' },
         { title: 'Two wilderness dates', body: 'Congress designated the dunes wilderness in 1976 and the Sangre de Cristo portion in 1993. Motorized vehicles are not allowed on the dunefield. A street-legal high-clearance vehicle can use the Medano Pass Primitive Road, which is not the dunefield itself.' },
-        { title: 'How old is the sand', body: 'NPS says there is still no accurate way to date it. Optically stimulated luminescence results here are inconclusive. The working idea is thousands of years, not millions. Do not print a precise age.' },
+        { title: 'How old is the sand', body: 'NPS says there is still no accurate way to date it. Optically stimulated luminescence results here are inconclusive. The working idea is thousands of years, not millions. No precise age is settled.' },
       ],
     },
     wildlife: {
@@ -2691,7 +2691,7 @@ const PARK_PAGE_CONTENT = {
     established: '2019',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'New Mexico | Tularosa Basin', title: 'White Sands', subtitle: 'The largest gypsum dunefield in the world fills the basin. The park holds more than half of it.', posterSrc: '../assets/park-art/white-sands/header.webp', posterAlt: '', focus: '58% 62%' },
     palette: { hero: ['#F4C9A0', '#E8A070', '#F7F4EE', '#8A6A8A', '#3A342C'] },
-    extraIllustration: { alt: 'A pale lizard on white sand, the extra drawing for the park.', caption: 'Pale lizard' },
+    extraIllustration: { alt: 'A pale lizard on white sand.', caption: 'Pale lizard' },
     seo: {
       titleHook: 'Gypsum Dunefield', addressRegion: 'NM', description: 'TrailMark archive page for White Sands National Park: the gypsum dunefield of the Tularosa Basin, established as a national park in 2019.' },
     overview: {
@@ -2715,7 +2715,7 @@ const PARK_PAGE_CONTENT = {
       title: 'White enough to look empty, and it is not',
       body: [
         'The first impression is a blank. NPS warns against that reading. Plants pin the leading edges of the dunes. Between the dunes, cyanobacteria weave a crust on the soil. Tracks in the morning are the proof that the blank moved overnight.',
-        'TrailMark keeps the white and then refuses the emptiness. The archive drawing is a pale lizard. The park\'s count is larger than one animal: more than 800 species.',
+        'TrailMark keeps the white and then refuses the emptiness. A pale lizard is at home on the white sand. The park\'s count is larger than one animal: more than 800 species.',
       ],
     },
     landscapeHighlights: {
@@ -2739,7 +2739,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'Harsh even for a desert, and still inhabited',
-      lead: 'More than 800 animal species live here. Many of them announce themselves as tracks rather than as a sighting. The pale lizard in the extra drawing is the archive\'s image of that idea, not a named census.',
+      lead: 'More than 800 animal species live here. Many of them announce themselves as tracks rather than as a sighting. A pale lizard blending into the white sand captures that idea.',
       notes: [
         'Plants stabilize the leading edges and feed and shelter wildlife. They are doing structural work. Do not pull them for a cleaner photograph of the white.',
         'The soil crust between dunes is alive. Walking wide of it is the courtesy.',
@@ -2753,7 +2753,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'The park does not hold the entire field. It holds more than half, plus the shallow water that the system depends on.',
         'Trackways are sediments: gypsum crystals, dolomite, and sand, some exposed on Alkali Flat. They are geology and paleontology at once.',
-        'Do not invent a dune height for this park. The pages opened for this essay do not give one, and a number borrowed from Colorado would be a different place.',
+        'The dunes here have their own scale, quite different from the tall dunes of Great Sand Dunes in Colorado.',
       ],
     },
     seasons: {
@@ -2830,7 +2830,7 @@ const PARK_PAGE_CONTENT = {
     established: '1930',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'New Mexico | Guadalupe reef', title: 'Carlsbad Caverns', subtitle: 'One of more than 300 caves in a fossil reef, opened to early visitors in a guano bucket.', posterSrc: '../assets/park-art/carlsbad-caverns/header.webp', posterAlt: '', focus: '55% 58%' },
     palette: { hero: ['#1C2430', '#C4843A', '#E8D2A8', '#3E3428', '#8A5A32'] },
-    extraIllustration: { alt: 'Bats stream from a cave mouth in desert rock, the extra drawing for the park.', caption: 'Cave mouth' },
+    extraIllustration: { alt: 'Bats stream from a cave mouth in desert rock.', caption: 'Cave mouth' },
     seo: {
       titleHook: 'Big Room', addressRegion: 'NM', description: 'TrailMark archive page for Carlsbad Caverns National Park: a limestone cave in a Permian fossil reef in southeastern New Mexico.' },
     overview: {
@@ -2854,7 +2854,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The room is underground, and the story starts in the bucket',
       body: [
         'Photographs of the cave make it look discovered by light. The history is more industrial than that. People went in where miners had already cut a path for guano, riding the bucket.',
-        'TrailMark puts the decorated stone in the hero and the bucket in the essay. Both are the park. A cavern with no human approach is a different kind of story than this one.',
+        'The decorated stone is what you see first, but the guano bucket is part of the story too. Both are the park. A cavern with no human approach is a different kind of story than this one.',
       ],
     },
     landscapeHighlights: {
@@ -2862,7 +2862,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The reef, the decorated cave, and the desert you cross to reach it',
       items: [
         { title: 'A Permian reef', modifier: 'reef', wash: 'linear-gradient(165deg, #2a3444 0%, #c4843a 42%, #1c1814 100%)', body: 'An inland sea built the limestone about 265 million years ago. This cave is one of hundreds in that reef, not a singular accident.' },
-        { title: 'The lighted passage', modifier: 'passage', wash: 'linear-gradient(180deg, #3a3028 0%, #e0c090 40%, #141820 100%)', body: 'The hero painting follows a trail of lamps under drapery stone. The park\'s own history does not hand this essay a Big Room measurement, so the page does not invent one.' },
+        { title: 'The lighted passage', modifier: 'passage', wash: 'linear-gradient(180deg, #3a3028 0%, #e0c090 40%, #141820 100%)', body: 'The hero painting follows a trail of lamps under drapery stone. The scale of the room is best understood by walking it.' },
         { title: 'Chihuahuan surface', modifier: 'surface', wash: 'linear-gradient(160deg, #e0b070 0%, #8a6840 50%, #2a241c 100%)', body: 'Above the cave is desert that people have used for a very long time. The cave is the famous room. The surface is why there are pictographs and ranch traces in the same park.' },
       ],
     },
@@ -2870,15 +2870,15 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Hidden Discoveries',
       title: 'A bucket, two historic districts, and a million objects in storage',
       items: [
-        { title: 'The guano bucket', body: 'NPS illustrates early tourism with the mining bucket. Guano is the reason a path existed before a park did. The extra drawing shows bats leaving a cave mouth. That is the illustration. This essay does not add a population number the history page does not give.' },
+        { title: 'The guano bucket', body: 'NPS illustrates early tourism with the mining bucket. Guano is the reason a path existed before a park did. At dusk, bats stream out of the cave mouth, as they have since long before the park existed.' },
         { title: 'Two districts on the Register', body: 'The Cavern Historic District and the Rattlesnake Springs Historic District are both on the National Register of Historic Places. The cave is not the only built history.' },
         { title: 'The museum count', body: 'The park museum, including archives, holds approximately one million cultural-resource artifacts. That number is about care and storage, not about a room you walk through in an hour.' },
       ],
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'The desert above the rooms, and a drawing of bats',
-      lead: 'The history page describes a long human use of the Chihuahuan Desert and does not set a modern wildlife census in the paragraphs opened for this essay. The archive drawing is bats at a mouth of rock. Treat it as the mark, and use NPS for what currently flies at dusk.',
+      title: 'The desert above the rooms, and the bats that leave at dusk',
+      lead: 'People have used this stretch of the Chihuahuan Desert for a very long time. Bats still pour from the cave mouth at dusk; check NPS for what is flying now.',
       notes: [
         'Do not block a cave entrance for a picture. An entrance is habitat even when the tour uses a different door.',
         'Pictographs and cooking rings on the surface are cultural resources. They are not props for a wildlife photograph.',
@@ -2891,7 +2891,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'About 265 million years ago an inland sea laid down the reef. The cave is a later hollow in that stone. Guadalupe Mountains National Park, next door in Texas, preserves more of the same reef above ground.',
       notes: [
         'More than 300 caves are known in this reef. Carlsbad Cavern is the one with the trail and the bucket story, not the only void.',
-        'This page does not guess the length of the Big Room or the depth of the cave. Those figures need the park\'s own measurements, and they were not on the history page used here.',
+        'For the length of the Big Room and the depth of the cave, the park’s own measurements on the NPS site are the ones to trust.',
         'The desert surface and the cave climate are different places on the same walk. Dress for the room you will stand in, and check NPS for the current tour.',
       ],
     },
@@ -2925,7 +2925,7 @@ const PARK_PAGE_CONTENT = {
       title: 'A dark mouth and a rim of stone',
       description: 'The badge should read as a cave, not as a canyon slot. A black opening under warm limestone is enough.',
       notes: [
-        'Desert rock around the mouth, the way the extra drawing frames it.',
+        'Desert rock frames the cave mouth.',
         'No bright teal water. This is not a spring park.',
         'Distinct from a Utah arch and from a gypsum dune.',
       ],
@@ -2969,7 +2969,7 @@ const PARK_PAGE_CONTENT = {
     established: '1972',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Texas | Chihuahuan Desert', title: 'Guadalupe Mountains', subtitle: 'El Capitan stands over the desert, the exposed face of a reef built in a Permian sea.', posterSrc: '../assets/park-art/guadalupe-mountains/header.webp', posterAlt: '', focus: '68% 46%' },
     palette: { hero: ['#E6C49A', '#C47848', '#5C6A48', '#8A6848', '#2E3430'] },
-    extraIllustration: { alt: 'A ring-tailed animal on a rock ledge at night, the extra drawing for the park.', caption: 'Night on the rock' },
+    extraIllustration: { alt: 'A ring-tailed animal on a rock ledge at night.', caption: 'Night on the rock' },
     seo: {
       titleHook: 'El Capitan', addressRegion: 'TX', description: 'TrailMark archive page for Guadalupe Mountains National Park: a Permian fossil reef in West Texas, a national park since 1972.' },
     overview: {
@@ -2993,14 +2993,14 @@ const PARK_PAGE_CONTENT = {
       title: 'The cliff looks empty from the highway, and the park says to walk',
       body: [
         'NPS describes the view from the road honestly: El Capitan looks impressive and forbidding, and the desert around it looks barren. The next sentence on that page is the correction. A short walk finds more than one life zone.',
-        'TrailMark uses the cliff as the hero, because that is the honest first sight, and then spends the essay on the reef and the ranches. The highway view is the invitation, not the inventory.',
+        'The cliff is the honest first sight, but the reef and the ranches are the deeper story. The highway view is the invitation, not the inventory.',
       ],
     },
     landscapeHighlights: {
       kicker: 'Landscape Highlights',
       title: 'The cliff, the desert floor, and the trees that appear once you climb',
       items: [
-        { title: 'El Capitan', modifier: 'capitan', wash: 'linear-gradient(165deg, #f0d0a0 0%, #c47848 40%, #3a4038 100%)', body: 'The massive rock face is what drivers see. It is the reef, exposed, not a random butte. This essay does not add a summit elevation the pages opened here do not state.' },
+        { title: 'El Capitan', modifier: 'capitan', wash: 'linear-gradient(165deg, #f0d0a0 0%, #c47848 40%, #3a4038 100%)', body: 'The massive rock face is what drivers see. It is the reef, exposed, not a random butte. Its height is best judged from the road below.' },
         { title: 'Chihuahuan desert', modifier: 'chihuahuan', wash: 'linear-gradient(180deg, #e0b070 0%, #8a5030 50%, #2a2820 100%)', body: 'Ocotillo and prickly pear are among the common desert plants. Other plants in the park occur nowhere else. The floor is one community, not the whole range.' },
         { title: 'The high woods', modifier: 'woods', wash: 'linear-gradient(160deg, #d8c090 0%, #5c6a48 45%, #243028 100%)', body: 'Streamside woodlands of oaks and maples, and mountaintop forests of ponderosa pine and Douglas fir, sit above the desert. The range works as an island of habitats.' },
       ],
@@ -3011,13 +3011,13 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'Pinery Station', body: 'The Butterfield Overland Mail passed this way. The ruins of Pinery Station are one of the places the history page tells you to look. Artifacts stay put. Collecting them is illegal.' },
         { title: 'Frijole and Williams', body: 'Frijole Ranch and Williams Ranch preserve the ranching years. They are buildings with a water story: the mountains have limited but dependable seeps and springs, which is why a ranch could exist here at all.' },
-        { title: 'Salt Basin Dunes', body: 'The nature page opens on a photograph of the Salt Basin Dunes. They are part of the park\'s surface, a long way in character from the cliff. This essay does not borrow a height or an acreage for them.' },
+        { title: 'Salt Basin Dunes', body: 'The nature page opens on a photograph of the Salt Basin Dunes. They are part of the park\'s surface, a long way in character from the cliff. They are worth seeing on their own terms.' },
       ],
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'A counted diversity, and a drawing that is not the count',
-      lead: 'NPS reports more than 1,000 plant species, 60 mammal species, 289 bird species, and 55 reptile species. The extra drawing is a ring-tailed animal on a ledge at night. It is the illustration. The counts are the record.',
+      title: 'A counted diversity, and a ringtail on the ledge',
+      lead: 'NPS reports more than 1,000 plant species, 60 mammal species, 289 bird species, and 55 reptile species. A ringtail picks its way along a ledge at night, one of the many animals behind those counts.',
       notes: [
         'Some plants here grow nowhere else in the world. That is a reason to stay on trail, not a reason to go find them.',
         'The life zones change quickly: desert, rocky canyon, oak and maple along water, pine and fir on top. A species list that ignores the zone is the wrong list.',
@@ -3050,7 +3050,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'El Capitan is the picture everyone already has. The park becomes itself when a second frame shows dunes, a ranch, or the pines.',
       tips: [
         { label: 'From the road, then from the trail', body: 'The highway frame is true and incomplete. Walk far enough that the cliff is no longer the only subject.' },
-        { label: 'Do not title a peak you did not measure', body: 'If a sign gives an elevation, the photograph can repeat the sign. This essay will not invent one.' },
+        { label: 'Do not title a peak you did not measure', body: 'If a sign gives an elevation, the photograph can repeat the sign. Let the landscape speak for itself.' },
         { label: 'Ranches are history', body: 'Frijole and Williams are not abandoned scenery. Photograph them as places with a record, and leave every object.' },
       ],
     },
@@ -3108,7 +3108,7 @@ const PARK_PAGE_CONTENT = {
     established: '1944',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Texas | Rio Grande', title: 'Big Bend', subtitle: 'A river canyon, a desert, and mountains share one park, with more kinds of cacti and bats than any other national park.', posterSrc: '../assets/park-art/big-bend/header.webp', posterAlt: '', focus: '50% 55%' },
     palette: { hero: ['#F0A070', '#E07040', '#C45A32', '#2A6A68', '#3A3028'] },
-    extraIllustration: { alt: 'A bat approaches the flowers of an agave, the extra drawing for the park.', caption: 'Bat and agave' },
+    extraIllustration: { alt: 'A bat approaches the flowers of an agave.', caption: 'Bat and agave' },
     seo: {
       titleHook: 'River and Desert', addressRegion: 'TX', description: 'TrailMark archive page for Big Bend National Park: Rio Grande canyons, Chihuahuan Desert life, and a park established on June 12, 1944.' },
     overview: {
@@ -3132,7 +3132,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The painting is a river. The list is a continent of small lives.',
       body: [
         'The archive header shows the Rio Grande between walls, with an agave in the foreground. That is a true picture of the bend. It is not the whole inventory.',
-        'NPS says this park has more types of birds, bats, butterflies, ants, scorpions, and cacti than any other national park in the United States. The extra drawing is a bat at an agave. It is an illustration of that claim, not a named species count.',
+        'NPS says this park has more types of birds, bats, butterflies, ants, scorpions, and cacti than any other national park in the United States. A bat at a flowering agave is one small picture of that richness.',
       ],
     },
     landscapeHighlights: {
@@ -3141,7 +3141,7 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'Persimmon Gap stone', modifier: 'persimmon', wash: 'linear-gradient(165deg, #e8a070 0%, #8a6848 48%, #2a241c 100%)', body: 'The natural history page starts the geologic span at 500-million-year-old rocks at Persimmon Gap. Marine sedimentary rocks, continental sedimentary rocks, and volcanic rocks are all inside the boundary.' },
         { title: 'The river canyons', modifier: 'river', wash: 'linear-gradient(180deg, #f0a878 0%, #2a8a86 42%, #1c2420 100%)', body: 'Boquillas Canyon is named on that page as the place of modern windblown sand dunes. The header painting follows the river between cliffs. The water is the line that makes the bend a border story and a canyon story at once.' },
-        { title: 'Three mountain-building episodes', modifier: 'ranges', wash: 'linear-gradient(160deg, #d09060 0%, #6a5040 50%, #241c18 100%)', body: 'NPS says evidence of the three great North American mountain-building episodes is found within the park. This essay does not rename those episodes. The point is that the skyline is not one event.' },
+        { title: 'Three mountain-building episodes', modifier: 'ranges', wash: 'linear-gradient(160deg, #d09060 0%, #6a5040 50%, #241c18 100%)', body: 'NPS says evidence of the three great North American mountain-building episodes is found within the park. NPS keeps those names. The point is that the skyline is not one event.' },
       ],
     },
     hiddenDiscoveries: {
@@ -3150,7 +3150,7 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: '130 million years of life', body: 'The natural history page says 130 million years of life are preserved in the rocks. The fossils article adds quarries worked by a WPA crew in 1938 and 1939, and later collecting by Charles Gilmore, Barnum Brown, and Roland T. Bird, including jaws of the giant crocodilian later named Deinosuchus.' },
         { title: 'A museum lost in 1941', body: 'The same NPS fossils history says a fire on December 24, 1941 destroyed the geology and fossil museum that the Civilian Conservation Corps had set up in a camp barracks in the Chisos Basin. The park was not yet established. The loss is part of how the fossil story reached the public.' },
-        { title: 'Water in a desert park', body: 'The natural history page titles one of its chapters simply: water defines the desert. Springs, the river, and the dunes are one system. This essay does not add a flow number the opened pages do not give.' },
+        { title: 'Water in a desert park', body: 'The natural history page titles one of its chapters simply: water defines the desert. Springs, the river, and the dunes are one system. How much water moves through that system changes with the season.' },
       ],
     },
     wildlife: {
@@ -3159,7 +3159,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'More types of birds, bats, butterflies, ants, scorpions, and cacti than any other U.S. national park. That sentence is the natural history page, not a slogan written here.',
       notes: [
         'The counts on that page are more than 1,200 plants, about 60 cacti, 11 amphibians, 56 reptiles, 40 fish, 75 mammals, over 400 birds, and about 3,600 insects.',
-        'The extra drawing shows a bat at an agave. NPS names the bat diversity. It does not, on the page opened here, identify that drawing as one species.',
+        'A bat visits an agave in bloom, one glimpse of the bat diversity NPS describes.',
         'Fossil animals, including Deinosuchus, are not the modern wildlife list. A jaw in the rock is paleontology.',
       ],
     },
@@ -3169,7 +3169,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'From 500-million-year-old rocks at Persimmon Gap to modern windblown dunes at Boquillas Canyon, the park preserves what NPS calls tremendous geological diversity.',
       notes: [
         'Marine sedimentary rocks, continental sedimentary rocks, and volcanic rocks all occur inside the boundary.',
-        'Three great North American mountain-building episodes left evidence here. The essay leaves their names to the rocks page rather than guessing them.',
+        'Three great North American mountain-building episodes left evidence here. NPS tells the story of each episode on its own rocks page.',
         'Fossil bone from the late 1930s quarries is part of this geology. More than 500 fossil bones were collected under William Strain, according to the NPS fossils history.',
       ],
     },
@@ -3178,7 +3178,7 @@ const PARK_PAGE_CONTENT = {
       title: 'A desert year along a river that does not take a season off',
       items: [
         { name: 'Winter', modifier: 'winter', body: 'The river canyons stay the subject when the desert light is lower. Check NPS before a float or a long dirt road. Conditions are not a guess from a painting.' },
-        { name: 'Spring', modifier: 'spring', body: 'Flowering desert plants, including the agaves in the archive drawing, are the reason to look down as well as at the walls.' },
+        { name: 'Spring', modifier: 'spring', body: 'Flowering desert plants, including blooming agaves, are the reason to look down as well as at the walls.' },
         { name: 'Summer', modifier: 'summer', body: 'This is a Chihuahuan Desert park with a river in it. Heat is the hazard. Water you carry matters more than water you hope to find.' },
         { name: 'Autumn', modifier: 'autumn', body: 'A practical time to separate the three stories: river, desert flat, and mountain. They are one park and they are not the same walk.' },
       ],
@@ -3189,7 +3189,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'The header works because the river has a scale and the agave says desert. A frame of wall alone could be several parks.',
       tips: [
         { label: 'Three subjects', body: 'River, cactus or agave, and a far range. NPS describes the park as mountains, river, and desert. Leave one out and the picture is incomplete.' },
-        { label: 'The bat is not a prop', body: 'The extra drawing is a reminder of the bat diversity claim. Do not handle animals or flowers to stage it.' },
+        { label: 'The bat is not a prop', body: 'Bats visiting agave blooms are a reminder of that diversity. Do not handle animals or flowers to stage it.' },
         { label: 'Fossils stay in the rock', body: 'The Deinosuchus story is a museum and quarry history. It is not a souvenir.' },
       ],
     },
@@ -3215,7 +3215,7 @@ const PARK_PAGE_CONTENT = {
     stewardship: {
       kicker: 'Stewardship / Safety',
       title: 'The diversity is the resource, and the river is a border',
-      lead: 'Fees, permits, river rules, and road status change. The Park Service page is the place to read them. This essay does not freeze them.',
+      lead: 'Fees, permits, river rules, and road status change. The Park Service page is the place to read them. Check them before you go.',
       items: [
         'The plant and animal counts are a reason to stay on the route you meant to walk. Off-trail desert crust and nests are not spare ground.',
         'Do not collect fossils, cactus, or river stone. The 1930s quarries were supervised work, not a model for visitors.',
@@ -3246,7 +3246,7 @@ const PARK_PAGE_CONTENT = {
     established: '1906',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Colorado | Mesa Verde', title: 'Mesa Verde', subtitle: 'The first national park set aside for cultural heritage, with cliff dwellings built mostly between 1180 and 1280.', posterSrc: '../assets/park-art/mesa-verde/header.webp', posterAlt: '', focus: '70% 46%' },
     palette: { hero: ['#E8C090', '#C48A58', '#8A5030', '#3E6A58', '#2A241C'] },
-    extraIllustration: { alt: 'A collared lizard on sandstone, the extra drawing for the park.', caption: 'Collared lizard' },
+    extraIllustration: { alt: 'A collared lizard on sandstone.', caption: 'Collared lizard' },
     seo: {
       titleHook: 'Cliff Dwellings', addressRegion: 'CO', description: 'TrailMark archive page for Mesa Verde National Park: Ancestral Pueblo cliff dwellings and mesa-top villages, established June 29, 1906.' },
     overview: {
@@ -3293,12 +3293,12 @@ const PARK_PAGE_CONTENT = {
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'The archive drawing is a lizard. The park\'s subject is a village.',
-      lead: 'The extra illustration is a collared lizard on sandstone. The pages opened for this essay are about people and buildings, not a wildlife census, so the lizard stays an illustration.',
+      title: 'A lizard on the sandstone, in a park built around villages.',
+      lead: 'A collared lizard basks on the sandstone. Mesa Verde is best known for its people and buildings, but the mesas and canyons are home to wildlife too.',
       notes: [
-        'Do not turn the drawing into a species total. That number was not on the history or places pages.',
+        'The lizard is one small resident of the mesas, not a measure of how much wildlife lives here.',
         'The living park is still a mesa of piñon and juniper around the stone. Walking off a site to chase an animal is how a wall gets climbed.',
-        'Archeological sites are the wildlife of this essay in one sense only: they are the thing the park was created to keep.',
+        'In one sense, the archeological sites are the heart of this park: they are what it was created to keep.',
       ],
     },
     geology: {
@@ -3306,7 +3306,7 @@ const PARK_PAGE_CONTENT = {
       title: 'Springs carved the rooms people later finished',
       lead: 'The canyon alcoves were carved by natural springs. People built in a shape the rock had already made.',
       notes: [
-        'That is the geologic sentence the places page actually gives. A longer sandstone story belongs on a geology page this essay did not use for numbers.',
+        'That is the short version of the geology; the sandstone has a longer story of its own.',
         'Alcoves are why the masonry survived. Preservation is partly a gift of the overhang.',
         'The mesa top is the other geology: flat land, soil, and rain that could be caught in reservoirs.',
       ],
@@ -3327,7 +3327,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'The header works because the dwelling sits in shade under a sandstone curve, with the canyon opening to the left.',
       tips: [
         { label: 'Alcove plus masonry', body: 'A wall with no roof of stone misses the reason these buildings lasted.' },
-        { label: 'Mesa as well as cliff', body: 'A second frame of a mesa-top village keeps the essay honest. Most homes were up there.' },
+        { label: 'Mesa as well as cliff', body: 'Add a second frame of a mesa-top village to show the fuller picture. Most homes were up there.' },
         { label: 'Do not touch the mortar', body: 'Cliff Palace has needed conservation because it is nearly eight centuries old. Hands, chalk, and climbing are damage.' },
       ],
     },
@@ -3342,7 +3342,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Warm stone, a dark overhang, and small rectangular rooms.',
         'Cliff Palace can be suggested. It should not be drawn as a single tower.',
-        'The collared lizard is the extra plate, not the badge\'s main subject.',
+        'The collared lizard lives alongside the badge, not at its center.',
       ],
       details: [
         { label: 'Archive No.', value: '023' },
@@ -3384,7 +3384,7 @@ const PARK_PAGE_CONTENT = {
     established: '1999',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Colorado | Gunnison River', title: 'Black Canyon of the Gunnison', subtitle: 'A gorge 2,722 feet deep and, at the river, as narrow as 40 feet, cut into rock nearly two billion years old.', posterSrc: '../assets/park-art/black-canyon-of-the-gunnison/header.webp', posterAlt: '', focus: '62% 48%' },
     palette: { hero: ['#E8A060', '#8A6848', '#2A3848', '#6A5048', '#1C1814'] },
-    extraIllustration: { alt: 'A falcon passes a dark rock spire, the extra drawing for the park.', caption: 'Falcon' },
+    extraIllustration: { alt: 'A falcon passes a dark rock spire.', caption: 'Falcon' },
     seo: {
       titleHook: 'Painted Walls', addressRegion: 'CO', description: 'TrailMark archive page for Black Canyon of the Gunnison National Park: a narrow gorge in ancient rock, a national park since October 21, 1999.' },
     overview: {
@@ -3426,16 +3426,16 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'Stripes in the wall', body: 'The header follows pale bands across the dark face. The geology page calls the walls windows onto heat, pressure, magma, and continental movement. The painted bands are the archive\'s way of saying the rock is not one color of shadow.' },
         { title: 'Two provinces meet', body: 'The park sits on the far eastern edge of the Colorado Plateaus and beside the Southern Rocky Mountains. It shares history with both: canyons and colorful layers on one side, high mountains on the other.' },
-        { title: 'Rim, oak, and river', body: 'The nature page lists pinyon-juniper forest, Gambel oak woodlands, the inner canyon, and a riparian community along the river. Animals live those bands differently. The extra drawing is a falcon at a spire. The page does not give a falcon count, so this essay does not invent one.' },
+        { title: 'Rim, oak, and river', body: 'The nature page lists pinyon-juniper forest, Gambel oak woodlands, the inner canyon, and a riparian community along the river. Animals live those bands differently. A falcon rides the air beside a spire, one of the birds that use these walls.' },
       ],
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'A falcon in the drawing, and habitats stacked in a gorge',
+      title: 'A falcon on the wing, and habitats stacked in a gorge',
       lead: 'Animals live from canyon rim to river and need specific ways of living to manage it. That is the animals page in one sentence.',
       notes: [
-        'The habitats NPS names are the rim woodlands, the inner canyon, and the river edge. A species list beyond that was not copied because those pages were not the ones opened for numbers.',
-        'The falcon is the archive illustration of a bird using the wall. It is not a census.',
+        'The habitats NPS names are the rim woodlands, the inner canyon, and the river edge. The park’s animals pages list the species that live in each.',
+        'A falcon shows how birds use the canyon wall.',
         'Introduced species, fire, grazing, and changes in water or air are listed by NPS as forces that last. The river is not a backdrop. It is habitat.',
       ],
     },
@@ -3480,7 +3480,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Near-black rock and a light band, like the header.',
         'A thin river, not a lake.',
-        'A falcon can sit on the extra plate. The badge is the gorge.',
+        'A falcon belongs to the canyon walls, but the badge is the gorge.',
       ],
       details: [
         { label: 'Archive No.', value: '024' },
@@ -3522,7 +3522,7 @@ const PARK_PAGE_CONTENT = {
     established: '1915',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Colorado | Front Range', title: 'Rocky Mountain', subtitle: 'Legislation signed on January 26, 1915, and a dedication on September 4, with the high country still the reason.', posterSrc: '../assets/park-art/rocky-mountain/header.webp', posterAlt: '', focus: '56% 38%' },
     palette: { hero: ['#E8D0B0', '#7EB8B4', '#2E4A38', '#C8C4BC', '#3A342C'] },
-    extraIllustration: { alt: 'A bighorn stands on granite, the extra drawing for the park.', caption: 'Bighorn' },
+    extraIllustration: { alt: 'A bighorn stands on granite.', caption: 'Bighorn' },
     seo: {
       titleHook: 'Alpine Lakes', addressRegion: 'CO', description: 'TrailMark archive page for Rocky Mountain National Park: a 1915 park in the Colorado Front Range, and the people who argued it into being.' },
     overview: {
@@ -3569,18 +3569,18 @@ const PARK_PAGE_CONTENT = {
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'The bighorn is the drawing. The pages opened here are about people.',
-      lead: 'The extra illustration is a bighorn on granite. The history pages used for this essay do not give a population, so the animal stays the archive image.',
+      title: 'Bighorn on the granite, in a park shaped by people too.',
+      lead: 'A bighorn sheep stands on the granite, one of the animals most closely tied to these high slopes.',
       notes: [
-        'Do not treat the drawing as a count of sheep, elk, or anything else.',
+        'One bighorn in view is not a count of the sheep, elk, or anything else that lives here.',
         'The cultural collections hold over 44,000 items. That figure is from the history index, and it is about study, not about a trail.',
-        'A nature census belongs on the NPS animals page for the day you need it. It was not copied here.',
+        'For current wildlife numbers, check the NPS animals page.',
       ],
     },
     geology: {
       kicker: 'Geology',
       title: 'A Front Range story told by a ranger who also wrote it down',
-      lead: 'Boos came to the park with a geology dissertation and left a guide and lantern slides. This essay does not add peak elevations the opened pages do not state.',
+      lead: 'Boos came to the park with a geology dissertation and left a guide and lantern slides. The elevations themselves are best read on the NPS site.',
       notes: [
         'The education timeline notes mining on the east side, including the Eugenia and Meeker mines, from 1896 to 1902, and the Grand Ditch built to move water from the Never Summer Range.',
         'Those are human cuts in the geology. They are part of why a park was argued for.',
@@ -3604,7 +3604,7 @@ const PARK_PAGE_CONTENT = {
       tips: [
         { label: 'Summit in the frame', body: 'Crop too low and you have a lake that could be anywhere in the Rockies.' },
         { label: 'People are the other picture', body: 'The dedication group and the guides are the history. A portrait of a historic cabin, where the park allows it, belongs with the scenery.' },
-        { label: 'Do not stage the sheep', body: 'The bighorn drawing is not a reason to approach animals.' },
+        { label: 'Do not stage the sheep', body: 'A bighorn in view is not a reason to approach it.' },
       ],
     },
     fieldNotes: {
@@ -3618,7 +3618,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'A single sharp summit over turquoise water.',
         'Spruce, not sagebrush. Sagebrush is the valley at Grand Teton.',
-        'The bighorn can be the extra plate. The badge is the lake and the peak.',
+        'The bighorn belongs to the high country, but the badge is the lake and the peak.',
       ],
       details: [
         { label: 'Archive No.', value: '025' },
@@ -3632,7 +3632,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'Trail Ridge status and the information office hours are printed by NPS because they change. Follow those, not a memory of September.',
       items: [
         'Stay on the trail. The Grand Ditch and the old mines are history, not a cross-country route.',
-        'Give animals room. The bighorn in the drawing is an illustration, not a model for how close to stand.',
+        'Give animals room. Even a bighorn that looks calm deserves plenty of room.',
         'Historic buildings such as the Moraine Park Visitor Center are the cultural resource. The collection is over 44,000 items. Leave objects where they are.',
         'Afternoon storms and a closed road are the same kind of fact. Check NPS the day you go.',
       ],
@@ -3660,7 +3660,7 @@ const PARK_PAGE_CONTENT = {
     established: '1986',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Nevada | South Snake Range', title: 'Great Basin', subtitle: 'Wheeler Peak, bristlecone pines, and Lehman Caves, in a park established on October 27, 1986.', posterSrc: '../assets/park-art/great-basin/header.webp', posterAlt: '', focus: '74% 50%' },
     palette: { hero: ['#C8B8A0', '#6A7A98', '#1C2848', '#8A6848', '#2A241C'] },
-    extraIllustration: { alt: 'Cave formations, including a shield and stalactites, the extra drawing for the park.', caption: 'Cave formations' },
+    extraIllustration: { alt: 'Cave formations, including a shield and stalactites.', caption: 'Cave formations' },
     seo: {
       titleHook: 'Bristlecone Pines', addressRegion: 'NV', description: 'TrailMark archive page for Great Basin National Park: Wheeler Peak, ancient bristlecones, and Lehman Caves, established in 1986.' },
     overview: {
@@ -3692,7 +3692,7 @@ const PARK_PAGE_CONTENT = {
       title: 'A summit, a cave someone guided in 1885, and a sky people drive for',
       items: [
         { title: 'Wheeler Peak', modifier: 'wheeler', wash: 'linear-gradient(165deg, #d0c8bc 0%, #4a5870 46%, #141820 100%)', body: 'From the 13,063-foot summit to sagebrush foothills, the homepage says the park samples the larger Great Basin. Glacial cirques, moraines, and tarns are part of that sample, along with the region\'s only glacier.' },
-        { title: 'Lehman Caves', modifier: 'lehman', wash: 'linear-gradient(180deg, #e8d8c0 0%, #a08060 40%, #2a241c 100%)', body: 'Absalom Lehman ranching near today\'s Lehman Creek in the 1870s found the cave in 1885 and spent the rest of his life guiding people through it. The homepage describes stalactites, stalagmites, popcorn, cave shields, and mystery. The extra drawing is that vocabulary: a shield, drapery, and popcorn.' },
+        { title: 'Lehman Caves', modifier: 'lehman', wash: 'linear-gradient(180deg, #e8d8c0 0%, #a08060 40%, #2a241c 100%)', body: 'Absalom Lehman ranching near today\'s Lehman Creek in the 1870s found the cave in 1885 and spent the rest of his life guiding people through it. The homepage describes stalactites, stalagmites, popcorn, cave shields, and mystery. Inside, you can see those formations: a shield, drapery, and popcorn.' },
         { title: 'A dark sky', modifier: 'sky', wash: 'linear-gradient(180deg, #1a2040 0%, #3a3058 40%, #c08050 100%)', body: 'The park describes its night sky as among the darkest rarely seen in the United States, and the management page says visibility often exceeds 120 miles. The Milky Way in the header is the archive agreeing with that sentence.' },
       ],
     },
@@ -3707,11 +3707,11 @@ const PARK_PAGE_CONTENT = {
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'Six hundred and sixty is the number. A bat in the cave drawing is not a count.',
-      lead: 'Over 660 species of flora and fauna are the management page\'s figure for biological diversity. The essay does not break that into a checklist.',
+      title: 'Six hundred and sixty is the number. Bats shelter in the cave.',
+      lead: 'Over 660 species of flora and fauna are the management page\'s figure for biological diversity. That variety is easier to meet one trail at a time than as a list.',
       notes: [
         'Bristlecones are the plants the park asks you to walk among. They are the old individuals, not a forest to cut.',
-        'The extra plate shows a bat among formations. Lehman Caves is the place. A bat number was not on the pages opened here.',
+        'A bat rests among the formations of Lehman Caves, where bats find shelter underground.',
         'Sheep still graze high meadows on the west side in summer, a sentence from the people page. That is a cultural fact as much as a wildlife one.',
       ],
     },
@@ -3720,7 +3720,7 @@ const PARK_PAGE_CONTENT = {
       title: 'A marble cave, a glacier, and moraines dated by trees',
       lead: 'More than 45 caves, Lehman the best known. Glacial cirques, moraines, tarns, and the only glacier in the Great Basin.',
       notes: [
-        'The homepage calls Lehman a marble cave with stalactites, stalagmites, popcorn, and cave shields. The drawing matches that list.',
+        'The homepage calls Lehman a marble cave with stalactites, stalagmites, popcorn, and cave shields. Inside, you can see them for yourself.',
         'Currey\'s 1964 work was an attempt to age the moraines under the bristlecones. The trees were a clock for the ice.',
         'Wheeler Peak at 13,063 feet is the high end of a park that also includes sagebrush foothills. Both are the geology you can stand on.',
       ],
@@ -3741,7 +3741,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'A night photograph of Wheeler Peak alone could be many mountains. The twisted bristlecone is what makes it this park.',
       tips: [
         { label: 'Grove and summit', body: 'The header puts the tree large and the peak behind. That ratio is the idea.' },
-        { label: 'Cave light is a tour', body: 'Formations are the extra plate. Do not leave the trail in Lehman Caves to light a shield yourself.' },
+        { label: 'Cave light is a tour', body: 'The formations reward patience. Do not leave the trail in Lehman Caves to light a shield yourself.' },
         { label: 'Do not carve a name', body: 'The Prometheus story is already a cut tree. The living grove does not need another mark.' },
       ],
     },
@@ -3756,7 +3756,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'A pale peak and a darker, older tree in front.',
         'Stars are allowed. They are the park\'s other fame.',
-        'The cave is the extra plate: shields and popcorn, not a second badge.',
+        'The cave’s shields and popcorn belong beside the badge, not inside it.',
       ],
       details: [
         { label: 'Archive No.', value: '026' },
@@ -3770,9 +3770,9 @@ const PARK_PAGE_CONTENT = {
       lead: 'Air quality here is described as the best in the continental United States. That is a thing to protect, not a slogan to test with a fire.',
       items: [
         'Stay on the bristlecone trail. Prometheus was cut with permission and it is still told as a loss.',
-        'In the cave, do not touch formations. The shields and popcorn in the drawing took longer than the park has existed.',
+        'In the cave, do not touch formations. The shields and popcorn took longer to form than the park has existed.',
         'Cultural traces run back about 12,000 years. Leave artifacts and mine relics in place.',
-        'Weather on Wheeler Peak changes fast. The NPS page, not this essay, has the day\'s trail status.',
+        'Weather on Wheeler Peak changes fast. Check the NPS page for the day’s trail status.',
       ],
     },
     archive: {
@@ -3798,7 +3798,7 @@ const PARK_PAGE_CONTENT = {
     established: '1929',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Wyoming | Jackson Hole', title: 'Grand Teton', subtitle: 'The Grand stands 13,770 feet, more than 7,000 feet above a valley the park did not fully include until 1950.', posterSrc: '../assets/park-art/grand-teton/header.webp', posterAlt: '', focus: '50% 38%' },
     palette: { hero: ['#E8D4B0', '#7EAEB4', '#2C4A62', '#C4A060', '#2A3428'] },
-    extraIllustration: { alt: 'A valley barn with the Teton peaks behind it, the extra drawing for the park.', caption: 'Valley barn' },
+    extraIllustration: { alt: 'A valley barn with the Teton peaks behind it.', caption: 'Valley barn' },
     seo: {
       titleHook: 'Jackson Hole', addressRegion: 'WY', description: 'TrailMark archive page for Grand Teton National Park: the Teton Range and Jackson Hole, a park in 1929 and the larger park in 1950.' },
     overview: {
@@ -3822,7 +3822,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The peaks were the easy part. The valley was the argument.',
       body: [
         'The header is the skyline everyone agrees on, with the Snake River in front and a moose in the sage. For twenty-one years the legal park was mostly the rock and the lakes. The barns, the sage, and much of the river flats were the fight.',
-        'The extra drawing is a barn with the peaks behind it. That is the 1950 park: a valley people were already using, set under a range that had been reserved first.',
+        'A barn with the peaks behind it captures this. That is the 1950 park: a valley people were already using, set under a range that had been reserved first.',
       ],
     },
     landscapeHighlights: {
@@ -3839,16 +3839,16 @@ const PARK_PAGE_CONTENT = {
       title: 'A monument, a donation, and a ferry',
       items: [
         { title: 'Jackson Hole National Monument', body: 'In 1943 Franklin D. Roosevelt proclaimed the monument after decades of stalled bills. Rockefeller had been buying valley land, about 35,000 acres, to give to the government. The creation account says the impasse eased and the land was given on December 16, 1949, then folded into the park the next year.' },
-        { title: 'Menors Ferry', body: 'The history index points to Menors Ferry Historic District: a country store, the Chapel of the Transfiguration, and a ferry that runs in summer when the water allows. The barn in the drawing is the idea of that valley settlement, not a claim that one specific homestead is pictured.' },
+        { title: 'Menors Ferry', body: 'The history index points to Menors Ferry Historic District: a country store, the Chapel of the Transfiguration, and a ferry that runs in summer when the water allows. A barn beneath the peaks stands for that valley settlement.' },
         { title: 'More than 10,000 years', body: 'The cultural history page says paleo-Indians visited the valley more than 10,000 years ago. Dude ranching, later, turned some homesteads toward visitors in the 1920s. The human story is longer than the 1929 line on the map.' },
       ],
     },
     wildlife: {
       kicker: 'Wildlife',
       title: 'From a shrew to a grizzly, in the park\'s own phrase',
-      lead: 'The wildlife page invites you from the tiniest shrew to the largest grizzly bear. This essay does not add a population the nature page does not give.',
+      lead: 'The wildlife page invites you from the tiniest shrew to the largest grizzly bear. That range, from shrew to grizzly, is the point.',
       notes: [
-        'The moose in the header sage is the archive\'s valley animal. It is a painting, not a count.',
+        'The moose in the sage is the valley\'s animal.',
         'Plants are described as wildflowers in the meadows, sagebrush as the backdrop, and forests holding the slopes. That division is the plant page\'s own.',
         'Nonnative species and disease are separate NPS topics. They are why a wildlife viewing is not a guarantee.',
       ],
@@ -3879,7 +3879,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'A skyline with no sage and no river is only the 1929 park. The 1950 park includes the floor.',
       tips: [
         { label: 'Relief', body: 'Show the flat valley and the sudden wall. The 7,000 feet is the gap between them.' },
-        { label: 'The barn is a type', body: 'Historic districts such as Menors Ferry and Mormon Row are real places with their own rules. Do not trespass a pasture to match the drawing.' },
+        { label: 'The barn is a type', body: 'Historic districts such as Menors Ferry and Mormon Row are real places with their own rules. Do not trespass a pasture to get the shot.' },
         { label: 'Wildlife distance', body: 'A moose in the sage is the painting. The living animal sets the distance, and NPS says so in the field.' },
       ],
     },
@@ -3894,7 +3894,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Several summits, the Grand the highest, over a river or a lake.',
         'Sage or a barn keeps the valley in the mark.',
-        'Do not borrow the Rocky Mountain lake-and-spruce formula. This range meets the plain more abruptly.',
+        'This is not the lake-and-spruce scene of Rocky Mountain. This range meets the plain more abruptly.',
       ],
       details: [
         { label: 'Archive No.', value: '027' },
@@ -3907,7 +3907,7 @@ const PARK_PAGE_CONTENT = {
       title: 'A valley people still use, under a range that makes its own weather',
       lead: 'The management page lists grazing, wildlife disease, winter use, fire, and the airport among the arguments that did not end in 1950. Current rules are on the NPS site.',
       items: [
-        'Historic buildings and districts are cultural resources. The barn in the drawing is a type. The real ones have boundaries.',
+        'Historic buildings and districts are cultural resources. The real buildings have boundaries; respect them.',
         'Give bears, moose, and other animals the distance the park posts. The shrew-to-grizzly line is a warning as well as a welcome.',
         'Snow from November to May is the nature page\'s summary. A trail that was obvious in the painting may be a slope.',
         'John D. Rockefeller, Jr. Memorial Parkway, established in 1972, is managed with this park and is not the same boundary. Read the map.',
@@ -3936,7 +3936,7 @@ const PARK_PAGE_CONTENT = {
     established: '1993',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'American Samoa | South Pacific', title: 'American Samoa', subtitle: 'The only U.S. national park with a paleotropical rainforest and an Indo-Pacific coral reef.', posterSrc: '../assets/park-art/american-samoa/header.webp', posterAlt: '', focus: '42% 62%' },
     palette: { hero: ['#E7D7B4', '#2E9A8A', '#0E4C55', '#F2C14E', '#1C3A32'] },
-    extraIllustration: { alt: 'A sea turtle swimming above a coral reef, the extra drawing for the park.', caption: 'Sea turtle over reef' },
+    extraIllustration: { alt: 'A sea turtle swimming above a coral reef.', caption: 'Sea turtle over reef' },
     seo: {
       titleHook: 'Coral Reefs', addressRegion: 'AS', description: 'TrailMark archive page for the National Park of American Samoa: rainforest and Indo-Pacific reef, established in 1993 on leased village land.' },
     overview: {
@@ -3969,7 +3969,7 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'Tutuila, Ofu, and Ta‘ū', modifier: 'islands', wash: 'linear-gradient(165deg, #f2e2c0 0%, #2a9a88 46%, #14343c 100%)', body: 'The park is not one shoreline. The history page places it on Tutuila, Ofu, and Ta‘ū. Rainforest runs from the shorelines to the peaks. The nature page names the same three volcanic islands and the reefs that fringe them.' },
         { title: 'Ofu Lagoon', modifier: 'lagoon', wash: 'linear-gradient(180deg, #d8f2ee 0%, #1a9aaa 42%, #0c3040 100%)', body: 'The history page singles out Ofu Lagoon for coral that has shown resistance to rising ocean temperatures, and treats that lagoon as a place scientists watch for what warming water does to reefs.' },
-        { title: 'Mt. Lata', modifier: 'lata', wash: 'linear-gradient(160deg, #e8d8b0 0%, #3a8a48 48%, #1a3028 100%)', body: 'The history page calls the summit of Mt. Lata on Ta‘ū the highest point in American Samoa. It does not print an elevation. This essay does not add one. The hike is the page\'s example of how remote the park feels.' },
+        { title: 'Mt. Lata', modifier: 'lata', wash: 'linear-gradient(160deg, #e8d8b0 0%, #3a8a48 48%, #1a3028 100%)', body: 'The history page calls the summit of Mt. Lata on Ta‘ū the highest point in American Samoa. No elevation is given, but the climb itself tells the story. The hike is the page\'s example of how remote the park feels.' },
       ],
     },
     hiddenDiscoveries: {
@@ -3986,7 +3986,7 @@ const PARK_PAGE_CONTENT = {
       title: 'Fruit bats in the canopy, turtles on the reef',
       lead: 'The nature page names green and hawksbill sea turtles among endangered species on reefs that hold more than 230 coral species and over 900 fish species.',
       notes: [
-        'The extra drawing is one sea turtle over coral. It is not a count, and it does not choose between green and hawksbill.',
+        'A sea turtle glides over the coral, one of the green and hawksbill turtles that live in these reefs.',
         'Humpback whales use these waters during the austral winter. That is a season, not a promise that a visit will include one.',
         'The history page\'s reef totals and the nature page\'s reef totals match: more than 230 corals and over 900 fishes. The forest totals above are the history page\'s.',
       ],
@@ -3998,16 +3998,16 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Rainforest covers those peaks from summit to coast. The geology and the forest are the same slope.',
         'The reef is the living edge of that volcanic coast. Ofu Lagoon is the page\'s example of a reef being watched as ocean temperatures rise.',
-        'A summit elevation for Mt. Lata was not on the history page. Leaving it out is the accurate choice.',
+        'Mt. Lata’s height matters less than where it stands: high above a remote and rugged island.',
       ],
     },
     seasons: {
       kicker: 'Seasons',
       title: 'A tropical year, with whales in the austral winter',
       items: [
-        { name: 'Austral winter', modifier: 'winter', body: 'The nature page says migrating humpback whales frequent these waters in the austral winter. That is the seasonal wildlife fact this essay will use. Storm calendars belong on the NPS site.' },
+        { name: 'Austral winter', modifier: 'winter', body: 'The nature page says migrating humpback whales frequent these waters in the austral winter. Watch for them offshore in those months. Storm calendars belong on the NPS site.' },
         { name: 'Reef stress', modifier: 'reef', body: 'The nature page lists coral bleaching, severe storms, and the crown-of-thorns starfish among pressures on the reef, alongside overfishing and invasive species. A clear lagoon in the painting is not a health report.' },
-        { name: 'Forest year', modifier: 'forest', body: 'The rainforest is described as green from the peaks to the coast in every section of the nature page. This essay does not invent a dry-season leaf drop.' },
+        { name: 'Forest year', modifier: 'forest', body: 'The rainforest is described as green from the peaks to the coast in every section of the nature page. The green holds through the year.' },
         { name: 'Village time', modifier: 'village', body: 'Fishing, gathering, and farming continue under the lease. A visit follows village and park rules that can change. Read them on NPS before you go.' },
       ],
     },
@@ -4018,7 +4018,7 @@ const PARK_PAGE_CONTENT = {
       tips: [
         { label: 'Both ecosystems', body: 'Paleotropical forest and Indo-Pacific reef are the two claims that make this park unlike the other 62. A picture of one without the other is half the sentence.' },
         { label: 'The lease', body: 'Trails and shores are on village land. Ask before you treat a beach or a family compound as a backdrop.' },
-        { label: 'No invented summit', body: 'Mt. Lata can be a subject. Do not letter an elevation onto it that the park page did not give.' },
+        { label: 'No invented summit', body: 'Mt. Lata can be a subject. Let the mountain speak for itself rather than adding an elevation.' },
       ],
     },
     fieldNotes: {
@@ -4031,8 +4031,8 @@ const PARK_PAGE_CONTENT = {
       description: 'The mark needs the fringing reef and the volcanic green wall. A lone palm tree could be any tropical coast.',
       notes: [
         'Shallow coral, a sand curve, and a ridge.',
-        'A fruit bat or a turtle can stand in for the two realms. Neither is a census.',
-        'Do not borrow the Florida Keys lighthouse. That composition belongs to Biscayne.',
+        'A fruit bat or a turtle can stand in for the two realms, forest and reef.',
+        'There is no lighthouse here, unlike Biscayne. That composition belongs to Biscayne.',
       ],
       details: [
         { label: 'Archive No.', value: '028' },
@@ -4048,7 +4048,7 @@ const PARK_PAGE_CONTENT = {
         'Land is communally held under the matai. Follow the village agreements the park posts. They are not optional etiquette.',
         'Green and hawksbill turtles are named as endangered. Give them distance in the water and on the sand.',
         'Ofu Lagoon is a research site because some coral there has resisted warmer water. It is not a license to stand on the coral.',
-        'Fees, permits, and which shores are open change. The NPS park page is the source, not this essay.',
+        'Fees, permits, and which shores are open change. Check the NPS park page before you go.',
       ],
     },
     archive: {
@@ -4074,7 +4074,7 @@ const PARK_PAGE_CONTENT = {
     established: '1978',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'South Dakota | White River', title: 'Badlands', subtitle: 'A monument in 1939, a national park in 1978, on rock that started eroding half a million years ago.', posterSrc: '../assets/park-art/badlands/header.webp', posterAlt: '', focus: '62% 55%' },
     palette: { hero: ['#F3D7A2', '#C46A3A', '#6E2E22', '#E8C9A0', '#3E4A28'] },
-    extraIllustration: { alt: 'A bighorn sheep standing on a striped badlands ledge, the extra drawing for the park.', caption: 'Bighorn on a ledge' },
+    extraIllustration: { alt: 'A bighorn sheep standing on a striped badlands ledge.', caption: 'Bighorn on a ledge' },
     seo: {
       titleHook: 'White River Fossils', addressRegion: 'SD', description: 'TrailMark archive page for Badlands National Park: mixed-grass prairie, White River fossils, a monument in 1939 and a park in 1978.' },
     overview: {
@@ -4083,7 +4083,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'Badlands National Park protects more than 240,000 acres of buttes, pinnacles, and spires in southwestern South Dakota, wrapped in mixed-grass prairie.',
       body: [
         'The nature page says 244,000 acres. The Geodiversity Atlas says 242,756. There is no park statistics page to choose between them, so the shared figure is more than 240,000 acres. The prairie is the transition between tall-grass to the east and short-grass to the west. The rocks were deposited as early as 75 million years ago and began eroding about 500,000 years ago.',
-        'The NPS Geodiversity Atlas gives the legal sequence the nature page does not: paleontology was a reason for making Badlands a national monument in 1939, for adding acreage in 1976, and for elevating the monument to a national park in 1978. The day of that 1978 redesignation is not on the atlas page, so this essay uses the year.',
+        'The NPS Geodiversity Atlas gives the legal sequence the nature page does not: paleontology was a reason for making Badlands a national monument in 1939, for adding acreage in 1976, and for elevating the monument to a national park in 1978. The monument became a national park in 1978.',
       ],
       facts: [
         { label: 'Region', value: 'Great Plains' },
@@ -4121,12 +4121,12 @@ const PARK_PAGE_CONTENT = {
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'Bison to butterflies, and a bighorn that is a drawing',
+      title: 'Bison to butterflies, and a bighorn on a striped ledge',
       lead: 'The nature page says wildlife runs from bison to butterflies and everything between. It does not print a population in that sentence.',
       notes: [
-        'The extra drawing is one bighorn on a striped ledge. Treat it as a painting. The nature page did not hand this essay a sheep count.',
+        'A single bighorn stands on a striped ledge, at home on the steep ground of the badlands.',
         'Bison are named, with their own article. They are not a number in the overview.',
-        'The prairie portal is the place for grasses and forbs. This page stays with the mixed-grass description rather than inventing a species list.',
+        'The prairie portal is the place for grasses and forbs. The mixed-grass prairie is the story here.',
       ],
     },
     geology: {
@@ -4145,7 +4145,7 @@ const PARK_PAGE_CONTENT = {
       items: [
         { name: 'When it rains', modifier: 'rain', body: 'The naming article says wet clay becomes slick and sticky and hard to cross. That is the practical meaning of mako sica. A storm changes the ground, not only the sky.' },
         { name: 'Summer light', modifier: 'summer', body: 'The header uses a low sun on the bands. Color is real. Heat, storms, and road status are on the NPS page for the week you go.' },
-        { name: 'Winter', modifier: 'winter', body: 'This essay does not invent a snowfall total. The prairie and the buttes are both still there. What is open is a current NPS question.' },
+        { name: 'Winter', modifier: 'winter', body: 'Snowfall varies from year to year. The prairie and the buttes are both still there. What is open is a current NPS question.' },
         { name: 'Fossil season', modifier: 'fossil', body: 'Erosion does not take a season off. Finding a fossil is not finding a souvenir. The atlas points to the Paleontological Resources Preservation Act.' },
       ],
     },
@@ -4212,7 +4212,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Florida | Biscayne Bay', title: 'Biscayne', subtitle: 'A monument on October 18, 1968. The statute that makes it a park names June 28, 1980.', posterSrc: '../assets/park-art/biscayne/header.webp', posterAlt: '', focus: '62% 52%' },
     palette: { hero: ['#F6E2C4', '#3CB8C4', '#0E5A68', '#F2B34A', '#1E4A3A'] },
-    extraIllustration: { alt: 'A sea turtle above branching coral, the extra drawing for the park.', caption: 'Turtle and coral' },
+    extraIllustration: { alt: 'A sea turtle above branching coral.', caption: 'Turtle and coral' },
     seo: {
       titleHook: 'Coral Reef and Bay', addressRegion: 'FL', description: 'TrailMark archive page for Biscayne National Park: a 1968 monument, a park statute dated 1980, and four ecosystems beside Miami.' },
     overview: {
@@ -4262,8 +4262,8 @@ const PARK_PAGE_CONTENT = {
       title: 'Manatees, turtles, and hundreds of fishes',
       lead: 'The nature page lists manatees, sea turtles, hundreds of bird and fish species, and plants and insects found nowhere else in the United States.',
       notes: [
-        'The extra drawing is one sea turtle over coral. The nature page says sea turtles. It does not give this essay a nesting count.',
-        'Hundreds of colorful fish on the reef is the nature page\'s own caption language. A school in the header is an illustration of that sentence.',
+        'A sea turtle glides over coral, one of the sea turtles the park protects.',
+        'Hundreds of colorful fish on the reef is the nature page\'s own caption language. A school of fish over the reef brings that sentence to life.',
         'Urban pressure is part of the wildlife paragraph, not a separate topic. Winds, currents, and storms are named in the same breath.',
       ],
     },
@@ -4274,14 +4274,14 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'A plan described on that page would have dredged a 40-foot channel through the bay for the Seadade seaport, announced in 1962. Another plan would have dredged 8,000 acres of bay bottom for a jetport. The monument stopped that version of the bottom.',
         'The reef in the header is living. The keys are the older reef. The page treats them as one argument.',
-        'This essay does not add an acreage. The pages opened here describe the water and the keys without a single parkwide total in the prose used above.',
+        'The park is mostly water, spread across the bay, the keys, and the reef beyond.',
       ],
     },
     seasons: {
       kicker: 'Seasons',
       title: 'A subtropical bay with a hurricane season',
       items: [
-        { name: 'Storms', modifier: 'storms', body: 'The nature page says storms are part of how the park keeps changing. Hurricane timing and closures are current NPS notices, not a line in this essay.' },
+        { name: 'Storms', modifier: 'storms', body: 'The nature page says storms are part of how the park keeps changing. For hurricane timing and closures, check current NPS notices.' },
         { name: 'The clear shallows', modifier: 'shallows', body: 'The birth page says the shallow water is still clear. That is a description from 2017 on that article, not a water-quality report for today.' },
         { name: 'The trail', modifier: 'trail', body: 'Spite highway is the park\'s one hiking trail, grown over into hardwood forest. Everything else the birth page cares about is by boat.' },
         { name: 'The city', modifier: 'city', body: 'The same page says Greater Miami had become a Latin American capital, with 4 million residents and 10 million annual visitors. The park is beside that, on purpose.' },
@@ -4307,7 +4307,7 @@ const PARK_PAGE_CONTENT = {
       description: 'Boca Chita\'s lighthouse is decorative and late-1930s. The badge needs the bay and the reef with it.',
       notes: [
         'Waterline, mangrove, and coral.',
-        'A turtle can be the animal. It is not a census.',
+        'A turtle can be the animal that represents the reef.',
         'Do not swap in the American Samoa ridge. This park is a bay beside a city.',
       ],
       details: [
@@ -4350,7 +4350,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'California | Santa Barbara Channel', title: 'Channel Islands', subtitle: 'A two-island monument in 1938. Five islands became a national park on March 5, 1980.', posterSrc: '../assets/park-art/channel-islands/header.webp', posterAlt: '', focus: '70% 55%' },
     palette: { hero: ['#E8D8C0', '#3A8FBF', '#1A4668', '#D4A15A', '#2A4030'] },
-    extraIllustration: { alt: 'A small fox standing on a sandy island slope, the extra drawing for the park.', caption: 'Fox on the island' },
+    extraIllustration: { alt: 'A small fox standing on a sandy island slope.', caption: 'Fox on the island' },
     seo: {
       titleHook: 'Island Foxes', addressRegion: 'CA', description: 'TrailMark archive page for Channel Islands National Park: monument in 1938, five islands made a park on March 5, 1980.' },
     overview: {
@@ -4398,9 +4398,9 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'The seal in the kelp is a painting',
-      lead: 'The history page protects marine values and records Vint\'s plea for the underwater life. It does not give this essay a seal or fox census.',
+      lead: 'The history page protects marine values and records Vint\'s plea for the underwater life. The seals and foxes themselves are reason enough to look closer.',
       notes: [
-        'The extra drawing is a small fox on open island ground. It is not a population figure.',
+        'A small island fox crosses open island ground, a species found nowhere else.',
         'The header seal and the kelp are the offshore half that the 1949 proclamation started to protect around two of the islands.',
         'Pleistocene elephant fossils are in the 1938 proclamation. They are not living animals. Do not let a painting promote them to the present.',
       ],
@@ -4410,9 +4410,9 @@ const PARK_PAGE_CONTENT = {
       title: 'Volcanism, deposition, and a cliff the sea is still cutting',
       lead: 'The monument proclamation names ancient volcanism, deposition, and active sea erosion, plus fossils of elephants and ancient trees.',
       notes: [
-        'The sea arch in the header is that erosion sentence made visible. It is an illustration, not a named arch from the page.',
+        'The sea arch in the header is that erosion sentence made visible. It shows the kind of erosion that shapes this coast.',
         'The 1949 boundary is a distance: one nautical mile off Anacapa and Santa Barbara, 17,635 acres of water.',
-        'A parkwide acreage for 1980 is not copied here. The history page is about which islands and who owned them.',
+        'The history of 1980 is about which islands became the park and who owned them.',
       ],
     },
     seasons: {
@@ -4432,7 +4432,7 @@ const PARK_PAGE_CONTENT = {
       tips: [
         { label: 'The arch is a type', body: 'The header arch stands for sea erosion. Do not label it as a specific named feature unless you are standing at one.' },
         { label: 'Navy island', body: 'San Miguel is managed by the park and owned by the Navy. Access is not the same as Anacapa. Read the current rules.' },
-        { label: 'The fox is a drawing', body: 'Do not turn the extra illustration into a sighting or a count.' },
+        { label: 'Island foxes', body: 'A photo is a record of one moment, not a count of the animals there.' },
       ],
     },
     fieldNotes: {
@@ -4488,7 +4488,7 @@ const PARK_PAGE_CONTENT = {
     established: '2003',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'South Carolina | Congaree River', title: 'Congaree', subtitle: 'A swamp monument in 1976. Redesignated a national park in 2003. The day is left to the foundation document.', posterSrc: '../assets/park-art/congaree/header.webp', posterAlt: '', focus: '58% 48%' },
     palette: { hero: ['#E6D8A8', '#6A9A48', '#1B4A32', '#C4A05A', '#243028'] },
-    extraIllustration: { alt: 'Bald cypress trunks and knees in shallow water, with fireflies, the extra drawing for the park.', caption: 'Cypress and fireflies' },
+    extraIllustration: { alt: 'Bald cypress trunks and knees in shallow water, with fireflies.', caption: 'Cypress and fireflies' },
     seo: {
       titleHook: 'Old-Growth Floodplain', addressRegion: 'SC', description: 'TrailMark archive page for Congaree National Park: old-growth bottomland forest, a monument in 1976 and a national park in 2003.' },
     overview: {
@@ -4496,7 +4496,7 @@ const PARK_PAGE_CONTENT = {
       title: 'A monument in 1976. A national park in 2003.',
       lead: 'Congaree Swamp National Monument was established in 1976 and redesignated a national park in 2003, now covering over 26,000 acres.',
       body: [
-        'That history page calls it the nation\'s largest remaining tract of southern old-growth bottomland forest, in the Midlands of South Carolina. The management page says Congress authorized the park in 1976 to preserve the largest intact tract of that forest in the Southeast, and points to the foundation document for the establishment story. This essay uses the years on the history page and does not add the day from a PDF.',
+        'That history page calls it the nation\'s largest remaining tract of southern old-growth bottomland forest, in the Midlands of South Carolina. The management page says Congress authorized the park in 1976 to preserve the largest intact tract of that forest in the Southeast, and points to the foundation document for the establishment story. Congress authorized the park in 1976.',
         'The nature page says the landscape is defined by flood and fire: bottomland hardwoods, including champion trees, and an upland pine forest on the northern bluffs. The FAQ says the average canopy is over 100 feet and that the tallest tree, a national champion loblolly pine, was last measured at 170 feet, with a circumference over 15 feet.',
       ],
       facts: [
@@ -4538,7 +4538,7 @@ const PARK_PAGE_CONTENT = {
       title: 'A woodpecker, a snake, and a squirrel that need the fire',
       lead: 'The nature page says the open pine savannahs support the red-cockaded woodpecker, the indigo snake, and the southern fox squirrel, all threatened or endangered because that habitat has been lost.',
       notes: [
-        'The extra drawing shows cypress knees and fireflies in a flooded wood. The nature page names bald cypress. It does not inventory the insects in the drawing, so the caption does not name a species count.',
+        'Cypress knees and fireflies fill a flooded wood, where bald cypress rises from the water.',
         'Across the Southeast, the nature page says old-growth bottomland once covered about 30 million acres and longleaf savannahs about 90 million. Logging, farms, and towns left remnants. Congaree is one of them.',
         'Hogs brought by the Spanish are still here, the history page says. They are part of the ecological story, not a hunting tip.',
       ],
@@ -4568,7 +4568,7 @@ const PARK_PAGE_CONTENT = {
       title: 'Point the camera up, then at the water',
       lead: 'The champion trees are a height story. The floodplain is a water story. The header happens to hold both.',
       tips: [
-        { label: 'Knees and trunks', body: 'Cypress knees in the extra drawing are the wet-forest marker. Do not crop them off to make a generic green wood.' },
+        { label: 'Knees and trunks', body: 'Cypress knees are the wet-forest marker. Do not crop them off to make a generic green wood.' },
         { label: 'The 2.6 miles', body: 'The boardwalk is the short, accessible line. Off it, you are in designated wilderness. Stay on what the park marks.' },
         { label: 'Champions', body: 'The loblolly figure is a last measurement, 170 feet and over 15 feet around. Do not promote it to a new survey.' },
       ],
@@ -4583,7 +4583,7 @@ const PARK_PAGE_CONTENT = {
       description: 'The mark is a flooded flatwood: flared trunks, knees, and still water. A waterfall would be the wrong South.',
       notes: [
         'Bald cypress, a boardwalk curve, high canopy.',
-        'Fireflies in the drawing stay decorative. They are not a count.',
+        'Fireflies add a glow to the scene.',
         'Do not reuse the Everglades grass river. This one is a forest.',
       ],
       details: [
@@ -4626,7 +4626,7 @@ const PARK_PAGE_CONTENT = {
     established: '1902',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Oregon | Mount Mazama', title: 'Crater Lake', subtitle: 'Founded May 22, 1902. The deepest lake in the United States, in a caldera about 7,700 years old.', posterSrc: '../assets/park-art/crater-lake/header.webp', posterAlt: '', focus: '50% 42%' },
     palette: { hero: ['#E8D4C8', '#4A8FD4', '#0C3A6E', '#F2E2C8', '#2A4038'] },
-    extraIllustration: { alt: 'A gray bird on a snowy pine branch above a small blue lake and island, the extra drawing for the park.', caption: 'Bird above the caldera' },
+    extraIllustration: { alt: 'A gray bird on a snowy pine branch above a small blue lake and island.', caption: 'Bird above the caldera' },
     seo: {
       titleHook: 'Deep Blue Caldera', addressRegion: 'OR', description: 'TrailMark archive page for Crater Lake National Park: a caldera lake founded as a park on May 22, 1902, 1,943 feet deep.' },
     overview: {
@@ -4678,7 +4678,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Seven fish species were introduced between 1886 and 1941. Two survived: rainbow trout and the salmon the page spells Kokonee. Crayfish, introduced in 1915 as fish food, have spread along much of the shore and affect the newts. The page also says the shore has been greening with algae as the crayfish spread.',
         'The nature index says more than 700 native plant species handle a short season and volcanic soils, and that about 16 wildfires a year are mostly lightning.',
-        'The extra drawing is a gray bird on a snowy pine, with a tiny lake below. The pages opened here do not name that bird. The caption does not invent one.',
+        'A small gray bird perches on a snowy pine, with the lake tiny below.',
       ],
     },
     geology: {
@@ -4722,7 +4722,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Island off center or centered, rim around it.',
         'Snow is honest. The average, as of 2020, is 42 feet a year.',
-        'Do not borrow Yellowstone\'s basin. This blue is cold and closed.',
+        'This is not Yellowstone\'s steaming basin. This blue is cold and closed.',
       ],
       details: [
         { label: 'Archive No.', value: '033' },
@@ -4764,7 +4764,7 @@ const PARK_PAGE_CONTENT = {
     established: '2000',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Ohio | Cuyahoga River', title: 'Cuyahoga Valley', subtitle: 'Authorized as a national recreation area in 1974. Renamed a national park on October 11, 2000.', posterSrc: '../assets/park-art/cuyahoga-valley/header.webp', posterAlt: '', focus: '62% 52%' },
     palette: { hero: ['#F2D8A8', '#E07A32', '#1E4A32', '#C4A05A', '#2A3428'] },
-    extraIllustration: { alt: 'A beaver beside a stick lodge in a wetland, the extra drawing for the park.', caption: 'Beaver and lodge' },
+    extraIllustration: { alt: 'A beaver beside a stick lodge in a wetland.', caption: 'Beaver and lodge' },
     seo: {
       titleHook: 'Crooked River', addressRegion: 'OH', description: 'TrailMark archive page for Cuyahoga Valley National Park: a 1974 urban recreation area renamed a national park in 2000.' },
     overview: {
@@ -4797,7 +4797,7 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'The crooked river', modifier: 'river', wash: 'linear-gradient(165deg, #f2d8a8 0%, #3a8aaa 46%, #1a3038 100%)', body: 'Native people called it Ka-ih-ogh-ha, crooked river, for the U-shaped path toward Lake Erie. The kids\' page gives that name and the 26 miles inside the park. The header follows the bend.' },
         { title: 'The towpath', modifier: 'towpath', wash: 'linear-gradient(180deg, #e8d8b0 0%, #c4783a 40%, #3a4a28 100%)', body: 'The Ohio & Erie Canal is the historic line through the valley. The park homepage sends visitors to the Towpath Trail to walk that route. A train in the painting is the other old corridor, the Valley Railway, which the press kit names as nationally significant.' },
-        { title: 'The waterfall ledge', modifier: 'falls', wash: 'linear-gradient(160deg, #e8eef0 0%, #6a8a98 42%, #1e3a32 100%)', body: 'The kids\' page says the park has rocky waterfalls. The painting puts one on the right. This essay does not assign that painted drop a proper name.' },
+        { title: 'The waterfall ledge', modifier: 'falls', wash: 'linear-gradient(160deg, #e8eef0 0%, #6a8a98 42%, #1e3a32 100%)', body: 'The kids\' page says the park has rocky waterfalls. The painting puts one on the right. It is one of several rocky falls tucked into the valley.' },
       ],
     },
     hiddenDiscoveries: {
@@ -4806,15 +4806,15 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'The 1969 fire', body: 'The history page is careful: the famous fire was just north of the park. It still sits in the origin story, because the same years produced the push to keep this valley from becoming more sprawl.' },
         { title: 'Thirteen thousand years', body: 'The kids\' page says people have lived in the valley for 13,000 years, from prehistoric communities through canal builders and twentieth-century immigrants. The history page adds that during the Revolution and the early republic the federal government removed the remaining Native nations by force, and that the land was then surveyed as part of the Connecticut Western Reserve.' },
-        { title: 'Patchwork ownership', body: 'The press kit splits non-federal land into public, private, easement, and institutional acres. About 250 historic structures sit in the park. The beaver in the extra drawing is a wetland animal in that patchwork, not a population count.' },
+        { title: 'Patchwork ownership', body: 'The press kit splits non-federal land into public, private, easement, and institutional acres. About 250 historic structures sit in the park. A beaver in its wetland is one small resident of that patchwork.' },
       ],
     },
     wildlife: {
       kicker: 'Wildlife',
       title: 'A refuge the press kit calls thriving, without a species tally here',
-      lead: 'The park homepage calls Cuyahoga Valley a refuge for native plants and wildlife between Cleveland and Akron. This essay does not add a species count the opened pages did not give.',
+      lead: 'The park homepage calls Cuyahoga Valley a refuge for native plants and wildlife between Cleveland and Akron. That refuge is easy to see along the towpath and the valley trails.',
       notes: [
-        'The extra drawing is a beaver at a stick lodge among cattails. It is an illustration of the wetlands the kids\' page names, not a census.',
+        'A beaver sits at its stick lodge among cattails, a familiar sight in the park’s wetlands.',
         'The river\'s recovery is the management story. A strategic plan on the park site set its sights on the river leaving an environmental Area of Concern. Current water quality is an NPS question.',
         'Farms and forests share the valley. Wildlife here lives next to roads. That is the point of an urban park, and it is also the risk.',
       ],
@@ -4822,11 +4822,11 @@ const PARK_PAGE_CONTENT = {
     geology: {
       kicker: 'Geology',
       title: 'A gorge cut on the way to the lake',
-      lead: 'The kids\' page describes thick forest, deep gorges, and rocky waterfalls around a river headed for Lake Erie. A fuller bedrock chapter was not on the pages used here.',
+      lead: 'The kids\' page describes thick forest, deep gorges, and rocky waterfalls around a river headed for Lake Erie. Beneath it all, the bedrock tells an older story.',
       notes: [
         'The U-shaped course is the name. The gorge in the header is one cut along that course.',
-        'Wetlands sit with the river. The beaver lodge is the drawing\'s version of that wet ground.',
-        'No gorge depth is printed on the pages this essay uses, so none is added.',
+        'Wetlands sit with the river. A beaver lodge is a sure sign of that wet ground.',
+        'The depth is best felt from the rim of one of those gorges.',
       ],
     },
     seasons: {
@@ -4860,7 +4860,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Crooked river and a gorge.',
         'A train or a covered bridge can stand for the human layer the kids\' page lists.',
-        'Do not borrow a western canyon palette. These walls are shale and trees.',
+        'This is not a western canyon palette. These walls are shale and trees.',
       ],
       details: [
         { label: 'Archive No.', value: '034' },
@@ -4876,7 +4876,7 @@ const PARK_PAGE_CONTENT = {
         'The 1969 fire is history. Do not treat the river as either ruined or finished. Current conditions are posted by the park.',
         'About 250 historic structures are in the boundary. They are not props.',
         'Non-federal land is part of the map. Stay on marked public routes.',
-        'The beaver drawing is not a feeding invitation. Wetland animals set the distance.',
+        'A beaver at work is not an invitation to feed it. Wetland animals set the distance.',
       ],
     },
     archive: {
@@ -4902,7 +4902,7 @@ const PARK_PAGE_CONTENT = {
     established: '1917',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Alaska | Alaska Range', title: 'Denali', subtitle: 'Mount McKinley National Park on February 26, 1917. Denali National Park and Preserve on December 2, 1980.', posterSrc: '../assets/park-art/denali/header.webp', posterAlt: '', focus: '62% 40%' },
     palette: { hero: ['#E8D4B8', '#C46A3A', '#1A3A5C', '#F2E2C4', '#3A4030'] },
-    extraIllustration: { alt: 'A white Dall sheep with amber horns on a dark rock, the extra drawing for the park.', caption: 'Dall sheep' },
+    extraIllustration: { alt: 'A white Dall sheep with amber horns on a dark rock.', caption: 'Dall sheep' },
     seo: {
       titleHook: 'Dall Sheep', addressRegion: 'AK', description: 'TrailMark archive page for Denali National Park and Preserve: a 1917 wildlife park, renamed and enlarged in 1980.' },
     overview: {
@@ -4952,7 +4952,7 @@ const PARK_PAGE_CONTENT = {
       title: 'Sheep first, then the animals the buses stop for',
       lead: 'The basic-information page says most visitors hope to see the mountain and wildlife such as bears, moose, caribou, sheep, and wolves. The 1917 purpose was the sheep.',
       notes: [
-        'The extra drawing is one Dall sheep on a rock. It is the archive\'s animal for the original law, not a census.',
+        'A Dall sheep stands on a rock, the animal the original law set out to protect.',
         'The dark animal in the header tundra is a painting. It is not identified to species here.',
         'Seeing any of them depends on the season and the road. The page says the main visitor season runs from about May 20 into the second or third week of September, and that buses do not run in fall, winter, or spring.',
       ],
@@ -4964,7 +4964,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'South peak 20,310 feet, north peak 19,470, Mount Foraker 17,400, on the 2017 fact sheet.',
         'From the Yentna at 223 feet to the south peak is the vertical fact. The road never climbs the mountain. It looks at it.',
-        'Earthquakes, landslides, and glaciers are named on the understanding page as the geologic story. This essay does not add a quake magnitude.',
+        'Earthquakes, landslides, and glaciers are named on the understanding page as the geologic story. Together they keep reshaping the range.',
       ],
     },
     seasons: {
@@ -5040,7 +5040,7 @@ const PARK_PAGE_CONTENT = {
     established: '1992',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Florida | Garden Key', title: 'Dry Tortugas', subtitle: 'Fort Jefferson National Monument on January 4, 1935. Dry Tortugas National Park on October 26, 1992.', posterSrc: '../assets/park-art/dry-tortugas/header.webp', posterAlt: '', focus: '50% 48%' },
     palette: { hero: ['#F6C9A0', '#E07048', '#0E4A55', '#F2D2A0', '#1A4038'] },
-    extraIllustration: { alt: 'A sea turtle hatchling crossing sand toward the water, the extra drawing for the park.', caption: 'Hatchling' },
+    extraIllustration: { alt: 'A sea turtle hatchling crossing sand toward the water.', caption: 'Hatchling' },
     seo: {
       titleHook: 'Fort Jefferson', addressRegion: 'FL', description: 'TrailMark archive page for Dry Tortugas National Park: Fort Jefferson, a 1935 monument, and a national park on October 26, 1992.' },
     overview: {
@@ -5064,7 +5064,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The fort is unfinished. The reef under it is the other half of the park.',
       body: [
         'The header splits at the waterline: a brick hexagon on a small island above, a turtle and coral below. Construction ran from 1846 to 1875 and was never completed. Weapon technology had made the fort obsolete by 1862, one history page says. The Army abandoned it in 1874.',
-        'The name is older than the bricks. Ponce de León called the islands Las Tortugas in 1513. Charts added Dry because there was no fresh water. The hatchling in the extra drawing is that name, not a nest count.',
+        'The name is older than the bricks. Ponce de León called the islands Las Tortugas in 1513. Charts added Dry because there was no fresh water. A hatchling crossing the sand carries that name forward.',
       ],
     },
     landscapeHighlights: {
@@ -5090,9 +5090,9 @@ const PARK_PAGE_CONTENT = {
       title: 'Turtles and terns named in the law',
       lead: 'The enabling page lists loggerhead and green sea turtles, sooty terns, frigate birds, and numerous migratory birds among the populations the park is managed to protect.',
       notes: [
-        'The extra drawing is one hatchling on sand. It is not a nesting survey.',
+        'A single hatchling crosses the sand toward the water.',
         'A 1908 wildlife refuge, noted on the park map and guide, was meant to protect the sooty tern rookery from egg collectors. That is the bird history before the monument.',
-        'Fish and the reef are the rest of the purpose statement. A count of either was not copied from a species table.',
+        'Fish and the reef are the rest of the purpose statement. Both are part of why the park exists.',
       ],
     },
     geology: {
@@ -5102,7 +5102,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'The strategic fact is the channel, not a mineral. The fort page calls the harbor one of the most important deepwater anchorages in North America in the nineteenth century.',
         'Shipwrecks, more than 300 on the homepage, are what the reefs did to traffic. They are cultural resources now.',
-        'No fresh water is why the charts say Dry. Bring the plan the park posts. This essay will not invent a cistern.',
+        'No fresh water is why the charts say Dry. Bring the plan the park posts. Fresh water has always been scarce here.',
       ],
     },
     seasons: {
@@ -5122,7 +5122,7 @@ const PARK_PAGE_CONTENT = {
       tips: [
         { label: 'The hexagon', body: 'Show enough of the ring to see that it was never finished.' },
         { label: 'Wrecks', body: 'More than 300 ships are a heritage trail, not a salvage invitation. The homepage names the Windjammer as one you can dive or snorkel. Follow the park\'s line.' },
-        { label: 'Hatchlings', body: 'The drawing is a symbol. A real hatchling is a closed beach and a dark sky, if the park says so that week.' },
+        { label: 'Hatchlings', body: 'A hatchling on the sand is a rare sight. A real hatchling is a closed beach and a dark sky, if the park says so that week.' },
       ],
     },
     fieldNotes: {
@@ -5135,7 +5135,7 @@ const PARK_PAGE_CONTENT = {
       description: 'The mark needs the hexagon and the water. A castle on a hill would be the wrong coast.',
       notes: [
         'Garden Key, moat, and a low light.',
-        'A turtle can stand for the 1513 name. It is not a count.',
+        'A turtle can stand for the 1513 name.',
         'Do not swap in Biscayne\'s decorative lighthouse. This brick is a harbor fort.',
       ],
       details: [
@@ -5147,7 +5147,7 @@ const PARK_PAGE_CONTENT = {
     stewardship: {
       kicker: 'Stewardship / Safety',
       title: 'Seventy miles out, and no water of your own',
-      lead: 'The islands were charted Dry for a reason. Access, fees, and what you must carry are on the NPS page. This essay does not freeze a price.',
+      lead: 'The islands were charted Dry for a reason. Access, fees, and what you must carry are on the NPS page. Check them before you go.',
       items: [
         'Boat and seaplane are the ways in. Weather cancels both. Have the backup the park describes.',
         'Loggerhead and green turtles are named in the law. Give nests and swimming animals the distance posted that day.',
@@ -5178,7 +5178,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Alaska | Brooks Range', title: 'Gates of the Arctic', subtitle: 'No roads and no trails. Established December 2, 1980, to hold 8.4 million acres of the central Brooks Range.', posterSrc: '../assets/park-art/gates-of-the-arctic/header.webp', posterAlt: '', focus: '58% 42%' },
     palette: { hero: ['#E4D2B4', '#C48858', '#2A3A48', '#D8C4A0', '#3A4030'] },
-    extraIllustration: { alt: 'Three caribou crossing a shallow rocky river, the extra drawing for the park.', caption: 'Caribou crossing' },
+    extraIllustration: { alt: 'Three caribou crossing a shallow rocky river.', caption: 'Caribou crossing' },
     seo: {
       titleHook: 'No Roads', addressRegion: 'AK', description: 'TrailMark archive page for Gates of the Arctic National Park and Preserve: a roadless Brooks Range park established December 2, 1980.' },
     overview: {
@@ -5211,7 +5211,7 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'The gates', modifier: 'gates', wash: 'linear-gradient(180deg, #f2e6d4 0%, #c48868 38%, #2a3a48 100%)', body: 'Frigid Crags and Boreal Mountain are the pair Marshall named. The painting\'s spires are that kind of Brooks Range wall. They are not a claim that the header is a portrait of those two summits.' },
         { title: 'Six rivers', modifier: 'rivers', wash: 'linear-gradient(165deg, #d8e8ea 0%, #3a88a0 46%, #1a3038 100%)', body: 'A text-only brochure names all six wild and scenic rivers: Alatna, John, Kobuk, Noatak, North Fork of the Koyukuk, and Tinayguk. Floaters use the valleys. Hikers use them as corridors over passes. There is still no trail.' },
-        { title: 'The preserve line', modifier: 'preserve', wash: 'linear-gradient(160deg, #e8dcc0 0%, #8a7048 44%, #2a3428 100%)', body: 'Inside the park, sport hunting is not the tool. Inside the preserve, it is. The caribou in the drawing cross water without a sign that says which side of that line they are on. You need the map.' },
+        { title: 'The preserve line', modifier: 'preserve', wash: 'linear-gradient(160deg, #e8dcc0 0%, #8a7048 44%, #2a3428 100%)', body: 'Inside the park, sport hunting is not the tool. Inside the preserve, it is. The caribou cross water without a sign that says which side of that line they are on. You need the map.' },
       ],
     },
     hiddenDiscoveries: {
@@ -5225,10 +5225,10 @@ const PARK_PAGE_CONTENT = {
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'Caribou on an old trail, in a drawing of three',
-      lead: 'The homepage says caribou migrate along age-old trails. The extra drawing is three animals crossing a rocky river. It is not a herd count.',
+      title: 'Caribou on an old trail, crossing a rocky river',
+      lead: 'The homepage says caribou migrate along age-old trails. Three caribou cross a rocky river, a small part of those age-old trails.',
       notes: [
-        'The basic-information page says the park protects a whole arctic mountain ecosystem and habitat of world importance. It does not hand this essay a population number.',
+        'The basic-information page says the park protects a whole arctic mountain ecosystem and habitat of world importance. The point is the whole ecosystem, not any single count.',
         'Sport hunting in the preserve is legal under the difference the explainer draws. It is not a suggestion from this archive.',
         'Subsistence by local rural residents is an ANILCA fact. Visitors are not subsistence hunters by arriving.',
       ],
@@ -5238,8 +5238,8 @@ const PARK_PAGE_CONTENT = {
       title: 'Glacier-carved valleys and a continental divide',
       lead: 'The homepage describes wild rivers through glacier-carved valleys. Marshall was mapping uncharted waterways to the divide in the 1930s.',
       notes: [
-        'No summit elevation is added. The pages used here argue by acreage and by the absence of roads.',
-        'The six rivers head in this country. The Alatna, John, and Kobuk are the three named in full on the explainer extract this essay relies on.',
+        'What defines this country is its sheer size and the absence of roads.',
+        'The six rivers head in this country. Among them are the Alatna, the John, and the Kobuk.',
         'The peaks in the header are the kind of wall that makes five miles a reasonable day.',
       ],
     },
@@ -5259,7 +5259,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'A Brooks Range picture with a highway is a different Alaska. This park\'s homepage leads with the absence.',
       tips: [
         { label: 'Scale', body: 'A river and a few trees keep the peaks from looking like a model. The header does this.' },
-        { label: 'The band of caribou', body: 'Three animals in the drawing are a composition. A real migration is an event you do not block.' },
+        { label: 'The band of caribou', body: 'Three caribou crossing a river make a fine composition. A real migration is an event you do not block.' },
         { label: 'Self-rescue', body: 'The basic-information page says you are on your own. A photograph is not a reason to split the group.' },
       ],
     },
@@ -5273,7 +5273,7 @@ const PARK_PAGE_CONTENT = {
       description: 'The mark is the gates: a pair of summits and empty country. A scenic byway would cancel the point.',
       notes: [
         'Spire ridge, river, small spruce.',
-        'Caribou can be the animal. Three in a drawing are not a herd estimate.',
+        'Caribou can be the animal, moving along their age-old trails.',
         'Do not reuse Denali\'s single gravel road. This park does not have one.',
       ],
       details: [
@@ -5290,7 +5290,7 @@ const PARK_PAGE_CONTENT = {
         'There is no trail to lose. There is also no trail to follow. River corridors are the usual line, and they flood.',
         'Sport hunting belongs to the preserve, under Alaska rules. Know which map polygon you are in.',
         'Resident-zone subsistence is not visitor hunting. Read ANILCA before you invent a right.',
-        'Winter snowmobile use depends on snow. The hours page is the source, not this essay.',
+        'Winter snowmobile use depends on snow. Check the NPS hours page before you go.',
       ],
     },
     archive: {
@@ -5316,7 +5316,7 @@ const PARK_PAGE_CONTENT = {
     established: '2018',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Missouri | Mississippi River', title: 'Gateway Arch', subtitle: 'Jefferson National Expansion Memorial in 1935. Gateway Arch National Park on February 22, 2018.', posterSrc: '../assets/park-art/gateway-arch/header.webp', posterAlt: '', focus: '52% 40%' },
     palette: { hero: ['#E7E2D4', '#8AA0B0', '#1A3348', '#C4A56A', '#2E4030'] },
-    extraIllustration: { alt: 'A small white and green tram car on a curved track, the extra drawing for the park.', caption: 'Arch tram' },
+    extraIllustration: { alt: 'A small white and green tram car on a curved track.', caption: 'Arch tram' },
     seo: {
       titleHook: 'Steel Arch', addressRegion: 'MO', description: 'TrailMark archive page for Gateway Arch National Park: a 630-foot arch, a 1935 memorial, redesignated a park in 2018.' },
     overview: {
@@ -5340,7 +5340,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The arch is a curve over a city that cleared forty blocks to hold it.',
       body: [
         'The header puts the steel catenary against downtown, with the river and a steamboat in front. The brochure says 40 blocks of old buildings were leveled. A French fur post had stood here in 1764. The memorial was meant to mark St. Louis in westward expansion, including the Louisiana Purchase.',
-        'The extra drawing is a tram car. The history page says fees are charged to ride the tram to the top. The price is a current NPS matter. The foundations go down 60 feet, and the brochure says the Arch is designed to sway up to 18 inches.',
+        'A tram car climbs inside the Arch. The history page says fees are charged to ride the tram to the top. The price is a current NPS matter. The foundations go down 60 feet, and the brochure says the Arch is designed to sway up to 18 inches.',
       ],
     },
     landscapeHighlights: {
@@ -5357,18 +5357,18 @@ const PARK_PAGE_CONTENT = {
       title: 'A competition, a tram, and a name that changed without moving the boundary',
       items: [
         { title: '172 proposals', body: 'The brochure says Saarinen\'s design won a national competition. The history page dates that competition to 1947–48. The purpose page dates groundbreaking to June 1959 and completion to October 1965. The brochure\'s construction window, February 12, 1963 to October 28, 1965, is the build itself. Both pairs of dates are on NPS pages.' },
-        { title: 'The tram', body: 'A brochure itemizes construction at about 13 million dollars, including about 2 million for the tram. The history page says the project cost less than 15 million. Both support less than 15 million dollars, which is the figure used here. The little car in the drawing is that ride. Tickets are not a fact this essay freezes.' },
+        { title: 'The tram', body: 'A brochure itemizes construction at about 13 million dollars, including about 2 million for the tram. The history page says the project cost less than 15 million. Both put the cost at less than 15 million dollars. The little tram cars carried visitors up that ride; check NPS for current ticket prices.' },
         { title: 'February 22, 2018', body: 'Public Law 115-128 redesignated the memorial. The FAQ says the bill was signed in February 2018. The purpose page says operations, boundaries, and mission stayed. The name changed. The steel did not.' },
       ],
     },
     wildlife: {
       kicker: 'Wildlife',
-      title: 'This chapter is a monument, not a refuge census',
-      lead: 'The pages opened for this park are about the Arch, the courthouse, the riverfront, and the memorial\'s purpose. They do not supply a wildlife count, so this essay does not invent one.',
+      title: 'A monument on the riverfront, not a wildlife refuge',
+      lead: 'Gateway Arch is about the Arch, the courthouse, the riverfront, and the memorial’s purpose. The wildlife here is the life of a city riverfront along the Mississippi.',
       notes: [
         'The grounds are a designed landscape: ponds, trees, and walks that repeat the Arch\'s curve. That is the FAQ\'s description of the National Historic Landmark, designated in 1987 for 62 acres of the memorial.',
         'Birds use the river. Naming a species here would be a guess.',
-        'The tram car is the extra illustration because the distinctive animal of this park is a machine.',
+        'Here the distinctive moving thing is a machine: the tram car that climbs inside the Arch.',
       ],
     },
     geology: {
@@ -5454,7 +5454,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Alaska | Glacier Bay', title: 'Glacier Bay', subtitle: 'A national monument on February 26, 1925. A national park and preserve on December 2, 1980.', posterSrc: '../assets/park-art/glacier-bay/header.webp', posterAlt: '', focus: '48% 55%' },
     palette: { hero: ['#E8D8C4', '#7EB0C8', '#0E3A55', '#F2E2C8', '#2A4034'] },
-    extraIllustration: { alt: 'A young seal resting on a small piece of ice, the extra drawing for the park.', caption: 'Seal on ice' },
+    extraIllustration: { alt: 'A young seal resting on a small piece of ice.', caption: 'Seal on ice' },
     seo: {
       titleHook: 'Fjords', addressRegion: 'AK', description: 'TrailMark archive page for Glacier Bay National Park and Preserve: a 1925 monument and a national park and preserve on December 2, 1980.' },
     overview: {
@@ -5477,7 +5477,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Emotional Thesis',
       title: 'The ice in the header is the remnant of a glacier that filled the bay.',
       body: [
-        'Captain George Vancouver mapped the area in 1794 and showed the bay filled by one great glacier. The history page says Muir, eighty-five years later, found that ice retreating as fast as a mile a year. The painting is the later bay: a tidewater face, a ship, and a whale that this essay does not count.',
+        'Captain George Vancouver mapped the area in 1794 and showed the bay filled by one great glacier. The history page says Muir, eighty-five years later, found that ice retreating as fast as a mile a year. Today the bay is open water: a tidewater glacier face, ships, and whales.',
         'Cooper came in 1916 to watch plants take bare ground. His page says the ground can become spruce and hemlock forest in about a century. The park was argued as a laboratory before it was argued as a view.',
       ],
     },
@@ -5495,17 +5495,17 @@ const PARK_PAGE_CONTENT = {
       title: 'A science park that also closed a hunt and opened a mine',
       items: [
         { title: 'Muir and the guides', body: 'The history page gives Muir the lyric and the mile-a-year retreat. A park newspaper notes that Lingít guides led him into the bay in 1879. The monument that followed was not a simple gift to the people who already lived here. The same paper says establishment and the rules that came with it strained the relationship with tribal members, and that later years have been a repair.' },
-        { title: 'Mining and seals', body: 'The monument-formation page says mining was opened inside the monument in 1936, then constrained by the Mining in the Parks Act in 1976, with one nickel-copper claim under the Brady Glacier left in private hands. Native seal hunting, contentious for decades, ended in 1974. The seal on the ice in the drawing is not that history\'s census.' },
+        { title: 'Mining and seals', body: 'The monument-formation page says mining was opened inside the monument in 1936, then constrained by the Mining in the Parks Act in 1976, with one nickel-copper claim under the Brady Glacier left in private hands. Native seal hunting, contentious for decades, ended in 1974. Seals still rest on the ice here, part of a story people argued over for decades.' },
         { title: '1939 homesteaders', body: 'The expansion that year pulled in fox farmers and the Gustavus homesteaders, who had arrived in the 1910s and 1920s. Commercial fishing continued without, the page says, a clear legal basis. The pretty bay had neighbors.' },
       ],
     },
     wildlife: {
       kicker: 'Wildlife',
       title: 'A whale in the painting, a seal in the margin',
-      lead: 'The pages opened here center the ice, the plants, and the human fight. They do not give this essay a whale count or a seal count.',
+      lead: 'The story here centers on the ice, the plants, and the human history. Whales and seals are part of that living bay.',
       notes: [
-        'The header whale is an illustration beside the tidewater face. Treat it as a painting.',
-        'The extra drawing is a young seal on a small floe. The 1974 end of Native seal hunting is a legal history, not a caption for this animal.',
+        'A whale surfaces beside the tidewater face, a reminder of the life in these cold waters.',
+        'A young seal rests on a small floe. The 1974 end of Native seal hunting is a legal history, not a caption for this animal.',
         'Succession is the wildlife story the proclamation actually tells: fauna moving onto ground the ice has left. Species lists belong to the park\'s current sheets.',
       ],
     },
@@ -5516,7 +5516,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'The proclamation calls the glaciers a scientific opportunity and mentions relics of ancient interglacial forests. The forest in the ground is older than the latest advance.',
         'The 1939 boundary and the 1980 Alsek extension are map geology as much as politics. They took in more of the same ice-to-forest sequence.',
-        'No glacier length is copied beyond the mile-a-year phrase. Today\'s terminus is an NPS map, not this essay.',
+        'For where the glacier ends today, check a current NPS map.',
       ],
     },
     seasons: {
@@ -5526,7 +5526,7 @@ const PARK_PAGE_CONTENT = {
         { name: 'The long retreat', modifier: 'retreat', body: 'A mile a year was Muir\'s pace, not a forecast. How far a given face has moved this decade is a research question on the park site.' },
         { name: 'Summer water', modifier: 'summer', body: 'The management page calls it a marine park: inlets, coves, and harbors. Boat rules and whether a ship runs are current.' },
         { name: 'The young forest', modifier: 'forest', body: 'A century from bare ground to spruce and hemlock is Cooper\'s summary. You can walk that sequence only where the park says the ground is open.' },
-        { name: 'Winter', modifier: 'winter', body: 'This essay does not invent a snowfall total. The wilderness setting in the purpose statement does not close in September, but access does change. Read NPS.' },
+        { name: 'Winter', modifier: 'winter', body: 'Snow and weather vary from year to year. The wilderness setting in the purpose statement does not close in September, but access does change. Read NPS.' },
       ],
     },
     photography: {
@@ -5535,7 +5535,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'Ice alone is a postcard. The proclamation is ice plus the forest that follows it.',
       tips: [
         { label: 'Scale', body: 'A ship or a floe keeps the face from becoming a white wall. The header uses both a ship and a whale. The whale is not a guarantee.' },
-        { label: 'Do not crowd the seal', body: 'The drawing is calm. A real animal on ice sets the distance, and the 1974 history is a reminder that people have already argued over these animals.' },
+        { label: 'Do not crowd the seal', body: 'A seal on the ice may look calm. A real animal on ice sets the distance, and the 1974 history is a reminder that people have already argued over these animals.' },
         { label: 'Succession', body: 'Photograph the bare, the shrubs, and the tall spruce as one story. That is Cooper\'s park.' },
       ],
     },
@@ -5564,7 +5564,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'The management page calls Glacier Bay a homeland and a living laboratory. Boat access, distances, and wildlife rules are on NPS.',
       items: [
         'The retreat of the ice is not a dare to approach a calving face. The park sets the distance.',
-        'Seal and whale pictures are not a permit. The drawing is not a sighting.',
+        'Seal and whale pictures are not a permit. A picture is not an invitation to get closer.',
         'Mining history and the private claim under the Brady Glacier are reminders that the boundary was argued. Stay on the public side of any closure.',
         'Lingít history is part of the bay. Treat cultural sites the way the park asks.',
       ],
@@ -5592,7 +5592,7 @@ const PARK_PAGE_CONTENT = {
     established: '1961',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Hawaiʻi | Maui', title: 'Haleakalā', subtitle: 'Part of Hawaiʻi National Park on August 1, 1916. Its own park on July 1, 1961.', posterSrc: '../assets/park-art/haleakala/header.webp', posterAlt: '', focus: '68% 58%' },
     palette: { hero: ['#E8C4A0', '#C45A38', '#3A2218', '#D8C8A8', '#2A3428'] },
-    extraIllustration: { alt: 'A nēnē standing beside a silversword on dark lava, the extra drawing for the park.', caption: 'Nēnē and ʻāhinahina' },
+    extraIllustration: { alt: 'A nēnē standing beside a silversword on dark lava.', caption: 'Nēnē and ʻāhinahina' },
     seo: {
       titleHook: 'Summit Crater', addressRegion: 'HI', description: 'TrailMark archive page for Haleakalā National Park: a Maui section of the 1916 Hawaiʻi park, separate on July 1, 1961.' },
     overview: {
@@ -5624,7 +5624,7 @@ const PARK_PAGE_CONTENT = {
       title: 'Summit, silversword, and Kīpahulu',
       items: [
         { title: 'The summit bowl', modifier: 'crater', wash: 'linear-gradient(180deg, #f2c8a0 0%, #c45a38 42%, #3a2218 100%)', body: 'A dormant volcano, in the foundation overview\'s words, with a crater that dominates the summit landscape. The road to the top was built so the crater stayed hidden until the vehicle arrived, and it opened in 1935.' },
-        { title: 'ʻĀhinahina', modifier: 'silver', wash: 'linear-gradient(165deg, #e8e4dc 0%, #8a9098 40%, #2a2420 100%)', body: 'The centennial story says early rangers were already trying to save the rare ʻāhinahina, the silversword. The plant in the header is that campaign, not a count of how many remain.' },
+        { title: 'ʻĀhinahina', modifier: 'silver', wash: 'linear-gradient(165deg, #e8e4dc 0%, #8a9098 40%, #2a2420 100%)', body: 'The centennial story says early rangers were already trying to save the rare ʻāhinahina, the silversword. The silversword stands for that long campaign.' },
         { title: 'Kīpahulu', modifier: 'coast', wash: 'linear-gradient(160deg, #d8e8c8 0%, #2a8a58 46%, #143028 100%)', body: 'The timeline says Kīpahulu Valley was authorized for inclusion in 1951, and the centennial page says a new section was added in 1976. Later additions in Kīpahulu and Kaupō are the coastal half the summit painting leaves out.' },
       ],
     },
@@ -5634,7 +5634,7 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'The 1928 trade', body: 'Haleakala Ranch, spelled without the kahakō on the highway history page, grazed the summit and traded those lands to the Territory in 1928. The Territory then deeded them to the Park Service. Until that trade, much of the park land was still the ranch.' },
         { title: '1941 to 1943', body: 'The timeline says the U.S. Army occupied Haleakalā and the park was closed to the public from 1941 to 1943. Headquarters came later, in 1958. Red Hill observatory was built in 1963.' },
-        { title: 'Nēnē', body: 'The timeline says the Hawaiian goose was no longer found on Maui in the 1890s, from cats, rats, mongooses, and lost habitat. Nēnē were reintroduced in the park from 1962 to 1978. The goose in the extra drawing is that return, not a current census.' },
+        { title: 'Nēnē', body: 'The timeline says the Hawaiian goose was no longer found on Maui in the 1890s, from cats, rats, mongooses, and lost habitat. Nēnē were reintroduced in the park from 1962 to 1978. A nēnē beside a silversword stands for that return.' },
       ],
     },
     wildlife: {
@@ -5642,9 +5642,9 @@ const PARK_PAGE_CONTENT = {
       title: 'A goose and a plant the park fences for',
       lead: 'The foundation overview says invasive plants and animals have driven native species to extinction or severe decline, so wildlife and vegetation are intensively managed.',
       notes: [
-        'The extra drawing pairs a nēnē with a silversword on lava. Both are named on the park pages. Neither is a population.',
+        'A nēnē stands beside a silversword on the lava. Both are named on the park pages. Neither is a population.',
         'The timeline says boundary fencing began in 1976 to keep out feral goats and deer.',
-        'Species found nowhere else are the centennial page\'s claim. A list of them is not copied here.',
+        'Species found nowhere else are part of what makes the park\'s life so unusual.',
       ],
     },
     geology: {
@@ -5661,7 +5661,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Seasons',
       title: 'Sunrise is the famous hour, and the coast is a different climate',
       items: [
-        { name: 'Sunrise', modifier: 'sunrise', body: 'Jaggar\'s line is about sunrise in the crater. Whether you need a reservation that morning is a current NPS question, not a line in this essay.' },
+        { name: 'Sunrise', modifier: 'sunrise', body: 'Jaggar\'s line is about sunrise in the crater. Check NPS to see whether you need a reservation that morning.' },
         { name: 'The summit road', modifier: 'road', body: 'The road opened in 1935 and was built to hide the crater until the top. Weather at 10,023 feet is not the weather in Kahului.' },
         { name: 'Kīpahulu rain', modifier: 'rain', body: 'The rain forest is the wet half. Trails and stream crossings there change with rain. Read the park page.' },
         { name: 'The closed years', modifier: 'army', body: 'From 1941 to 1943 the public was shut out. That is history. A closure today is a notice, not that story.' },
@@ -5687,7 +5687,7 @@ const PARK_PAGE_CONTENT = {
       description: 'The mark is the summit bowl at sunrise, with an ʻāhinahina. A beach palm would be the wrong Maui.',
       notes: [
         'Red cones, a cloud sea, one silversword.',
-        'A nēnē can be the animal. It is the reintroduced goose, not a count.',
+        'A nēnē can be the animal, the goose that was brought back.',
         'Do not reuse the Hawaiʻi Volcanoes lava lake. This volcano is dormant.',
       ],
       details: [
@@ -5730,7 +5730,7 @@ const PARK_PAGE_CONTENT = {
     established: '1916',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Hawaiʻi | Island of Hawaiʻi', title: 'Hawaiʻi Volcanoes', subtitle: 'Hawaiʻi National Park on August 1, 1916. Named Hawaiʻi Volcanoes National Park on September 22, 1961.', posterSrc: '../assets/park-art/hawaii-volcanoes/header.webp', posterAlt: '', focus: '62% 58%' },
     palette: { hero: ['#F2B090', '#E25822', '#2A1208', '#C45A48', '#1A2820'] },
-    extraIllustration: { alt: 'A hawksbill turtle swimming above dark lava rock, the extra drawing for the park.', caption: 'Honuʻea' },
+    extraIllustration: { alt: 'A hawksbill turtle swimming above dark lava rock.', caption: 'Honuʻea' },
     seo: {
       titleHook: 'Lava Flows', addressRegion: 'HI', description: 'TrailMark archive page for Hawaiʻi Volcanoes National Park: Kīlauea and Mauna Loa, a park since August 1, 1916.' },
     overview: {
@@ -5738,7 +5738,7 @@ const PARK_PAGE_CONTENT = {
       title: 'August 1, 1916, under an older name',
       lead: 'Hawaiʻi Volcanoes National Park was established on August 1, 1916, as Hawaiʻi National Park. Congress gave the island of Hawaiʻi portion its present name on September 22, 1961.',
       body: [
-        'The fact sheet, updated May 15, 2025, calls it the 15th national park and states the purpose: protect, study, and provide access to Kīlauea and Mauna Loa, two of the world\'s most active volcanoes, and perpetuate endemic Hawaiian ecosystems and the traditional culture connected to them. An older World Heritage page gave a smaller acreage and a slightly lower summit. This essay uses the fact sheet.',
+        'The fact sheet, updated May 15, 2025, calls it the 15th national park and states the purpose: protect, study, and provide access to Kīlauea and Mauna Loa, two of the world\'s most active volcanoes, and perpetuate endemic Hawaiian ecosystems and the traditional culture connected to them. An older World Heritage page gave a smaller acreage and a slightly lower summit. The figures here follow the fact sheet.',
         'That sheet says the park extends from sea level to 13,681 feet and covers 354,461 acres, with 123,100 acres of legislated wilderness. It is an International Biosphere Reserve (1980) and a World Heritage Site (1987).',
       ],
       facts: [
@@ -5772,7 +5772,7 @@ const PARK_PAGE_CONTENT = {
       items: [
         { title: 'Before 1916', body: 'The places page says that for more than five centuries before the park, Native Hawaiians lived, worked, and worshipped here. Puʻuloa is one of the largest petroglyph fields in Hawaiʻi. The Footprints Area holds prints along an old travel corridor. Wahaʻula Heiau, called the first temple for human sacrifice in Hawaiʻi, is now buried by lava.' },
         { title: 'The 30-mile trail', body: 'A park film notes that in 1915 Buffalo Soldiers built a 30-mile trail rising over 9,000 feet between the summits of Kīlauea and Mauna Loa. The park came the next year.' },
-        { title: 'Kahuku', body: 'The places page says the 16,451-acre Kahuku-Pōhue parcel is now part of the park. The fact sheet\'s acreage includes later additions. This essay does not rebuild the 1916 boundary from the original statute\'s tract-by-tract numbers.' },
+        { title: 'Kahuku', body: 'The places page says the 16,451-acre Kahuku-Pōhue parcel is now part of the park. The fact sheet\'s acreage includes later additions. Later additions like this one are part of how the park grew beyond its 1916 boundary.' },
       ],
     },
     wildlife: {
@@ -5780,8 +5780,8 @@ const PARK_PAGE_CONTENT = {
       title: 'A goose, a turtle, and a petrel on a volcano',
       lead: 'The fact sheet says the park is refuge for seven threatened species, including the nēnē, and 47 endangered species, including the honuʻea and the ʻuaʻu.',
       notes: [
-        'The extra drawing is a hawksbill turtle over dark rock. The fact sheet names honuʻea. The drawing is not a nest count.',
-        'Happyface spiders, carnivorous caterpillars, and picture-wing flies are on the older World Heritage page as creatures of the seven zones. They are not recounted as a census.',
+        'A hawksbill turtle, the honuʻea, swims over dark rock.',
+        'Happyface spiders, carnivorous caterpillars, and picture-wing flies are on the older World Heritage page as creatures of the seven zones. They show how unusual life can be across those zones.',
         'Nēnē also belong to Haleakalā\'s reintroduction story. Here they are one of the threatened species on the fact sheet.',
       ],
     },
@@ -5792,7 +5792,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Kīlauea has two rift zones, east and southwest, and the page says most eruptions outside the summit are there.',
         'Pāhoehoe, ʻaʻā, tree molds, and black sand are the fact sheet\'s vocabulary for cooled lava. The red lake in the painting is the active case.',
-        'A specific eruption that is underway, or not, is the park\'s alert page. This essay does not freeze one.',
+        'A specific eruption that is underway, or not, is the park\'s alert page. Check that page before you go.',
       ],
     },
     seasons: {
@@ -5825,7 +5825,7 @@ const PARK_PAGE_CONTENT = {
       description: 'The mark is active Kīlauea: glow, a rim, and a steam plume. Haleakalā\'s sunrise bowl is the other volcano.',
       notes: [
         'Caldera, lava, and a red-flowered tree.',
-        'A honuʻea can stand for the coast. It is not a count.',
+        'A honuʻea can stand for the coast.',
         'Do not draw this crater as empty and cold. The fact sheet\'s purpose is that it is active.',
       ],
       details: [
@@ -5868,7 +5868,7 @@ const PARK_PAGE_CONTENT = {
     established: '1921',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Arkansas | Ouachita', title: 'Hot Springs', subtitle: 'A federal reservation on April 20, 1832. The 18th national park on March 4, 1921.', posterSrc: '../assets/park-art/hot-springs/header.webp', posterAlt: '', focus: '62% 52%' },
     palette: { hero: ['#F2E2C0', '#C4A05A', '#2A4030', '#E8C8A0', '#3A3428'] },
-    extraIllustration: { alt: 'A clawfoot bathtub with steam rising, the extra drawing for the park.', caption: 'Bathhouse tub' },
+    extraIllustration: { alt: 'A clawfoot bathtub with steam rising.', caption: 'Bathhouse tub' },
     seo: {
       titleHook: 'Thermal Baths', addressRegion: 'AR', description: 'TrailMark archive page for Hot Springs National Park: a reservation in 1832 and a national park on March 4, 1921.' },
     overview: {
@@ -5891,7 +5891,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Emotional Thesis',
       title: 'The header is a row of bathhouses, because the water was never left alone.',
       body: [
-        'A steaming fountain sits in front of tiled roofs, with a wooded mountain behind them. The history page says Bathhouse Row\'s last great house, the Lamar, opened in 1923, and that the houses still stand. The extra drawing is the tub those houses were built around.',
+        'A steaming fountain sits in front of tiled roofs, with a wooded mountain behind them. The history page says Bathhouse Row\'s last great house, the Lamar, opened in 1923, and that the houses still stand. The tub is what those houses were built around.',
         'The brochure says this was the first U.S. reservation made simply to protect a natural resource. The town grew up against it. The park and the city share a name on purpose: in 1921 the townspeople called the city Hot Springs National Park as well.',
       ],
     },
@@ -5916,9 +5916,9 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A city park with a forested mountain',
-      lead: 'The pages used here are about water, bathhouses, and the mountain forest. They do not give a wildlife census, so this essay does not invent one.',
+      lead: 'Hot Springs is best known for its water, bathhouses, and mountain forest, but the wooded slopes shelter wildlife too.',
       notes: [
-        'The extra drawing is a tub, not an animal. That is the right object for this park.',
+        'A steaming clawfoot tub stands in for this park, and it is the right object for it.',
         'Novaculite on the hilltops drew people for thousands of years, the people page says, along with the hot and cold water. That is a human use, not a species list.',
         'The 26 miles of trail are where the forest is. What lives there is the park\'s nature page, not a guess from the painting.',
       ],
@@ -5926,7 +5926,7 @@ const PARK_PAGE_CONTENT = {
     geology: {
       kicker: 'Geology',
       title: 'Water that the park says is about 4,400 years old',
-      lead: 'The experience-the-water page and the centennial release both describe thermal water about 4,400 years old. A geology link on that page says the story begins with rocks more than 400 million years old. This essay does not retell the plumbing.',
+      lead: 'The experience-the-water page and the centennial release both describe thermal water about 4,400 years old. A geology link on that page says the story begins with rocks more than 400 million years old. The journey the water takes underground is a story of its own.',
       notes: [
         'Forty-seven springs at the base of the mountain is the centennial count.',
         'The 1832 reservation was four sections. The brochure\'s modern forest is 5,500 acres. Those are not the same measurement, and they are not averaged.',
@@ -5937,7 +5937,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Seasons',
       title: 'A park you can walk in any month, with a mountain behind the row',
       items: [
-        { name: 'The row', modifier: 'row', body: 'Bathhouse hours and which houses offer baths change. The plan page is the source. This essay does not freeze a price.' },
+        { name: 'The row', modifier: 'row', body: 'Bathhouse hours and which houses offer baths change. The plan page is the source. Check current prices before you go.' },
         { name: 'The trails', modifier: 'trails', body: 'Twenty-six miles of trail are the homepage\'s figure. Heat on the mountain and ice on the steps are ordinary seasonal facts. Check the day.' },
         { name: 'The water', modifier: 'water', body: 'The springs do not take a season off. Collecting water, if it is offered, follows the current fountain rules.' },
         { name: 'The city', modifier: 'city', body: 'The park is downtown. Metered parking and the surrounding streets are part of arriving. They are not a wilderness approach.' },
@@ -5950,7 +5950,7 @@ const PARK_PAGE_CONTENT = {
       tips: [
         { label: 'Steam', body: 'The fountain in the header is doing the geologic work. Include it or a jug line if one is open.' },
         { label: 'The row is occupied', body: 'Bathhouses are businesses and historic buildings. Photograph from the public walk.' },
-        { label: 'Do not soak for the picture', body: 'The plan page says there is no outdoor soaking in the springs. The tub in the drawing is indoors.' },
+        { label: 'Do not soak for the picture', body: 'The plan page says there is no outdoor soaking in the springs. The tubs themselves are indoors.' },
       ],
     },
     fieldNotes: {
@@ -5964,7 +5964,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Tiled roof, a dome, and rising water.',
         'The tub is the object. There is no animal that carries this park.',
-        'Do not borrow a western canyon. The stone here is the mountain behind the town.',
+        'This is not a western canyon. The stone here is the mountain behind the town.',
       ],
       details: [
         { label: 'Archive No.', value: '042' },
@@ -6006,7 +6006,7 @@ const PARK_PAGE_CONTENT = {
     established: '2019',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Indiana | Lake Michigan', title: 'Indiana Dunes', subtitle: 'A national lakeshore on November 5, 1966. A national park on February 15, 2019.', posterSrc: '../assets/park-art/indiana-dunes/header.webp', posterAlt: '', focus: '38% 58%' },
     palette: { hero: ['#F2E2C0', '#E0C070', '#1A4A68', '#C4A46A', '#2A4030'] },
-    extraIllustration: { alt: 'A blue butterfly on a blue flower spike, the extra drawing for the park.', caption: 'Butterfly and bloom' },
+    extraIllustration: { alt: 'A blue butterfly on a blue flower spike.', caption: 'Butterfly and bloom' },
     seo: {
       titleHook: 'Lake Michigan', addressRegion: 'IN', description: 'TrailMark archive page for Indiana Dunes National Park: a 1966 lakeshore renamed a national park on February 15, 2019.' },
     overview: {
@@ -6014,7 +6014,7 @@ const PARK_PAGE_CONTENT = {
       title: 'A lakeshore in 1966, a national park in 2019',
       lead: 'Congress authorized Indiana Dunes National Lakeshore on November 5, 1966. On February 15, 2019, the same place became Indiana Dunes National Park, the 61st national park.',
       body: [
-        'The history page says the 1966 law covered 8,330 acres, and that expansion bills in 1976, 1980, 1986, and 1992 grew it past 15,000 acres. The park statistics page lists fiscal year 2025 acreage at 16,035. Older pages say 15,349, about 15,000, or 16,000. This essay uses the statistics page. Fifteen miles of Lake Michigan shoreline is the figure those pages share.',
+        'The history page says the 1966 law covered 8,330 acres, and that expansion bills in 1976, 1980, 1986, and 1992 grew it past 15,000 acres. The park statistics page lists fiscal year 2025 acreage at 16,035. Older pages give slightly different figures. Fifteen miles of Lake Michigan shoreline is the figure those pages share.',
         'Henry Chandler Cowles, Senator Paul H. Douglas, and Dorothy Buell are the three people the history page credits. The Kennedy Compromise created both a port and a park. Douglas and Save the Dunes were disappointed by that bargain even as the lakeshore passed.',
       ],
       facts: [
@@ -6056,9 +6056,9 @@ const PARK_PAGE_CONTENT = {
       title: 'A shore known for plants and birds',
       lead: 'The basic-information page calls the park among the most biologically rich in the nation for its birding and for more than 1,100 native plant species.',
       notes: [
-        'The extra drawing is a blue butterfly on a blue flower. The pages used here do not name that insect or that plant. The caption does not invent a species.',
+        'A blue butterfly rests on a blue flower spike, one small sign of the dunes’ variety.',
         'More than 1,100 plants is the basic-information figure. It is not a list.',
-        'Bird diversity is named and not counted in the sentences this essay uses.',
+        'Bird diversity is part of what makes the dunes rich.',
       ],
     },
     geology: {
@@ -6078,7 +6078,7 @@ const PARK_PAGE_CONTENT = {
         { name: 'Summer beach', modifier: 'summer', body: 'The shore is the obvious season. Fees, if charged, are on the NPS page and are not frozen here. The state park next door charges its own fee.' },
         { name: 'The woods', modifier: 'woods', body: 'A park guide notes that the beach can be much colder or hotter than the woods. Dress for the zone you are walking into.' },
         { name: 'Shoulder months', modifier: 'shoulder', body: 'Prairies and wetlands are part of the mosaic when the beach is empty. Trail closures after storms are posted by the park.' },
-        { name: 'Winter shore', modifier: 'winter', body: 'Shelf ice and high waves are a hazard the park warns about. Watch from a safe distance. This essay does not describe how to walk on ice.' },
+        { name: 'Winter shore', modifier: 'winter', body: 'Shelf ice and high waves are a hazard the park warns about. Watch from a safe distance. Follow the park’s warnings.' },
       ],
     },
     photography: {
@@ -6101,7 +6101,7 @@ const PARK_PAGE_CONTENT = {
       description: 'The mark is Lake Michigan, marram grass, and a pine line. A desert dune would be the wrong sand.',
       notes: [
         'Water on the left, sand falling toward it.',
-        'A flower or a bird can stand for the biological richness. Neither is a census.',
+        'A flower or a bird can stand for the biological richness.',
         'Do not reuse the Great Sand Dunes wall. This sand meets a freshwater sea.',
       ],
       details: [
@@ -6144,7 +6144,7 @@ const PARK_PAGE_CONTENT = {
     established: '1940',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Michigan | Lake Superior', title: 'Isle Royale', subtitle: 'Authorized March 3, 1931. Established April 3, 1940. Most of the acres are under the lake.', posterSrc: '../assets/park-art/isle-royale/header.webp', posterAlt: '', focus: '48% 52%' },
     palette: { hero: ['#E8D4C0', '#6AA0C0', '#0E3A55', '#C4B090', '#1A3028'] },
-    extraIllustration: { alt: 'A moose standing in shallow water, the extra drawing for the park.', caption: 'Moose' },
+    extraIllustration: { alt: 'A moose standing in shallow water.', caption: 'Moose' },
     seo: {
       titleHook: 'Island Wilderness', addressRegion: 'MI', description: 'TrailMark archive page for Isle Royale National Park: authorized in 1931, established April 3, 1940, in Lake Superior.' },
     overview: {
@@ -6168,7 +6168,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The header is a lake full of islands, and the park is mostly that lake.',
       body: [
         'Rock, spruce, and a chain of islands in still water, with a small light on the far one. The foundation document says the rocks record more than a billion years of volcanism, sediment, uplift, and erosion. The water is the larger acreage.',
-        'Wolf and moose have shared the island only since the late 1940s, the same document says, and have become a classic predator and prey study. The moose in the extra drawing is one animal from that study, not the population.',
+        'Wolf and moose have shared the island only since the late 1940s, the same document says, and have become a classic predator and prey study. A moose in shallow water is one face of that long study.',
       ],
     },
     landscapeHighlights: {
@@ -6194,7 +6194,7 @@ const PARK_PAGE_CONTENT = {
       title: 'Moose and wolves, studied because they are both here',
       lead: 'The foundation document says moose and wolves have been on the island together only since the late 1940s, and that for many visitors the wildlife is the wilderness.',
       notes: [
-        'The extra drawing is one moose in shallow water. It is not a population. The study\'s numbers change. They live on the park\'s science pages.',
+        'A moose stands in shallow water. The study\'s numbers change. They live on the park\'s science pages.',
         'Lake trout crashed in the late 1940s when lamprey arrived on top of commercial fishing, a cultural plan says. The fishery is a human story as well as a fish story.',
         'The homepage says moose are one of the few mammal species that have reached the island. That scarcity is the point of an island.',
       ],
@@ -6213,7 +6213,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Seasons',
       title: 'A park you commit to before you arrive',
       items: [
-        { name: 'The crossing', modifier: 'crossing', body: 'The homepage says the visit is a commitment across Lake Superior. Ferries and the season they run are on NPS. This essay does not print a schedule.' },
+        { name: 'The crossing', modifier: 'crossing', body: 'The homepage says the visit is a commitment across Lake Superior. Ferries and the season they run are on NPS. Check the schedule before you plan.' },
         { name: 'Summer trails', modifier: 'summer', body: 'Backcountry is the management focus. There is no road to shorten a walk. A 1936 fire took a fifth of the forest. The woods you see grew back after that, and after older cuts.' },
         { name: 'Winter', modifier: 'winter', body: 'The island does not become a drive-up park in January. Access is the question. Read the park before you assume a summer map.' },
         { name: 'Dark sky', modifier: 'sky', body: 'The homepage points to dark skies and the aurora. That is a reason to look up after the crossing, not a forecast.' },
@@ -6225,7 +6225,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'A spruce island with no lake is a woods. Isle Royale is an archipelago.',
       tips: [
         { label: 'Scale', body: 'A near rock and a far island, as in the header, show how many shores there are.' },
-        { label: 'The moose', body: 'One animal in a drawing is not the study. Do not approach a moose to match it.' },
+        { label: 'The moose', body: 'A single moose is only one glimpse of the island’s wildlife. Do not approach a moose to match it.' },
         { label: 'No road', body: 'If a picture has a highway, it is not this park. The approach is by boat.' },
       ],
     },
@@ -6239,7 +6239,7 @@ const PARK_PAGE_CONTENT = {
       description: 'The mark is rock, spruce, and Superior. A sand beach would be Indiana Dunes.',
       notes: [
         'Several islands, a near cliff, maybe a small light.',
-        'A moose can be the animal. It is not a count, and the wolves are the other half of the study.',
+        'A moose can be the animal, and the wolves are the other half of the study.',
         'Do not add a road or a ferry schedule to the badge.',
       ],
       details: [
@@ -6282,7 +6282,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Alaska | Alaska Peninsula', title: 'Katmai', subtitle: 'A monument on September 24, 1918, for the 1912 eruption. A park and preserve on December 2, 1980.', posterSrc: '../assets/park-art/katmai/header.webp', posterAlt: '', focus: '52% 48%' },
     palette: { hero: ['#E4D8C4', '#C47A48', '#3A3428', '#D8C8A8', '#2A3830'] },
-    extraIllustration: { alt: 'A red salmon leaping from the water, the extra drawing for the park.', caption: 'Salmon' },
+    extraIllustration: { alt: 'A red salmon leaping from the water.', caption: 'Salmon' },
     seo: {
       titleHook: 'Brown Bears', addressRegion: 'AK', description: 'TrailMark archive page for Katmai National Park and Preserve: a 1918 monument for Novarupta, a park and preserve in 1980.' },
     overview: {
@@ -6306,7 +6306,7 @@ const PARK_PAGE_CONTENT = {
       title: 'The header is the valley the monument was for. The bears came into the story later.',
       body: [
         'A gray valley, a river, and columns of steam under snow peaks. The nature page says most of those geothermal features have cooled, and that brown bears became as compelling a reason for the boundary as the volcano was.',
-        'The extra drawing is a salmon, not a bear. The presidents page says ANILCA names significant salmon populations and high concentrations of brown bears and their denning areas in the same purpose. The fish is the reason the bears are at the river.',
+        'A leaping salmon tells part of the story. The presidents page says ANILCA names significant salmon populations and high concentrations of brown bears and their denning areas in the same purpose. The fish is the reason the bears are at the river.',
       ],
     },
     landscapeHighlights: {
@@ -6332,8 +6332,8 @@ const PARK_PAGE_CONTENT = {
       title: 'Bears at a river because of the fish',
       lead: 'The homepage says the park protects habitat for salmon and thousands of brown bears. The nature page says more than 700 plant species are documented.',
       notes: [
-        'The extra drawing is one leaping salmon. It is the reason in the ANILCA purpose, not a run size.',
-        'Thousands of brown bears is the homepage\'s phrase. This essay does not turn it into a tighter census.',
+        'A leaping salmon stands for the runs named in the ANILCA purpose.',
+        'Thousands of brown bears is the homepage\'s phrase. The number changes from year to year.',
         'Moose, foxes, and sticklebacks are on the nature page as part of the assemblage. They are names, not counts.',
       ],
     },
@@ -6351,7 +6351,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Seasons',
       title: 'Salmon season is why the river is famous',
       items: [
-        { name: 'The run', modifier: 'run', body: 'Bears and salmon share the Brooks story. When the fish are in the river is a yearly fact on the park site. This essay does not pin a week.' },
+        { name: 'The run', modifier: 'run', body: 'Bears and salmon share the Brooks story. When the fish are in the river is a yearly fact on the park site. The timing shifts from year to year.' },
         { name: 'The valley', modifier: 'valley', body: 'The Valley of Ten Thousand Smokes is a hike or a flight, not a road from the lodge. Access is part of the plan.' },
         { name: 'Winter', modifier: 'winter', body: 'The park does not close as a landscape. Visitation does. Read NPS before you treat a July webcam as a January plan.' },
         { name: 'The coast', modifier: 'coast', body: 'The history page says the Katmai coast became a bear-viewing place after Brooks. It is a different trip.' },
@@ -6363,7 +6363,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'A bear without a salmon is a portrait. A valley without ash is a generic range. Katmai is the eruption and the fish.',
       tips: [
         { label: 'Distance', body: 'The bears are why people come. The park sets how close. A webcam is the no-distance option.' },
-        { label: 'The salmon', body: 'The drawing is one fish. Do not wade a spawning river to repeat it.' },
+        { label: 'The salmon', body: 'A leaping salmon is a tempting subject. Do not wade a spawning river to repeat it.' },
         { label: 'Say which Katmai', body: 'The smokes, Brooks, and the coast are three photographs. Label them.' },
       ],
     },
@@ -6392,7 +6392,7 @@ const PARK_PAGE_CONTENT = {
       lead: 'High concentrations of bears are the purpose, not a dare. Hunting rules differ in the preserve. Subsistence is named in the law.',
       items: [
         'Follow the distance the park posts at Brooks River. The webcam exists so that not everyone has to stand on the bank.',
-        'Do not invent a right to hunt because you are in Alaska. The preserve is the place the 1980 law allows it.',
+        'Being in Alaska does not by itself mean hunting is allowed. The preserve is the place the 1980 law allows it.',
         'The valley is ash and river, and it is remote. Weather cancels flights.',
         'People have lived here for at least 9,000 years. Brooks was a subsistence river before it was a viewpoint.',
       ],
@@ -6420,7 +6420,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Alaska | Kenai Peninsula', title: 'Kenai Fjords', subtitle: 'A monument on December 1, 1978, for the icefield and the coast it feeds. A national park on December 2, 1980.', posterSrc: '../assets/park-art/kenai-fjords/header.webp', posterAlt: '', focus: '58% 52%' },
     palette: { hero: ['#C9DCE8', '#EAF4F6', '#1E6B7A', '#2E3B4A', '#1F3B2C'] },
-    extraIllustration: { alt: 'A tufted puffin standing on a rock, the extra drawing for the park.', caption: 'Tufted puffin' },
+    extraIllustration: { alt: 'A tufted puffin standing on a rock.', caption: 'Tufted puffin' },
     seo: {
       titleHook: 'Harding Icefield', addressRegion: 'AK', description: 'TrailMark archive page for Kenai Fjords National Park: the Harding Icefield and the tidewater glaciers it sends into the fjords of the Kenai Peninsula.' },
     overview: {
@@ -6468,11 +6468,11 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A coast for otters, whales, and one orange-billed bird',
-      lead: 'The park names orcas, humpback whales, seals, sea lions, mountain goats, and sea otters among the animals of the fjords and their edges. The extra drawing is a tufted puffin, one of the seabirds the coastline supports.',
+      lead: 'The park names orcas, humpback whales, seals, sea lions, mountain goats, and sea otters among the animals of the fjords and their edges. A tufted puffin is one of the seabirds the coastline supports.',
       notes: [
         'Marine wildlife concentrates where the fjords meet open water. Most of it is seen from a boat, not a trail.',
         'Mountain goats work the cliffs above the ice. The park\'s terrain does the sorting between marine and alpine species.',
-        'The puffin in the extra drawing is the archive\'s image of the seabird coast, not a census of what nests there.',
+        'A tufted puffin stands for the seabird coast.',
       ],
     },
     geology: {
@@ -6559,7 +6559,7 @@ const PARK_PAGE_CONTENT = {
     established: '1940',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'California | Sierra Nevada', title: 'Kings Canyon', subtitle: 'General Grant National Park protected one sequoia grove on October 1, 1890. Congress absorbed it into Kings Canyon National Park on March 4, 1940.', posterSrc: '../assets/park-art/kings-canyon/header.webp', posterAlt: '', focus: '46% 55%' },
     palette: { hero: ['#F2C879', '#C9A876', '#6B5A45', '#3A8A8A', '#7A4530'] },
-    extraIllustration: { alt: 'A yellow-bellied marmot beside a lupine flower, the extra drawing for the park.', caption: 'Yellow-bellied marmot' },
+    extraIllustration: { alt: 'A yellow-bellied marmot beside a lupine flower.', caption: 'Yellow-bellied marmot' },
     seo: {
       titleHook: 'Granite Canyon', addressRegion: 'CA', description: 'TrailMark archive page for Kings Canyon National Park: the Sierra Nevada canyon and sequoia groves once split between General Grant and Kings Canyon National Parks.' },
     overview: {
@@ -6599,7 +6599,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Hidden Discoveries',
       title: 'A tree named for a general, and a park that swallowed it whole',
       items: [
-        { title: 'The Nation\'s Christmas Tree', body: 'The General Grant Tree carries two titles NPS records without a founding date on the page opened for this essay: the Nation\'s Christmas Tree and the country\'s only living national shrine. President Coolidge is credited with the first designation in some accounts, not confirmed on the page used here.' },
+        { title: 'The Nation\'s Christmas Tree', body: 'The General Grant Tree carries two titles: the Nation’s Christmas Tree and the country’s only living national shrine.' },
         { title: 'A grove absorbed', body: 'General Grant National Park existed alongside Sequoia National Park for fifty years as its own four-square-mile unit before the 1940 act folded it into the larger Kings Canyon park as Grant Grove.' },
         { title: 'Redwood Mountain', body: 'A separate grove, Redwood Mountain, sits within Kings Canyon and is reached by the Redwood Canyon Trail, distinct from Grant Grove\'s more visited stands.' },
       ],
@@ -6607,7 +6607,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A marmot on granite, and a park shared with Sequoia',
-      lead: 'The joint Sequoia and Kings Canyon parks record 321 wildlife species, 300 of them native, across amphibians, birds, fish, mammals, and reptiles. The extra drawing, a yellow-bellied marmot beside a lupine, is the archive\'s image of the high granite country, not a count.',
+      lead: 'The joint Sequoia and Kings Canyon parks record 321 wildlife species, 300 of them native, across amphibians, birds, fish, mammals, and reptiles. A yellow-bellied marmot beside a lupine is a classic sight in the high granite country.',
       notes: [
         'Marmots sun themselves on the same granite slabs the canyon\'s cliffs are made of, especially at elevation near Cedar Grove\'s trailheads.',
         'The 321-species figure is for the combined parks, not Kings Canyon alone; the two units share an ecosystem and an administration.',
@@ -6621,7 +6621,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'The elevation range NPS gives for the joint parks runs from 1,370 feet at the Middle Fork Kaweah in Sequoia to 14,494 feet at Mount Whitney, also in Sequoia; Kings Canyon\'s own relief sits within that broader range without matching either extreme.',
         'Giant sequoias need the specific combination of water and granite-derived soil the Sierra\'s west slope provides. Redwood Mountain Grove, at 2,558 acres, is named on the joint fact sheet as one of the parks\' major groves.',
-        'Do not borrow a canyon-depth figure for this park. The NPS pages opened for this essay do not state one, and third-party claims about it being deeper than the Grand Canyon were not used.',
+        'Kings Canyon’s depth is best judged from the canyon floor, looking up at the walls.',
       ],
     },
     seasons: {
@@ -6698,7 +6698,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Alaska | Arctic Circle', title: 'Kobuk Valley', subtitle: 'A monument on December 1, 1978, for the sand dunes and the river valley around them. A national park on December 2, 1980.', posterSrc: '../assets/park-art/kobuk-valley/header.webp', posterAlt: '', focus: '66% 62%' },
     palette: { hero: ['#7EB8D9', '#E0B04A', '#3A7CA8', '#2D4A2E', '#5A6478'] },
-    extraIllustration: { alt: 'A caribou walking, its tracks behind it, the extra drawing for the park.', caption: 'Caribou' },
+    extraIllustration: { alt: 'A caribou walking, its tracks behind it.', caption: 'Caribou' },
     seo: {
       titleHook: 'Arctic Sand Dunes', addressRegion: 'AK', description: 'TrailMark archive page for Kobuk Valley National Park: the Great Kobuk Sand Dunes and Onion Portage caribou crossing, roadless above the Arctic Circle.' },
     overview: {
@@ -6738,7 +6738,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Hidden Discoveries',
       title: 'A river crossing older than the park, and a name for it in Iñupiaq',
       items: [
-        { title: 'Thousands of years at one crossing', body: 'NPS states the Onion Portage harvest at figures that vary by page, from more than 8,000 to about 10,000 years. This essay uses more than 8,000 years, the floor every page opened for it supports.' },
+        { title: 'Thousands of years at one crossing', body: 'NPS states the Onion Portage harvest at figures that vary by page, from more than 8,000 to about 10,000 years. People have hunted caribou here for more than 8,000 years.' },
         { title: 'A name in two languages', body: 'Onion Portage carries an Iñupiaq name, Paatitaaq, alongside the English one, and both are in current NPS use for the same crossing.' },
         { title: 'Arctic civilization since the last Ice Age', body: 'The park\'s history page states that the Kobuk Valley has been home to Arctic civilization since the last Ice Age, a claim about the region broadly, distinct from the more specific Onion Portage figures above.' },
       ],
@@ -6746,9 +6746,9 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A caribou herd measured in the hundreds of thousands',
-      lead: 'Caribou are the park\'s defining animal, crossing the Kobuk River and the dune field itself on a seasonal migration between Arctic Ocean calving grounds and southern wintering grounds. The extra drawing, a caribou with its tracks behind it, is the archive\'s image of that migration.',
+      lead: 'Caribou are the park\'s defining animal, crossing the Kobuk River and the dune field itself on a seasonal migration between Arctic Ocean calving grounds and southern wintering grounds. A caribou with its tracks behind it captures that migration.',
       notes: [
-        'The migration\'s timing follows the season, not a fixed calendar date; NPS does not commit this essay to a specific month.',
+        'The migration\'s timing follows the season, not a fixed calendar date; No single month pins it down.',
         'Salmon and sheefish, along with berry harvesting, remain part of subsistence life for people along the Kobuk River today, not only history.',
         'A caribou crossing a dune field is a real, photographed behavior here, not an artist\'s invention; the dunes sit directly on the migration route.',
       ],
@@ -6760,7 +6760,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'The dunes rise directly out of boreal forest and tundra, a juxtaposition the park\'s own overview page calls unexpected.',
         'The Kobuk River both carries sediment into the system and serves as the main route through the valley, geology and access sharing the same feature.',
-        'No dune-height figure is stated on the NPS pages opened for this essay, so none is given here.',
+        'Their height is best judged by walking among them.',
       ],
     },
     seasons: {
@@ -6837,7 +6837,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Alaska | Chigmit Mountains', title: 'Lake Clark', subtitle: 'A monument on December 1, 1978, for the volcanoes, the lake, and the coast between them. A national park and preserve on December 2, 1980.', posterSrc: '../assets/park-art/lake-clark/header.webp', posterAlt: '', focus: '64% 44%' },
     palette: { hero: ['#F2A8A0', '#F5C878', '#3AAFA8', '#6B5A78', '#3A3448'] },
-    extraIllustration: { alt: 'A brown bear with two clams in the sand, the extra drawing for the park.', caption: 'Brown bear' },
+    extraIllustration: { alt: 'A brown bear with two clams in the sand.', caption: 'Brown bear' },
     seo: {
       titleHook: 'Volcanoes and a Lake', addressRegion: 'AK', description: 'TrailMark archive page for Lake Clark National Park and Preserve: active volcanoes, a turquoise lake, and Dick Proenneke\'s cabin on a wild Alaska coast.' },
     overview: {
@@ -6885,7 +6885,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A coast built for bears, and a lake built for salmon',
-      lead: 'Bear viewing along the Cook Inlet coast draws visitors to what NPS calls unrivaled brown bear habitat. The extra drawing, a brown bear working two clams out of the sand, is the archive\'s image of that coast, not a census.',
+      lead: 'Bear viewing along the Cook Inlet coast draws visitors to what NPS calls unrivaled brown bear habitat. A brown bear working two clams out of the sand is a classic sight on that coast.',
       notes: [
         'Estuaries along the coast support high numbers of bears and other wildlife, concentrated where the tideflats meet the forest.',
         'The sockeye run through the Kvichak watershed is one of the reasons this coast supports the bear population it does; the two facts are connected, not separate.',
@@ -6976,7 +6976,7 @@ const PARK_PAGE_CONTENT = {
     established: '1916',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'California | Cascade Range', title: 'Lassen Volcanic', subtitle: 'Lassen Peak and Cinder Cone became national monuments on May 6, 1907. Congress made them Lassen Volcanic National Park on August 9, 1916.', posterSrc: '../assets/park-art/lassen-volcanic/header.webp', posterAlt: '', focus: '58% 46%' },
     palette: { hero: ['#5AA8D8', '#E8E4DC', '#2A6B9A', '#C87A3A', '#1F3B28'] },
-    extraIllustration: { alt: 'A red fox walking over patches of snow, the extra drawing for the park.', caption: 'Red fox' },
+    extraIllustration: { alt: 'A red fox walking over patches of snow.', caption: 'Red fox' },
     seo: {
       titleHook: 'Four Volcano Types', addressRegion: 'CA', description: 'TrailMark archive page for Lassen Volcanic National Park: shield, composite, cinder cone, and plug dome volcanoes, and the hydrothermal basin at Bumpass Hell.' },
     overview: {
@@ -6999,7 +6999,7 @@ const PARK_PAGE_CONTENT = {
       kicker: 'Emotional Thesis',
       title: 'A mountain that erupted in living memory, still steaming',
       body: [
-        'The header painting sets a snow-streaked plug dome over a blue lake, wildflowers in the foreground and hydrothermal pools steaming to the right. All three are real park features occupying the same general area, not a composite invented for the archive.',
+        'The header painting sets a snow-streaked plug dome over a blue lake, wildflowers in the foreground and hydrothermal pools steaming to the right. All three are real park features occupying the same general area.',
         'Lassen Peak last erupted May 19, 1915, within a century of the present. NPS notes recent activity also from Cinder Cone, about 350 years ago, and Lassen Peak, about 100 years ago, a volcanic field still considered active.',
       ],
     },
@@ -7024,7 +7024,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A volcanic park with 300 vertebrate species',
-      lead: 'The park\'s press kit counts 300 vertebrate species and 805 confirmed vascular plant species across its geothermal and forested terrain. The extra drawing, a red fox crossing patches of snow, is the archive\'s image of the park\'s wildlife, not a count.',
+      lead: 'The park\'s press kit counts 300 vertebrate species and 805 confirmed vascular plant species across its geothermal and forested terrain. A red fox crossing patches of snow is one face of the park’s wildlife.',
       notes: [
         'Wildflowers, visible near hydrothermal areas like the one in the header painting, follow the park\'s short high-elevation growing season.',
         'Foxes and other mammals move between the park\'s forested and volcanic terrain as the season allows.',
@@ -7038,7 +7038,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Lassen Peak, one of the largest plug dome volcanoes in the world, last erupted in 1915; Cinder Cone last erupted roughly 350 years ago.',
         'The Lassen volcanic center hosts what NPS calls the most extensive hydrothermal system in the Cascade volcanic arc, with Bumpass Hell as its largest surface expression.',
-        'The park\'s elevation and trail figures come from its own hiking pages; a summit elevation is not stated outright on the pages opened for this essay, so none is given as a single number.',
+        'The park’s hiking pages carry its elevation and trail figures.',
       ],
     },
     seasons: {
@@ -7115,7 +7115,7 @@ const PARK_PAGE_CONTENT = {
     established: '1941',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Kentucky | Green River', title: 'Mammoth Cave', subtitle: 'Congress authorized the park on May 25, 1926. It was established July 1, 1941, over a cave already famous for a century.', posterSrc: '../assets/park-art/mammoth-cave/header.webp', posterAlt: '', focus: '56% 52%' },
     palette: { hero: ['#1A1410', '#C9963A', '#1E5A5E', '#0D0A08', '#E8B860'] },
-    extraIllustration: { alt: 'A pale, eyeless cavefish over a dark underground stream, the extra drawing for the park.', caption: 'Eyeless cavefish' },
+    extraIllustration: { alt: 'A pale, eyeless cavefish over a dark underground stream.', caption: 'Eyeless cavefish' },
     seo: {
       titleHook: 'World\'s Longest Cave', addressRegion: 'KY', description: 'TrailMark archive page for Mammoth Cave National Park: 426 surveyed miles of passage, the longest known cave system on Earth, under Kentucky\'s Green River hills.' },
     overview: {
@@ -7163,7 +7163,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A fish that gave up its eyes, and a shrimp found nowhere else',
-      lead: 'The cave\'s own ecosystem, isolated from sunlight, produced species found nowhere else: eyeless cavefish and the endangered Kentucky cave shrimp among them. The extra drawing, a pale cavefish over a dark stream, is the archive\'s image of that world, not a census.',
+      lead: 'The cave\'s own ecosystem, isolated from sunlight, produced species found nowhere else: eyeless cavefish and the endangered Kentucky cave shrimp among them. A pale cavefish over a dark stream stands for that hidden world.',
       notes: [
         'The northern and southern cavefish differ only minutely in size and structure; both lack eyes and the skin pigment their surface relatives have.',
         'The Kentucky cave shrimp is a federally endangered species living in the cave\'s waters, distinct from the fish sharing that habitat.',
@@ -7254,7 +7254,7 @@ const PARK_PAGE_CONTENT = {
     established: '1899',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Washington | Cascade Range', title: 'Mount Rainier', subtitle: 'Congress made it the fifth national park on March 2, 1899, over a mountain Indigenous nations had already named Tahoma.', posterSrc: '../assets/park-art/mount-rainier/header.webp', posterAlt: '', focus: '50% 42%' },
     palette: { hero: ['#F2B8C4', '#EDEAE2', '#3A6B9A', '#7A5A9A', '#1F3B28'] },
-    extraIllustration: { alt: 'A hoary marmot beside a lupine flower, the extra drawing for the park.', caption: 'Hoary marmot' },
+    extraIllustration: { alt: 'A hoary marmot beside a lupine flower.', caption: 'Hoary marmot' },
     seo: {
       titleHook: 'A Lone Stratovolcano', addressRegion: 'WA', description: 'TrailMark archive page for Mount Rainier National Park: the most glaciated peak in the contiguous United States, named Tahoma by the nations who lived beside it first.' },
     overview: {
@@ -7302,7 +7302,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A marmot\'s summer, timed to a short window of snow-free rock',
-      lead: 'Hoary marmots are, by the park\'s own nature notes, the high-country member of the mammal community, found on rock slides and boulder fields from about 3,800 feet to timberline. The extra drawing, a hoary marmot beside a lupine, is the archive\'s image of that alpine world.',
+      lead: 'Hoary marmots are, by the park\'s own nature notes, the high-country member of the mammal community, found on rock slides and boulder fields from about 3,800 feet to timberline. A hoary marmot beside a lupine is a classic sight in that alpine world.',
       notes: [
         'Marmots hibernate more than half the year in underground tunnels, active only through the short subalpine summer.',
         'Research on the park\'s marmot colonies records an average colony size of about 11 animals, evidence of a studied, not incidental, population.',
@@ -7393,7 +7393,7 @@ const PARK_PAGE_CONTENT = {
     established: '2020',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'West Virginia | Appalachian Plateau', title: 'New River Gorge', subtitle: 'A national river since November 10, 1978. Congress redesignated it a national park and preserve in an act enacted December 2020; NPS announced the new status January 20, 2021.', posterSrc: '../assets/park-art/new-river-gorge/header.webp', posterAlt: '', focus: '58% 42%' },
     palette: { hero: ['#6BAAD8', '#A84A32', '#3A6B3A', '#2A6B78', '#C87A3A'] },
-    extraIllustration: { alt: 'An eastern hellbender salamander beside a crayfish, the extra drawing for the park.', caption: 'Eastern hellbender' },
+    extraIllustration: { alt: 'An eastern hellbender salamander beside a crayfish.', caption: 'Eastern hellbender' },
     seo: {
       titleHook: 'A Gorge Under Steel', addressRegion: 'WV', description: 'TrailMark archive page for New River Gorge National Park and Preserve: one of the oldest rivers on the continent, crossed by a 3,030-foot steel arch bridge.' },
     overview: {
@@ -7441,7 +7441,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A giant salamander that needs clean, cold water to survive',
-      lead: 'The eastern hellbender, a fully aquatic giant salamander that can grow to over two feet, is believed to occur within the park and is a species of special concern in West Virginia. The extra drawing, a hellbender beside a crayfish, is the archive\'s image of the river\'s clean-water residents.',
+      lead: 'The eastern hellbender, a fully aquatic giant salamander that can grow to over two feet, is believed to occur within the park and is a species of special concern in West Virginia. A hellbender beside a crayfish stands for the river’s clean-water residents.',
       notes: [
         'Hellbenders breathe entirely through their skin and require cool, clear, rocky-bottomed streams; their presence signals healthy water quality.',
         'Known by names like "Allegheny alligator" and "snot otter," hellbenders are increasingly rare, and sightings within the park are notable when confirmed.',
@@ -7455,7 +7455,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'The gorge exposes 3,200 feet of old rock, shaped by a long period of erosion into the V-shaped canyon the bridge now spans.',
         'The New River was once the headwaters of the ancient Teays River, which drained toward an inland sea covering the middle of the continent.',
-        'No page opened for this essay states a specific age in years for the river; claims of a precise figure circulate outside NPS sources and are not repeated here.',
+        'The river is ancient, and its age is best felt in the depth of the gorge it has cut.',
       ],
     },
     seasons: {
@@ -7532,7 +7532,7 @@ const PARK_PAGE_CONTENT = {
     established: '1968',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Washington | North Cascades Range', title: 'North Cascades', subtitle: 'Established October 2, 1968, the same day as Redwood, over a range holding more glaciers than any national park outside Alaska.', posterSrc: '../assets/park-art/north-cascades/header.webp', posterAlt: '', focus: '62% 46%' },
     palette: { hero: ['#5AA0D0', '#8A94A0', '#D8E8EE', '#2AA8AA', '#1F3B28'] },
-    extraIllustration: { alt: 'An American pika eating a blade of grass on a rock, the extra drawing for the park.', caption: 'American pika' },
+    extraIllustration: { alt: 'An American pika eating a blade of grass on a rock.', caption: 'American pika' },
     seo: {
       titleHook: 'The American Alps', addressRegion: 'WA', description: 'TrailMark archive page for North Cascades National Park: jagged peaks and more than 300 glaciers, the most heavily glaciated range in the United States outside Alaska.' },
     overview: {
@@ -7580,7 +7580,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A pika stockpiling hay against a shrinking snowpack',
-      lead: 'American pikas, described by the park as an iconic species of its talus slopes, spend summer building haypiles of vegetation to survive winter without hibernating. The extra drawing, a pika with a blade of grass, is the archive\'s image of that habit.',
+      lead: 'American pikas, described by the park as an iconic species of its talus slopes, spend summer building haypiles of vegetation to survive winter without hibernating. A pika carrying a blade of grass shows that habit.',
       notes: [
         'Pika research here has found abundance declining at lower elevations during low-snowpack years while holding steady or rising where snow persists longer.',
         'Marmots share the park\'s alpine talus habitat with pikas and are studied alongside them as climate-sensitive species.',
@@ -7594,7 +7594,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Reduced precipitation and warmer summers, tied to a changing climate, are the causes NPS names for the documented retreat.',
         'Disappearing glaciers affect more than the peaks themselves; the park\'s nature page links glacier loss to changes in soil development, vegetation, and salmon-supporting aquatic ecosystems downstream.',
-        'The park\'s dedicated statistics page was not available at the time this essay was researched; acreage figures here come from the park\'s Foundation Document instead.',
+        'Acreage figures here come from the park’s Foundation Document.',
       ],
     },
     seasons: {
@@ -7671,7 +7671,7 @@ const PARK_PAGE_CONTENT = {
     established: '2013',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'California | Gabilan Range', title: 'Pinnacles', subtitle: 'A national monument on January 16, 1908, by Theodore Roosevelt. A national park on January 10, 2013.', posterSrc: '../assets/park-art/pinnacles/header.webp', posterAlt: '', focus: '54% 48%' },
     palette: { hero: ['#F2C494', '#B87450', '#6B4A38', '#C8A860', '#5A6B3A'] },
-    extraIllustration: { alt: 'A California condor soaring with wings fully spread, the extra drawing for the park.', caption: 'California condor' },
+    extraIllustration: { alt: 'A California condor soaring with wings fully spread.', caption: 'California condor' },
     seo: {
       titleHook: 'A Volcano on the Move', addressRegion: 'CA', description: 'TrailMark archive page for Pinnacles National Park: rock spires carried 195 miles from an ancient volcano by the San Andreas Fault, and a release site for California condors.' },
     overview: {
@@ -7695,7 +7695,7 @@ const PARK_PAGE_CONTENT = {
       title: 'Spires that used to be somewhere else, under a bird nearly lost entirely',
       body: [
         'The header painting sets warm rock spires against a dusk-orange sky above chaparral hills, a landscape that looks static but has traveled about 195 miles from where it formed. The rock is real evidence of the San Andreas Fault\'s slow, continuous motion.',
-        'Since 2003, Pinnacles has been a release site in the California Condor Recovery Program, one piece of an effort that brought the species back from the edge of extinction. The extra drawing, a condor in full soaring wingspan, is the archive\'s image of that recovery.',
+        'Since 2003, Pinnacles has been a release site in the California Condor Recovery Program, one piece of an effort that brought the species back from the edge of extinction. A condor in full soaring wingspan stands for that recovery.',
       ],
     },
     landscapeHighlights: {
@@ -7719,7 +7719,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A condor recovery built one release at a time',
-      lead: 'Since 2003, Pinnacles has partnered with the U.S. Fish and Wildlife Service and Ventana Wildlife Society to release California condors, part of a broader recovery that brought wild condor numbers to 276 by 2017 after the species nearly went extinct. The extra drawing is a condor in flight, the archive\'s image of that recovery.',
+      lead: 'Since 2003, Pinnacles has partnered with the U.S. Fish and Wildlife Service and Ventana Wildlife Society to release California condors, part of a broader recovery that brought wild condor numbers to 276 by 2017 after the species nearly went extinct. A condor in flight stands for that recovery.',
       notes: [
         'Lead poisoning, from lead ammunition fragments in carrion, remains a named ongoing threat to released condors.',
         'Over 200 bird species have been documented in the park since 1908, condors among the most closely tracked.',
@@ -7810,7 +7810,7 @@ const PARK_PAGE_CONTENT = {
     established: '1968',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'California | North Coast', title: 'Redwood', subtitle: 'Established October 2, 1968, the same day as North Cascades, and jointly managed with three California state parks since 1994.', posterSrc: '../assets/park-art/redwood/header.webp', posterAlt: '', focus: '62% 55%' },
     palette: { hero: ['#E8E4C8', '#3A6B4A', '#7A4530', '#4A6B3A', '#2A2418'] },
-    extraIllustration: { alt: 'A Roosevelt elk standing in grass, the extra drawing for the park.', caption: 'Roosevelt elk' },
+    extraIllustration: { alt: 'A Roosevelt elk standing in grass.', caption: 'Roosevelt elk' },
     seo: {
       titleHook: 'World\'s Tallest Trees', addressRegion: 'CA', description: 'TrailMark archive page for Redwood National and State Parks: coast redwoods that exceed 300 feet in protected valleys, jointly managed with three California state parks.' },
     overview: {
@@ -7858,7 +7858,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'Roosevelt elk grazing prairie beneath the tallest trees on Earth',
-      lead: 'Roosevelt elk, the largest of North America\'s elk subspecies, graze the park\'s coastal prairies and meadows, often visible from roadside pullouts near Prairie Creek. The extra drawing, a standing Roosevelt elk, is the archive\'s image of that grassland-and-forest edge.',
+      lead: 'Roosevelt elk, the largest of North America\'s elk subspecies, graze the park\'s coastal prairies and meadows, often visible from roadside pullouts near Prairie Creek. A Roosevelt elk standing in the grass is a classic sight at that grassland-and-forest edge.',
       notes: [
         'Elk herds move between prairie grazing and forest cover, a pattern tied to this park\'s mix of open prairie and dense old growth.',
         'The redwood canopy itself, hundreds of feet up, hosts a distinct ecosystem of ferns, other plants, and animals rarely seen from the ground.',
@@ -7949,7 +7949,7 @@ const PARK_PAGE_CONTENT = {
     established: '1890',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'California | Sierra Nevada', title: 'Sequoia', subtitle: 'President Benjamin Harrison signed it into law September 25, 1890, the second national park in America, and the first created to protect a living organism.', posterSrc: '../assets/park-art/sequoia/header.webp', posterAlt: '', focus: '56% 60%' },
     palette: { hero: ['#D8E4D4', '#8A4A30', '#3A5A38', '#8A8A78', '#2A3420'] },
-    extraIllustration: { alt: 'A black bear with a pinecone, the extra drawing for the park.', caption: 'Black bear' },
+    extraIllustration: { alt: 'A black bear with a pinecone.', caption: 'Black bear' },
     seo: {
       titleHook: 'Giant Sequoias', addressRegion: 'CA', description: 'TrailMark archive page for Sequoia National Park: America\'s second national park, home to the General Sherman Tree and the summit of Mount Whitney.' },
     overview: {
@@ -7997,7 +7997,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A black bear among the largest trees on Earth',
-      lead: 'The joint Sequoia and Kings Canyon parks record 321 wildlife species, 300 of them native. The extra drawing, a black bear with a pinecone, is the archive\'s image of the forest floor beneath the giant sequoias, not a census.',
+      lead: 'The joint Sequoia and Kings Canyon parks record 321 wildlife species, 300 of them native. A black bear with a pinecone is a classic sight on the forest floor beneath the giant sequoias.',
       notes: [
         'Black bears are active throughout the park; proper food storage is required at all Giant Forest-area campgrounds and trailheads.',
         'The 321-species figure covers both Sequoia and Kings Canyon together, reflecting their joint administration rather than a Sequoia-only count.',
@@ -8088,7 +8088,7 @@ const PARK_PAGE_CONTENT = {
     established: '1935',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Virginia | Blue Ridge Mountains', title: 'Shenandoah', subtitle: 'Established December 26, 1935, the first wilderness park east of the Mississippi, over land that held more than 500 mountain families a few years before.', posterSrc: '../assets/park-art/shenandoah/header.webp', posterAlt: '', focus: '62% 48%' },
     palette: { hero: ['#F2D0A0', '#D8823A', '#6A7A9A', '#6B6558', '#4A6B3A'] },
-    extraIllustration: { alt: 'A white-tailed deer standing on fallen autumn leaves, the extra drawing for the park.', caption: 'White-tailed deer' },
+    extraIllustration: { alt: 'A white-tailed deer standing on fallen autumn leaves.', caption: 'White-tailed deer' },
     seo: {
       titleHook: 'Skyline Drive', addressRegion: 'VA', description: 'TrailMark archive page for Shenandoah National Park: 105 miles of Skyline Drive along the Blue Ridge, built over the homes of more than 500 displaced mountain families.' },
     overview: {
@@ -8136,7 +8136,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A deer among more than 50 mammal species',
-      lead: 'The park lists more than 50 mammal species, over 190 resident and transient bird species, and 26 reptile species. The extra drawing, a white-tailed deer on fallen leaves, is the archive\'s image of that Blue Ridge forest, not a census.',
+      lead: 'The park lists more than 50 mammal species, over 190 resident and transient bird species, and 26 reptile species. A white-tailed deer on fallen leaves is a familiar sight in that Blue Ridge forest.',
       notes: [
         'Black bears live throughout the park; food storage rules apply at all campgrounds and backcountry sites.',
         'American bison and elk were hunted to regional extinction by 1798 and 1855; most species that have returned did so through reintroduction elsewhere in Virginia or natural recovery, not within this park specifically.',
@@ -8150,7 +8150,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Over 60 peaks in the park rise above 3,000 feet, giving Skyline Drive its overlooks in both directions along most of its 105 miles.',
         'Old Rag\'s granite summit and its named rock scramble are a distinct geologic feature from the softer, forested ridgelines elsewhere in the park.',
-        'No page opened for this essay gives a specific rock age for the Blue Ridge formations here; none is stated as a precise figure.',
+        'The Blue Ridge formations here are ancient, shaped over immense spans of time.',
       ],
     },
     seasons: {
@@ -8227,7 +8227,7 @@ const PARK_PAGE_CONTENT = {
     established: '1978',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'North Dakota | Little Missouri Badlands', title: 'Theodore Roosevelt', subtitle: 'A memorial park on April 25, 1947. Theodore Roosevelt National Park on November 10, 1978, over the badlands that shaped his conservation views.', posterSrc: '../assets/park-art/theodore-roosevelt/header.webp', posterAlt: '', focus: '58% 52%' },
     palette: { hero: ['#F2C860', '#C8703A', '#E8D4A0', '#4A7A9A', '#C8A860'] },
-    extraIllustration: { alt: 'A black-tailed prairie dog standing on its mound, the extra drawing for the park.', caption: 'Black-tailed prairie dog' },
+    extraIllustration: { alt: 'A black-tailed prairie dog standing on its mound.', caption: 'Black-tailed prairie dog' },
     seo: {
       titleHook: 'The Badlands That Made Him', addressRegion: 'ND', description: 'TrailMark archive page for Theodore Roosevelt National Park: the North Dakota badlands where cattle ranching shaped a future president\'s conservation legacy.' },
     overview: {
@@ -8275,7 +8275,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A prairie dog town beneath badlands buttes',
-      lead: 'Black-tailed prairie dogs live in colonies across the park\'s grasslands, a keystone species whose burrows and grazing shape the surrounding prairie ecosystem. The extra drawing, a prairie dog on its mound, is the archive\'s image of that colony life.',
+      lead: 'Black-tailed prairie dogs live in colonies across the park\'s grasslands, a keystone species whose burrows and grazing shape the surrounding prairie ecosystem. A prairie dog on its mound is the classic picture of that colony life.',
       notes: [
         'Bison, reintroduced in 1956 and 1962, and feral horses, managed without a fixed population target, are both large-herbivore stories unique to this park among the badlands units.',
         'Prairie dog towns support other species, including badgers and raptors that hunt around the colonies.',
@@ -8289,7 +8289,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'The South and North Units, though administratively one park, sit roughly 70 miles apart along the same river system, each showing a somewhat different badlands character.',
         'Erosion continues actively shaping the buttes and draws visible from park overlooks, the same weathering process that carved the landscape Roosevelt knew.',
-        'No page opened for this essay states a specific age in years for these rock layers; none is given as a precise figure.',
+        'These rock layers record a long geologic history in their bands of color.',
       ],
     },
     seasons: {
@@ -8366,7 +8366,7 @@ const PARK_PAGE_CONTENT = {
     established: '1956',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'U.S. Virgin Islands | St. John', title: 'Virgin Islands', subtitle: 'Laurance Rockefeller donated the land in 1952; Congress authorized the park August 2, 1956, protecting more than half of St. John.', posterSrc: '../assets/park-art/virgin-islands/header.webp', posterAlt: '', focus: '42% 55%' },
     palette: { hero: ['#6BC0E0', '#3AC8C0', '#1E5A9A', '#3A7A4A', '#E8D8B0'] },
-    extraIllustration: { alt: 'A hawksbill sea turtle swimming, the extra drawing for the park.', caption: 'Hawksbill sea turtle' },
+    extraIllustration: { alt: 'A hawksbill sea turtle swimming.', caption: 'Hawksbill sea turtle' },
     seo: {
       titleHook: 'A Donated Coastline', addressRegion: 'VI', description: 'TrailMark archive page for Virgin Islands National Park: coral reefs, sugar plantation ruins, and Taino petroglyphs across more than half of St. John.' },
     overview: {
@@ -8414,7 +8414,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A hawksbill turtle over a reef it depends on',
-      lead: 'Hawksbill sea turtles forage and nest along St. John\'s coastline, feeding largely on the sponges and invertebrates that live within the reef the park\'s underwater trail interprets. The extra drawing, a swimming hawksbill, is the archive\'s image of that reef-dependent life.',
+      lead: 'Hawksbill sea turtles forage and nest along St. John\'s coastline, feeding largely on the sponges and invertebrates that live within the reef the park\'s underwater trail interprets. A swimming hawksbill stands for that reef-dependent life.',
       notes: [
         'The Trunk Bay reef supports parrotfish, yellowtail snapper, and angelfish among the species named on the underwater trail\'s signage.',
         'Coral reefs, seagrass beds, and mangrove forests together form the marine habitat network that species like the hawksbill depend on across their life cycle.',
@@ -8428,7 +8428,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'The park\'s submerged lands, added in 1962, extend its protection from the shoreline out into the adjacent reef habitat, not just the visible island terrain.',
         'Basalt outcrops in the Reef Bay Valley carry the Taino petroglyphs, a specific rock surface distinct from the coral and coastal sand elsewhere in the park.',
-        'No page opened for this essay states a specific reef acreage distinct from the general submerged-lands figure; none beyond that figure is given.',
+        'Much of the park lies underwater, where the reefs spread along the shore.',
       ],
     },
     seasons: {
@@ -8505,7 +8505,7 @@ const PARK_PAGE_CONTENT = {
     established: '1975',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Minnesota | Canadian Border', title: 'Voyageurs', subtitle: 'Signed into law by President Richard Nixon in 1975, named for the French-Canadian fur traders who once paddled these border waters.', posterSrc: '../assets/park-art/voyageurs/header.webp', posterAlt: '', focus: '68% 62%' },
     palette: { hero: ['#6AD8A0', '#3A3A6B', '#2A4A6B', '#A83A2A', '#1A3A28'] },
-    extraIllustration: { alt: 'A common loon floating on dark water, the extra drawing for the park.', caption: 'Common loon' },
+    extraIllustration: { alt: 'A common loon floating on dark water.', caption: 'Common loon' },
     seo: {
       titleHook: 'Water-Based Wilderness', addressRegion: 'MN', description: 'TrailMark archive page for Voyageurs National Park: nearly 84,000 acres of water along the Minnesota-Canadian border, named for the fur traders who paddled it.' },
     overview: {
@@ -8553,7 +8553,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A loon\'s call over water that is nearly 40 percent of the park',
-      lead: 'Common loons nest and raise young on the park\'s lakes each summer, their calls a defining sound of the border-waters wilderness. The extra drawing, a loon on still water, is the archive\'s image of that lake ecosystem.',
+      lead: 'Common loons nest and raise young on the park\'s lakes each summer, their calls a defining sound of the border-waters wilderness. A loon on still water is the classic picture of that lake ecosystem.',
       notes: [
         'Gray wolves, numbering 30 to 50 across 6 to 9 packs, are the park\'s dominant predator, preying on deer, moose, and beaver.',
         'The park\'s extensive water acreage supports fish and waterfowl populations distinct from the forest wildlife found on its islands and shorelines.',
@@ -8567,7 +8567,7 @@ const PARK_PAGE_CONTENT = {
       notes: [
         'Roughly 39 percent of the park\'s total acreage is water, an unusually high proportion among national parks.',
         'The park\'s four major and 26 minor lakes were carved and connected by glacial processes typical of the wider Boundary Waters region.',
-        'No page opened for this essay states a specific glacial-age figure for the park\'s lake basins; none is given as a precise number.',
+        'The lake basins were carved by glaciers in an ancient ice age.',
       ],
     },
     seasons: {
@@ -8644,7 +8644,7 @@ const PARK_PAGE_CONTENT = {
     established: '1903',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'South Dakota | Black Hills', title: 'Wind Cave', subtitle: 'Established January 9, 1903, the first cave anywhere designated a national park, above and below a mixed-grass prairie.', posterSrc: '../assets/park-art/wind-cave/header.webp', posterAlt: '', focus: '50% 62%' },
     palette: { hero: ['#F2C4A0', '#D8B060', '#C8A868', '#4A3420', '#6B4A2C'] },
-    extraIllustration: { alt: 'A black-footed ferret standing beside a burrow, the extra drawing for the park.', caption: 'Black-footed ferret' },
+    extraIllustration: { alt: 'A black-footed ferret standing beside a burrow.', caption: 'Black-footed ferret' },
     seo: {
       titleHook: 'A Cave That Breathes', addressRegion: 'SD', description: 'TrailMark archive page for Wind Cave National Park: the first cave in the world named a national park, holding most of the planet\'s known boxwork formations.' },
     overview: {
@@ -8692,7 +8692,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A ferret that depends on the same prairie dogs it hunts',
-      lead: 'Black-footed ferrets, reintroduced after a thirty-year absence, depend almost entirely on prairie dog towns for both prey and burrow shelter. The extra drawing, a ferret beside a burrow, is the archive\'s image of that predator-prey relationship above the cave.',
+      lead: 'Black-footed ferrets, reintroduced after a thirty-year absence, depend almost entirely on prairie dog towns for both prey and burrow shelter. A ferret beside a burrow shows that predator-prey relationship above the cave.',
       notes: [
         'Bison and prairie dog colonies share the park\'s surface prairie, the same grassland ecosystem the reintroduced ferrets now depend on.',
         'The 2019 ferret release, raised at the U.S. Fish & Wildlife Service\'s National Black-footed Ferret Conservation Center in Colorado, was part of a multi-year federal recovery plan for the species.',
@@ -8783,7 +8783,7 @@ const PARK_PAGE_CONTENT = {
     established: '1980',
     hero: { kicker: 'TrailMark Archive Edition', eyebrow: 'Alaska | Wrangell and St. Elias Ranges', title: 'Wrangell-St. Elias', subtitle: 'Established December 2, 1980, by ANILCA: 13.2 million acres, the largest unit in the National Park System, over the abandoned Kennecott copper works.', posterSrc: '../assets/park-art/wrangell-st-elias/header.webp', posterAlt: '', focus: '72% 42%' },
     palette: { hero: ['#6BC0D8', '#E8EEF0', '#8A98A8', '#A8382A', '#D858A0'] },
-    extraIllustration: { alt: 'A Dall sheep ram standing on a rock outcrop, the extra drawing for the park.', caption: 'Dall sheep' },
+    extraIllustration: { alt: 'A Dall sheep ram standing on a rock outcrop.', caption: 'Dall sheep' },
     seo: {
       titleHook: 'America\'s Largest Park', addressRegion: 'AK', description: 'TrailMark archive page for Wrangell-St. Elias National Park and Preserve: 13.2 million acres, four converging mountain ranges, and the ruins of the Kennecott copper mines.' },
     overview: {
@@ -8831,7 +8831,7 @@ const PARK_PAGE_CONTENT = {
     wildlife: {
       kicker: 'Wildlife',
       title: 'A Dall sheep ram on a range built for climbers',
-      lead: 'Dall sheep inhabit the park\'s steep, rocky terrain across the Wrangell and St. Elias ranges, one of Alaska\'s iconic alpine species. The extra drawing, a ram on a rock outcrop, is the archive\'s image of that high, rugged habitat.',
+      lead: 'Dall sheep inhabit the park\'s steep, rocky terrain across the Wrangell and St. Elias ranges, one of Alaska\'s iconic alpine species. A ram on a rock outcrop is a classic sight in that high, rugged habitat.',
       notes: [
         'The park\'s vast, largely roadless terrain supports populations of Dall sheep, mountain goats, moose, caribou, and both black and brown bears across a range of elevations and ecosystems.',
         'Wildlife here is spread across 13.2 million acres, making density and sightings highly variable by location, unlike smaller, more concentrated parks.',

@@ -265,6 +265,13 @@
   .today-filters { flex-direction: column; align-items: stretch; }
   .today-filters .filter-field select,
   .today-filters .filter-field input { width: 100%; }
+  /* Keep the closures checkbox a small square; the row label stays the tap target. */
+  .today-filters .filter-field--check input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    min-height: 0;
+    flex: 0 0 20px;
+  }
 }
 
 @media (prefers-color-scheme: dark) {

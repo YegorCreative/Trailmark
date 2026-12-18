@@ -405,7 +405,6 @@
     var regionSelect = document.getElementById('filter-region');
     var stateSelect = document.getElementById('filter-state');
     var landscapeSelect = document.getElementById('filter-landscape');
-    var statusSelect = document.getElementById('filter-status');
     var sortSelect = document.getElementById('filter-sort');
     var search = document.getElementById('park-search');
     var count = document.querySelector('[data-index-count]');
@@ -439,7 +438,6 @@
       regionSelect.value = params.get('region') || '';
       stateSelect.value = params.get('state') || '';
       landscapeSelect.value = params.get('landscape') || '';
-      statusSelect.value = params.get('status') || '';
       sortSelect.value = params.get('sort') || 'az';
       search.value = params.get('q') || '';
     }
@@ -449,7 +447,6 @@
       if (regionSelect.value) params.set('region', regionSelect.value);
       if (stateSelect.value) params.set('state', stateSelect.value);
       if (landscapeSelect.value) params.set('landscape', landscapeSelect.value);
-      if (statusSelect.value) params.set('status', statusSelect.value);
       if (sortSelect.value && sortSelect.value !== 'az') params.set('sort', sortSelect.value);
       if (search.value.trim()) params.set('q', search.value.trim());
       var next = params.toString();
@@ -465,8 +462,6 @@
         if (regionSelect.value && park.region !== regionSelect.value) return false;
         if (stateSelect.value && statesOf(park).indexOf(stateSelect.value) === -1) return false;
         if (landscapeSelect.value && park.landscape !== landscapeSelect.value) return false;
-        if (statusSelect.value === 'open' && !isOpen(park)) return false;
-        if (statusSelect.value === 'soon' && isOpen(park)) return false;
         if (q) {
           var hay = (park.name + ' ' + park.state + ' ' + park.region + ' ' + (park.landscape || '')).toLowerCase();
           if (hay.indexOf(q) === -1) return false;
@@ -523,7 +518,6 @@
       add(regionSelect);
       add(stateSelect);
       add(landscapeSelect);
-      if (statusSelect.value) add(statusSelect);
       if (sortSelect.value && sortSelect.value !== 'az') add(sortSelect);
       if (search.value.trim()) {
         chips.push('<button type="button" class="filter-chip" data-chip="park-search" aria-label="Remove ' + esc(search.value.trim()) + '">' + esc(search.value.trim()) + ' <span aria-hidden="true">×</span></button>');
@@ -554,7 +548,7 @@
       paintPills('landscape', landscapeSelect, [['', 'All landscapes']].concat(LANDSCAPES));
       paintChips();
     }
-    [regionSelect, stateSelect, landscapeSelect, statusSelect, sortSelect].forEach(function (el) {
+    [regionSelect, stateSelect, landscapeSelect, sortSelect].forEach(function (el) {
       el.addEventListener('change', onChange);
     });
     search.addEventListener('input', onChange);
