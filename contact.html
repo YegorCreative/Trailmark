@@ -96,10 +96,10 @@
 
           <div class="contact-main">
 
-            <form id="contact-form" class="contact-form" action="https://formspree.io/f/FORMSPREE_ID" method="POST" novalidate>
+            <form id="contact-form" class="contact-form" action="https://formsubmit.co/yegor@yegorcreative.com" method="POST" novalidate>
 
               <p id="contact-form-notice" class="contact-form-notice" hidden>
-                Contact form opening soon. Email: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a>
+                Contact form opening soon. Email: <a href="mailto:yegor@yegorcreative.com">yegor@yegorcreative.com</a>
               </p>
 
               <fieldset class="contact-topics">
@@ -157,10 +157,14 @@
               <!-- Honeypot: real visitors never see or fill this in. -->
               <div class="contact-field contact-field--honeypot" aria-hidden="true">
                 <label for="contact-company">Company</label>
-                <input id="contact-company" name="company" type="text" tabindex="-1" autocomplete="off" />
+                <input id="contact-company" name="_honey" type="text" tabindex="-1" autocomplete="off" />
               </div>
 
               <input type="hidden" name="topic" id="contact-topic-hidden" value="" />
+              <input type="hidden" name="_subject" value="New message from TrailMark contact form" />
+              <input type="hidden" name="_template" value="table" />
+              <!-- Captcha off so the inline fetch submit can finish without a redirect page. -->
+              <input type="hidden" name="_captcha" value="false" />
 
               <button type="submit" class="hero-btn hero-btn--primary contact-submit">Send message</button>
 

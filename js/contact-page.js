@@ -1,9 +1,10 @@
 /*
   contact-page.js
   Populates the park select, wires the topic cards to the hidden field and
-  helper text, and — once a real Formspree ID is in place — submits the
-  form via fetch with inline validation and success/error states. Until
-  then (action still contains the literal "FORMSPREE_ID"), the form is
+  helper text, and submits the form to FormSubmit (formsubmit.co) via
+  fetch with inline validation and success/error states. The fetch goes to
+  FormSubmit's AJAX endpoint, derived from the <form> action by inserting
+  "/ajax/". If the action is ever left as a placeholder, the form is
   disabled and a plain-text fallback notice is shown instead; the <form>
   still degrades to a normal POST if JS fails to load.
 */
@@ -35,7 +36,8 @@
   });
 
   var notice = document.getElementById('contact-form-notice');
-  var formReady = form.getAttribute('action').indexOf('FORMSPREE_ID') === -1;
+  var formAction = form.getAttribute('action') || '';
+  var formReady = formAction.indexOf('formsubmit.co/') !== -1;
 
   if (!formReady) {
     notice.hidden = false;
@@ -99,13 +101,21 @@
     }
     submitBtn.disabled = true;
     statusEl.textContent = 'Sending…';
-    fetch(form.action, {
+    // form.action is https://formsubmit.co/<email>; the AJAX endpoint is
+    // https://formsubmit.co/ajax/<email>.
+    var ajaxUrl = form.action.replace(/^(https:\/\/formsubmit\.co\/)(?!ajax\/)/, '$1ajax/');
+    fetch(ajaxUrl, {
       method: 'POST',
       body: new FormData(form),
       headers: { Accept: 'application/json' },
     }).then(function (response) {
-      if (response.ok) showSuccess();
-      else showError();
+      // FormSubmit can answer 200 with success "false" (e.g. before the
+      // form is activated), so check the JSON body as well as the status.
+      return response.json().catch(function () { return null; }).then(function (data) {
+        var success = data ? data.success : undefined;
+        if (response.ok && success !== 'false' && success !== false) showSuccess();
+        else showError();
+      });
     }).catch(showError);
   });
 
@@ -121,6 +131,6 @@
   function showError() {
     submitBtn.disabled = false;
     statusEl.innerHTML = 'Something went wrong sending that. You can also email directly: '
-      + '<a href="mailto:CONTACT_EMAIL?subject=' + encodeURIComponent('TrailMark contact') + '">CONTACT_EMAIL</a>.';
+      + '<a href="mailto:yegor@yegorcreative.com?subject=' + encodeURIComponent('TrailMark contact') + '">yegor@yegorcreative.com</a>.';
   }
 }());
