@@ -239,7 +239,7 @@ body:has(#hero) #hero.hero--homepage {
   min-height: 44px;
   margin-top: 0.75rem;
   color: #9a3412;
-  font-weight: 600;
+  font-weight: 560;
   text-decoration: none;
 }
 
@@ -440,7 +440,7 @@ body.nav-lock {
 
 .nav-overlay-foot a {
   color: var(--color-text);
-  font-weight: 600;
+  font-weight: 560;
   text-decoration: none;
 }
 
@@ -762,7 +762,7 @@ body.nav-lock {
   min-height: 48px;
   margin-top: 1rem;
   color: #f7f3ec;
-  font-weight: 600;
+  font-weight: 560;
   text-decoration: none;
 }
 
@@ -777,7 +777,7 @@ body.nav-lock {
   background: #2d5016;
   color: #f7f3ec;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 560;
   width: calc(100% - 2.5rem);
 }
 
@@ -1091,7 +1091,7 @@ body.sheet-lock { overflow: hidden; }
     color: #f7f3ec;
     font-family: var(--font-body);
     font-size: 0.95rem;
-    font-weight: 600;
+    font-weight: 560;
   }
   .filter-count {
     display: inline-flex;
@@ -2222,7 +2222,7 @@ body:has(#hero) #hero.about-hero::after {
   background: #243224;
   color: #f6efe4;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 560;
 }
 .about-btn--line {
   background: transparent;
@@ -2313,10 +2313,423 @@ body:has(#hero) #hero.about-hero::after {
   background: #f6efe4;
   color: #142016;
   font: inherit;
-  font-weight: 600;
+  font-weight: 560;
 }
 body.photo-lightbox-open { overflow: hidden; }
 @media (max-width: 700px) {
   .visitor-grid { columns: 1; }
   .photo-lightbox-dialog { grid-template-columns: 1fr 1fr; grid-template-areas: "close close" "figure figure" "prev next"; }
+}
+
+/* =====================================================================
+   Navbar redesign (mockup, Dec 17 2026)
+   - Slimmer 66px bar (60px on phones), consistent on every page.
+   - Top of hero pages: transparent over the painting with a soft scrim.
+   - Scrolled / inner pages: translucent dark pine with blur and a hairline.
+   - Brand lockup: emblem and wordmark pulled together, optically centered.
+   - Homepage hero: content can never slide up under the fixed bar on short
+     windows (the hero grows instead).
+   ===================================================================== */
+:root { --nav-h: 66px; }
+
+#site-header,
+body:has([data-park-id]) #site-header,
+body:has(#hero) #site-header {
+  height: var(--nav-h);
+  padding: 0 clamp(1.25rem, 4vw, 3rem);
+  box-sizing: border-box;
+}
+
+/* Inner pages without a hero: solid pine with a hairline, always. */
+#site-header {
+  background: rgba(18, 28, 19, 0.94);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid rgba(247, 243, 236, 0.08);
+}
+
+/* Pages with a hero: transparent at the top, with a gentle scrim so the
+   brand and links stay legible over any painting. */
+body:has(#hero) #site-header {
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.25s ease, border-color 0.25s ease, -webkit-backdrop-filter 0.25s ease, backdrop-filter 0.25s ease;
+}
+body:has(#hero) #site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -28px 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(10, 16, 11, 0.55) 0%, rgba(10, 16, 11, 0.28) 55%, rgba(10, 16, 11, 0) 100%);
+  transition: opacity 0.25s ease;
+}
+body:has(#hero) #site-header.is-solid::before { opacity: 0; }
+
+body:has(#hero) #site-header.is-solid {
+  background: rgba(18, 28, 19, 0.86);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  backdrop-filter: saturate(140%) blur(14px);
+  border-bottom-color: rgba(247, 243, 236, 0.09);
+}
+
+#site-header .header-inner {
+  max-width: 1280px;
+  height: 100%;
+  gap: 1.5rem;
+}
+
+/* Brand lockup */
+#site-header .logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  border-radius: 6px;
+}
+#site-header .logo-mark {
+  height: 40px;
+  width: auto;
+  max-width: none;
+  /* The emblem file carries ~11% transparent padding on each side. */
+  margin: 0 -5px 0 -5px;
+}
+#site-header .logo-text {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 560;
+  letter-spacing: -0.005em;
+  line-height: 1;
+  color: #f7f3ec;
+  margin-left: 3px;
+  padding-top: 1px;
+}
+#site-header .logo-link:focus-visible {
+  outline: 2px solid #e8a15a;
+  outline-offset: 4px;
+}
+
+/* Links */
+#site-header .nav-list { gap: 0.15rem; }
+#site-header .nav-link {
+  position: relative;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 0.93rem;
+  font-weight: 500;
+  letter-spacing: 0.015em;
+  color: rgba(247, 243, 236, 0.78);
+  transition: color 0.18s ease;
+}
+#site-header .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.8rem;
+  right: 0.8rem;
+  bottom: 0.2rem;
+  height: 1px;
+  background: #e8a15a;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.22s ease;
+}
+#site-header .nav-link:hover,
+#site-header .nav-link:focus-visible {
+  color: #f7f3ec;
+  background: transparent;
+}
+#site-header .nav-link:hover::after,
+#site-header .nav-link:focus-visible::after { transform: scaleX(1); }
+#site-header .nav-link--active {
+  color: #f7f3ec;
+  background: transparent;
+}
+#site-header .nav-link--active::after { transform: scaleX(1); }
+#site-header .nav-link:focus-visible {
+  outline: 2px solid #e8a15a;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Homepage hero: keep the bottom-set copy, but never let it rise into the
+   fixed bar. The hero grows past the viewport when the window is short. */
+body:has(#hero) #hero.hero--homepage {
+  box-sizing: border-box;
+  padding-top: calc(var(--nav-h) + 1.5rem);
+}
+
+/* Park breadcrumb sits just under the bar; follow the new bar height. */
+.hero-crumb { top: calc(var(--nav-h) + 0.6rem); }
+
+@media (max-width: 900px) {
+  :root { --nav-h: 60px; }
+  #site-header,
+  body:has([data-park-id]) #site-header,
+  body:has(#hero) #site-header {
+    padding: 0 1.1rem 0 1.25rem;
+  }
+  body:has(#hero) #site-header.is-solid,
+  #site-header {
+    background: rgba(18, 28, 19, 0.94);
+  }
+  body:has(#hero) #site-header:not(.is-solid) {
+    background: transparent;
+  }
+  #site-header .logo-mark {
+    height: 34px;
+    max-width: none;
+    margin: 0 -4px;
+  }
+  #site-header .logo-text {
+    font-size: 1.18rem;
+    margin-left: 2px;
+  }
+  #site-header .nav-toggle {
+    display: inline-flex !important;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(247, 243, 236, 0.38);
+    background: rgba(247, 243, 236, 0.06);
+    color: #f7f3ec;
+  }
+  #site-header .nav-toggle:focus-visible {
+    outline: 2px solid #e8a15a;
+    outline-offset: 2px;
+  }
+}
+
+@media (max-width: 600px) {
+  #hero.hero--park .hero-crumb,
+  #hero.hero--yosemite .hero-crumb {
+    padding-top: calc(var(--nav-h) + 0.55rem);
+  }
+}
+
+/* Mobile menu drawer */
+.nav-overlay-strip { height: 7.5rem; }
+.nav-overlay-brand {
+  font-size: 1.35rem;
+  font-weight: 560;
+  letter-spacing: -0.005em;
+}
+.nav-overlay-close {
+  border-color: rgba(247, 243, 236, 0.38);
+  background: rgba(10, 14, 12, 0.35);
+  font-size: 1.3rem;
+}
+.nav-overlay-body { padding: 1.25rem 1.5rem 1.75rem; }
+.nav-overlay-link { padding: 0.8rem 0.1rem; }
+.nav-overlay-link-label {
+  font-size: 1.75rem;
+  font-weight: 560;
+  letter-spacing: -0.015em;
+}
+.nav-overlay-link-desc { font-size: 0.82rem; letter-spacing: 0.01em; }
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(#hero) #site-header,
+  body:has(#hero) #site-header::before,
+  #site-header .nav-link,
+  #site-header .nav-link::after { transition: none; }
+}
+
+/* =====================================================================
+   Navbar redesign v2 (mockup, Dec 17 2026): discovery & adventure
+   - Hero pages at the top: a floating frosted expedition bar, inset from
+     the edges, with a soft outline and the painting showing around it.
+   - Scrolled, and pages without a hero: the bar settles into a full-width
+     translucent pine strip with a hairline bottom edge.
+   - Each destination carries a small hand-drawn expedition icon
+     (compass, sunrise, camera, folded map, signpost, letter) that warms
+     to amber on hover; the current page sits in a soft amber stamp.
+   - A search button opens the menu with the park search focused.
+   ===================================================================== */
+:root { --nav-h: 68px; --nav-amber: #f2b463; --nav-amber-deep: #e07a38; }
+
+#site-header,
+body:has([data-park-id]) #site-header,
+body:has(#hero) #site-header {
+  height: var(--nav-h);
+  padding: 0 clamp(1.25rem, 4vw, 3rem);
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+/* Pages without a hero: settled pine strip. */
+#site-header {
+  background: rgba(19, 30, 20, 0.95);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid rgba(242, 180, 99, 0.16);
+  box-shadow: 0 10px 30px -22px rgba(0, 0, 0, 0.6);
+}
+
+/* Hero pages: floating frosted bar. */
+body:has(#hero) #site-header {
+  top: 14px;
+  left: clamp(14px, 2.2vw, 28px);
+  right: clamp(14px, 2.2vw, 28px);
+  height: 60px;
+  border-radius: 18px;
+  background: rgba(15, 24, 16, 0.46);
+  -webkit-backdrop-filter: saturate(150%) blur(16px);
+  backdrop-filter: saturate(150%) blur(16px);
+  border: 1px solid rgba(247, 243, 236, 0.16);
+  box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition: top 0.28s ease, left 0.28s ease, right 0.28s ease, height 0.28s ease, border-radius 0.28s ease, background-color 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+body:has(#hero) #site-header::before { display: none; }
+
+body:has(#hero) #site-header.is-solid {
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-h);
+  border-radius: 0;
+  background: rgba(19, 30, 20, 0.9);
+  border-color: transparent;
+  border-bottom: 1px solid rgba(242, 180, 99, 0.16);
+  box-shadow: 0 10px 30px -22px rgba(0, 0, 0, 0.6);
+}
+
+#site-header .header-inner { gap: 1rem; }
+
+/* Expedition icons */
+.nav-ico {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+  color: rgba(247, 243, 236, 0.72);
+  transition: color 0.2s ease, transform 0.25s ease;
+}
+.nav-ico .nav-ico-accent { transition: stroke 0.2s ease, fill 0.2s ease; }
+
+#site-header .nav-list { gap: 0.2rem; }
+#site-header .nav-link.nav-link--icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  color: rgba(247, 243, 236, 0.86);
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+}
+#site-header .nav-link::after { display: none; }
+#site-header .nav-link.nav-link--icon:hover,
+#site-header .nav-link.nav-link--icon:focus-visible {
+  color: #f7f3ec;
+  background: rgba(247, 243, 236, 0.08);
+  border-color: rgba(247, 243, 236, 0.1);
+}
+#site-header .nav-link.nav-link--icon:hover .nav-ico,
+#site-header .nav-link.nav-link--icon:focus-visible .nav-ico {
+  color: var(--nav-amber);
+  transform: translateY(-1px);
+}
+#site-header .nav-link.nav-link--active {
+  color: #fff8ec;
+  background: rgba(224, 122, 56, 0.16);
+  border-color: rgba(242, 180, 99, 0.42);
+}
+#site-header .nav-link.nav-link--active .nav-ico { color: var(--nav-amber); }
+#site-header .nav-link:focus-visible { outline: 2px solid var(--nav-amber); outline-offset: 2px; }
+
+/* Search button */
+#site-header .nav-search {
+  order: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-left: 0.35rem;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(247, 243, 236, 0.22);
+  background: rgba(247, 243, 236, 0.05);
+  color: #f7f3ec;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+#site-header .nav-search .nav-ico { color: rgba(247, 243, 236, 0.9); width: 18px; height: 18px; }
+#site-header .nav-search:hover { border-color: rgba(242, 180, 99, 0.6); background: rgba(242, 180, 99, 0.12); }
+#site-header .nav-search:hover .nav-ico { color: var(--nav-amber); }
+#site-header .nav-search:focus-visible { outline: 2px solid var(--nav-amber); outline-offset: 2px; }
+#site-header .nav-toggle { order: 3; }
+
+/* Homepage hero: clear the floating bar on short windows. */
+body:has(#hero) #hero.hero--homepage {
+  padding-top: calc(14px + 60px + 1.5rem);
+}
+
+/* Park breadcrumbs: sit below the floating bar. */
+.hero-crumb { top: calc(14px + 60px + 0.7rem); }
+
+@media (max-width: 1100px) and (min-width: 901px) {
+  #site-header .nav-link.nav-link--icon { padding: 0.45rem 0.58rem; gap: 0.38rem; }
+}
+
+@media (max-width: 900px) {
+  :root { --nav-h: 60px; }
+  body:has(#hero) #site-header {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    height: 56px;
+    border-radius: 16px;
+  }
+  body:has(#hero) #site-header.is-solid,
+  #site-header {
+    background: rgba(19, 30, 20, 0.94);
+  }
+  body:has(#hero) #site-header.is-solid { top: 0; left: 0; right: 0; height: var(--nav-h); border-radius: 0; }
+  body:has(#hero) #site-header:not(.is-solid) { background: rgba(15, 24, 16, 0.46); }
+  #site-header .nav-search { display: none; }
+  body:has(#hero) #hero.hero--homepage { padding-top: calc(10px + 56px + 1.25rem); }
+  .hero-crumb { top: calc(10px + 56px + 0.6rem); }
+}
+
+@media (max-width: 600px) {
+  #hero.hero--park .hero-crumb,
+  #hero.hero--yosemite .hero-crumb { padding-top: calc(10px + 56px + 0.55rem); }
+}
+
+/* Mobile drawer: matching icons */
+.nav-overlay-brand { display: inline-flex; align-items: center; gap: 0.55rem; }
+.nav-overlay-brand img { height: 38px; width: auto; margin: 0 -4px; }
+.nav-overlay-link {
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0.2rem;
+}
+.nav-overlay-link-ico {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #efe8d8;
+  border: 1px solid rgba(45, 80, 22, 0.12);
+  color: #2d4a22;
+}
+.nav-ico--drawer { width: 24px; height: 24px; color: inherit; }
+.nav-overlay-link-text { display: flex; flex-direction: column; gap: 0.1rem; flex: 1 1 auto; min-width: 0; }
+.nav-overlay-link-arrow { color: rgba(28, 28, 28, 0.35); font-size: 1.1rem; }
+.nav-overlay-link.is-current .nav-overlay-link-ico {
+  background: rgba(224, 122, 56, 0.14);
+  border-color: rgba(224, 122, 56, 0.45);
+  color: #b8551d;
+}
+.nav-overlay-link.is-current .nav-overlay-link-arrow { color: #b8551d; }
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(#hero) #site-header, .nav-ico, #site-header .nav-link.nav-link--icon { transition: none; }
 }

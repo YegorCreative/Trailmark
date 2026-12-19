@@ -146,6 +146,23 @@
     return open[dayOfYear % open.length];
   }
 
+
+  /* Expedition icons for the main navigation (desktop bar + mobile drawer). */
+  var NAV_ICONS = {
+    parks: '<circle cx="12" cy="12" r="9"/><path class="nav-ico-accent" d="M15.6 8.4 13.4 13.4 8.4 15.6 10.6 10.6Z"/><path d="M12 1.8v1.6M12 20.6v1.6M1.8 12h1.6M20.6 12h1.6"/>',
+    today: '<path d="M2.5 16.5h19"/><path class="nav-ico-accent" d="M7.2 16.5a4.8 4.8 0 0 1 9.6 0"/><path d="M12 4.2v2.2M5.3 7l1.5 1.5M18.7 7l-1.5 1.5M2.9 12.2h2.1M19 12.2h2.1"/><path d="M6 19.8h12" opacity=".55"/>',
+    photos: '<path d="M3 8.4a1.6 1.6 0 0 1 1.6-1.6h2.2l1.5-2.2h7.4l1.5 2.2h2.2A1.6 1.6 0 0 1 21 8.4v9.2a1.6 1.6 0 0 1-1.6 1.6H4.6A1.6 1.6 0 0 1 3 17.6Z"/><circle class="nav-ico-accent" cx="12" cy="12.6" r="3.5"/><circle cx="17.9" cy="9.6" r=".6" fill="currentColor" stroke="none"/>',
+    about: '<path d="M3 6.3 8.6 4.2l6.8 2.1L21 4.2v13.5l-5.7 2.1-6.8-2.1L3 19.8Z"/><path d="M8.6 4.2v13.5M15.3 6.3v13.5"/><path class="nav-ico-accent" d="M5.2 13.6c1-.2 1.4-1.4 2.2-1.2" stroke-dasharray="1.2 1.4"/>',
+    faq: '<path d="M12 2.6 13.4 6v12l-1.4 3.4L10.6 18V6Z"/><path class="nav-ico-accent" d="M13.4 7.4h6.4l1.6 1.8-1.6 1.8h-6.4"/><path d="M10.6 12.6H5.2l-1.6 1.8 1.6 1.8h5.4"/>',
+    contact: '<rect x="2.8" y="5.4" width="18.4" height="13.2" rx="1.4"/><path d="M3.4 6.2 12 12.8l8.6-6.6"/><path d="M3.4 17.8 9.2 12.6M20.6 17.8l-5.8-5.2" opacity=".6"/>',
+    search: '<circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5 20.4 20.4"/>'
+  };
+
+  function navIcon(key, cls) {
+    if (!NAV_ICONS[key]) return '';
+    return '<svg class="' + (cls || 'nav-ico') + '" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + NAV_ICONS[key] + '</svg>';
+  }
+
   function initNav() {
     var header = document.getElementById('site-header');
     var nav = document.getElementById('site-nav');
@@ -177,6 +194,23 @@
       else link.removeAttribute('aria-current');
     });
 
+    nav.querySelectorAll('[data-nav]').forEach(function (link) {
+      var k = link.getAttribute('data-nav');
+      if (!NAV_ICONS[k] || link.querySelector('.nav-ico')) return;
+      link.insertAdjacentHTML('afterbegin', navIcon(k));
+      link.classList.add('nav-link--icon');
+    });
+
+    if (!header.querySelector('.nav-search')) {
+      var sBtn = document.createElement('button');
+      sBtn.type = 'button';
+      sBtn.className = 'nav-search';
+      sBtn.setAttribute('aria-label', 'Search parks');
+      sBtn.setAttribute('aria-controls', 'nav-overlay');
+      sBtn.innerHTML = navIcon('search');
+      nav.insertAdjacentElement('afterend', sBtn);
+    }
+
     var overlay = document.getElementById('nav-overlay');
     if (!overlay) {
       overlay = document.createElement('div');
@@ -189,8 +223,12 @@
     var linksHtml = NAV_LINKS.map(function (link) {
       var on = link.key === key;
       return '<a class="nav-overlay-link' + (on ? ' is-current' : '') + '" href="' + esc(root + link.href) + '" data-nav="' + link.key + '"' + (on ? ' aria-current="page"' : '') + '>'
+        + '<span class="nav-overlay-link-ico">' + navIcon(link.key, 'nav-ico nav-ico--drawer') + '</span>'
+        + '<span class="nav-overlay-link-text">'
         + '<span class="nav-overlay-link-label">' + esc(link.label) + '</span>'
         + '<span class="nav-overlay-link-desc">' + esc(link.desc) + '</span>'
+        + '</span>'
+        + '<span class="nav-overlay-link-arrow" aria-hidden="true">&rarr;</span>'
         + '</a>';
     }).join('');
 
@@ -198,7 +236,7 @@
       + '<div class="nav-overlay-strip">'
       + '<img class="nav-overlay-strip-art" alt="" aria-hidden="true" decoding="async" />'
       + '<div class="nav-overlay-strip-top">'
-      + '<a class="nav-overlay-brand" href="' + esc(root + 'index.html') + '">TrailMark</a>'
+      + '<a class="nav-overlay-brand" href="' + esc(root + 'index.html') + '"><img src="' + esc(root + 'assets/img/logo-mark.webp') + '" alt="" aria-hidden="true" width="242" height="128" /><span>TrailMark</span></a>'
       + '<button type="button" class="nav-overlay-close" aria-label="Close menu">&times;</button>'
       + '</div>'
       + '</div>'
@@ -216,6 +254,7 @@
       + '</div>';
 
     var toggleBtn = header.querySelector('.nav-toggle');
+    var searchBtn = header.querySelector('.nav-search');
     var closeBtn = overlay.querySelector('.nav-overlay-close');
     var searchInput = overlay.querySelector('#nav-overlay-search-input');
     var stripArt = overlay.querySelector('.nav-overlay-strip-art');
@@ -278,6 +317,12 @@
       if (overlay.hidden) openMenu();
       else closeMenu();
     });
+    if (searchBtn) {
+      searchBtn.addEventListener('click', function () {
+        openMenu();
+        window.setTimeout(function () { searchInput.focus({ preventScroll: true }); }, reduceMotion() ? 0 : 240);
+      });
+    }
     if (location.hash === '#menu') openMenu();
     closeBtn.addEventListener('click', closeMenu);
     overlay.addEventListener('click', function (event) {
