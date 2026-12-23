@@ -46,6 +46,40 @@
     <!-- Responsive overrides -->
     <link rel="stylesheet" href="css/styles-responsive.css" />
     <link rel="stylesheet" href="css/atlas.css" />
+    <style>
+      .contact-email {
+        padding: 2rem;
+        border-radius: 14px;
+        background: var(--color-cream-dark);
+      }
+      .contact-email h2 {
+        font-family: var(--font-heading);
+        font-size: 1.5rem;
+        margin: 0 0 0.6rem;
+        color: var(--color-green-dark);
+      }
+      .contact-email p {
+        margin: 0 0 1.4rem;
+        line-height: 1.6;
+      }
+      .contact-email-btn {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+      .contact-email .contact-email-address {
+        margin: 1rem 0 0;
+        font-size: 0.95rem;
+      }
+      .contact-email-address a {
+        color: var(--color-green-dark);
+        font-weight: 600;
+      }
+      @media (max-width: 480px) {
+        .contact-email {
+          padding: 1.5rem 1.25rem;
+        }
+      }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -96,81 +130,13 @@
 
           <div class="contact-main">
 
-            <form id="contact-form" class="contact-form" action="https://formsubmit.co/yegor@yegorcreative.com" method="POST" novalidate>
-
-              <p id="contact-form-notice" class="contact-form-notice" hidden>
-                Contact form opening soon. Email: <a href="mailto:yegor@yegorcreative.com">yegor@yegorcreative.com</a>
-              </p>
-
-              <fieldset class="contact-topics">
-                <legend>What&rsquo;s this about?</legend>
-                <div class="contact-topic-grid">
-                  <label class="contact-topic-card">
-                    <input type="radio" name="topic" value="Correction" data-helper="Tell me which park, what&rsquo;s wrong, and a source if you have one." />
-                    <span>Correction</span>
-                  </label>
-                  <label class="contact-topic-card">
-                    <input type="radio" name="topic" value="Share photos or a story" data-helper="Describe what you&rsquo;d like to share here, or use the form on the Photos page to upload directly." />
-                    <span>Share photos or a story</span>
-                  </label>
-                  <label class="contact-topic-card">
-                    <input type="radio" name="topic" value="Accessibility issue" data-helper="Tell me what you were trying to do, what happened, and your browser or device if you know it." />
-                    <span>Accessibility issue</span>
-                  </label>
-                  <label class="contact-topic-card">
-                    <input type="radio" name="topic" value="Collaboration or press" data-helper="Tell me who you are and what you have in mind." />
-                    <span>Collaboration or press</span>
-                  </label>
-                  <label class="contact-topic-card">
-                    <input type="radio" name="topic" value="Something else" data-helper="Go ahead — I read every message." />
-                    <span>Something else</span>
-                  </label>
-                </div>
-                <p id="contact-topic-helper" class="contact-topic-helper" aria-live="polite"></p>
-              </fieldset>
-
-              <div class="contact-field">
-                <label for="contact-name">Name</label>
-                <input id="contact-name" name="name" type="text" autocomplete="name" required />
-                <p class="contact-field-error" data-error-for="contact-name" hidden></p>
-              </div>
-
-              <div class="contact-field">
-                <label for="contact-email">Email</label>
-                <input id="contact-email" name="email" type="email" autocomplete="email" required />
-                <p class="contact-field-error" data-error-for="contact-email" hidden></p>
-              </div>
-
-              <div class="contact-field">
-                <label for="contact-park">Park <span class="contact-field-optional">(optional)</span></label>
-                <select id="contact-park" name="park">
-                  <option value="">— Not park-specific —</option>
-                </select>
-              </div>
-
-              <div class="contact-field">
-                <label for="contact-message">Message</label>
-                <textarea id="contact-message" name="message" rows="6" required></textarea>
-                <p class="contact-field-error" data-error-for="contact-message" hidden></p>
-              </div>
-
-              <!-- Honeypot: real visitors never see or fill this in. -->
-              <div class="contact-field contact-field--honeypot" aria-hidden="true">
-                <label for="contact-company">Company</label>
-                <input id="contact-company" name="_honey" type="text" tabindex="-1" autocomplete="off" />
-              </div>
-
-              <input type="hidden" name="topic" id="contact-topic-hidden" value="" />
-              <input type="hidden" name="_subject" value="New message from TrailMark contact form" />
-              <input type="hidden" name="_template" value="table" />
-              <!-- Captcha off so the inline fetch submit can finish without a redirect page. -->
-              <input type="hidden" name="_captcha" value="false" />
-
-              <button type="submit" class="hero-btn hero-btn--primary contact-submit">Send message</button>
-
-              <p class="contact-form-status" role="status" aria-live="polite"></p>
-
-            </form>
+            <div class="contact-email">
+              <h2>Email me</h2>
+              <p>Send a correction, share photos or a story, report an accessibility issue, or just say hello. The button opens a new email to me.</p>
+              <a class="hero-btn hero-btn--primary contact-email-btn" href="mailto:yegor@yegorcreative.com?subject=TrailMark">Email me</a>
+              <p class="contact-email-address">Or write to <a href="mailto:yegor@yegorcreative.com?subject=TrailMark">yegor&#64;yegorcreative.com</a></p>
+              <!-- Later: an Instagram link can go next to the email button. -->
+            </div>
 
           </div>
 
@@ -188,7 +154,7 @@
 
             <div class="contact-side-card">
               <h2>Found a mistake?</h2>
-              <p>Every chapter is sourced from NPS pages. Choose &ldquo;Correction&rdquo; above, include the park and what&rsquo;s wrong, and it&rsquo;s updated once confirmed.</p>
+              <p>Every chapter is sourced from NPS pages. Email me with the park and what&rsquo;s wrong, and it&rsquo;s updated once confirmed.</p>
             </div>
 
             <div class="contact-side-card contact-side-maker">
@@ -233,6 +199,5 @@
 
     <script src="js/parks-data.js"></script>
     <script src="js/atlas.js"></script>
-    <script src="js/contact-page.js"></script>
   </body>
 </html>
